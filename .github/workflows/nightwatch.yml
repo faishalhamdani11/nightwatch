@@ -1,0 +1,43 @@
+name: NightWatch patrol
+
+# The agent's schedule. Every run perceives live CoinGecko on-chain data,
+# decides with agent/engine.js, and commits its journal + memory back to
+# this repo, which is also what the dashboard reads.
+on:
+  schedule:
+    - cron: "17,47 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nightwatch
+  cancel-in-progress: false
+
+jobs:
+  patrol:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Patrol
+        env:
+          # Optional. Without it the agent reads the same on-chain data
+          # keyless via GeckoTerminal. Never commit a real key.
+          COINGECKO_API_KEY: ${{ secrets.COINGECKO_API_KEY }}
+          COINGECKO_TIER: ${{ vars.COINGECKO_TIER }}
+        run: node agent/nightwatch.mjs
+      - name: Commit journal and memory
+        run: |
+          git config user.name "NightWatch"
+          git config user.email "nightwatch@users.noreply.github.com"
+          git add data reports
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+          else
+            git commit -m "NightWatch patrol $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push
+          fi
