@@ -1,0 +1,32 @@
+[
+ {
+  "at": "2026-12-12T06:58:55.856Z",
+  "scanned": 58,
+  "quiet": 21,
+  "sol": {
+   "usd": 57.87,
+   "change24h": 0.3373781740704119
+  },
+  "escalated": [
+   {
+    "symbol": "BEAT",
+    "mint": "3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump",
+    "score": 100,
+    "headline": "Sharp 1-hour jump"
+   },
+   {
+    "symbol": "TA",
+    "mint": "Hmonn6V5txqdG5sgjQs4nWLRFhqT3oySh1iC4j78urPU",
+    "score": 94,
+    "headline": "An hour of volume rivals the pool"
+   },
+   {
+    "symbol": "CALYPSO",
+    "mint": "HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump",
+    "score": 74,
+    "headline": "An hour of volume rivals the pool"
+   }
+  ],
+  "suppressed": 34
+ }
+]
