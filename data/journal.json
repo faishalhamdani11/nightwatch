@@ -1,5 +1,47 @@
 [
  {
+  "at": "2026-12-12T23:06:14.898Z",
+  "scanned": 59,
+  "quiet": 19,
+  "sol": {
+   "usd": 57.39,
+   "change24h": 0.5589727502811569
+  },
+  "escalated": [
+   {
+    "symbol": "BEAT",
+    "mint": "3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump",
+    "score": 100,
+    "headline": "An hour of volume rivals the pool"
+   },
+   {
+    "symbol": "FAUCAT",
+    "mint": "AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo",
+    "score": 74,
+    "headline": "An hour of volume rivals the pool"
+   },
+   {
+    "symbol": "CIRG",
+    "mint": "BPxUM6AWiJKvmXLJMKf4AYPNRTGJgvEEokuDHC9BqiWv",
+    "score": 73,
+    "headline": "Sharp 1-hour jump"
+   },
+   {
+    "symbol": "ADAM",
+    "mint": "97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH",
+    "score": 70,
+    "headline": "An hour of volume rivals the pool"
+   },
+   {
+    "symbol": "TA",
+    "mint": "Hmonn6V5txqdG5sgjQs4nWLRFhqT3oySh1iC4j78urPU",
+    "score": 58,
+    "headline": "An hour of volume rivals the pool"
+   }
+  ],
+  "suppressed": 35
+ },
+ {
   "at": "2026-12-12T07:05:38.723Z",
   "scanned": 57,
   "quiet": 19,
