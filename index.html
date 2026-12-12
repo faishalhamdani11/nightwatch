@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NightWatch — the agent that decides what is worth waking you for</title>
+<meta name="description" content="An autonomous monitoring agent for Solana's long tail: scheduled patrols on live CoinGecko on-chain data, its own memory, transparent escalate/suppress decisions, and a public journal. No trades, no wallet.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="lamp" aria-hidden="true"></span> NightWatch</div>
+  <div class="top-meta" id="top-meta">loading the duty log…</div>
+</header>
+
+<main>
+  <section class="hero">
+    <p class="kicker">Autonomous monitoring agent · Solana long tail · Data by CoinGecko API</p>
+    <h1>The long tail screams all night.<br><em>NightWatch decides what is worth waking you for.</em></h1>
+    <div id="hero-story" class="hero-story">Reading the agent's latest patrol…</div>
+    <div class="hero-actions">
+      <button id="live-btn" class="primary">Run a live patrol now</button>
+      <button id="copy-btn" class="ghost">Copy the brief</button>
+      <span id="status" role="status"></span>
+    </div>
+    <p class="honest">A scheduled agent patrols live CoinGecko on-chain data, compares it with its own memory, escalates a few incidents and suppresses the rest <strong>with stated reasons</strong>. Monitoring only: it never trades, holds no wallet, and every number below traces to data.</p>
+  </section>
+
+  <section id="escalated-section">
+    <h2><span id="escalated-title">Worth waking you for</span></h2>
+    <div id="escalated" class="cards"></div>
+  </section>
+
+  <section class="split">
+    <div>
+      <h2>Suppressed, and why</h2>
+      <p class="sub">Restraint is the product. Thin pools, low scores, cooldowns and the alert cap all stay in the log — nothing is silently dropped.</p>
+      <div id="suppressed"></div>
+    </div>
+    <aside>
+      <h2>Your policy, its patrol</h2>
+      <p class="sub">Change the orders, then run a live patrol. The dashboard uses the exact engine file the scheduled agent runs.</p>
+      <label>Wake score <input id="p-wake" type="number" min="10" max="100" value="55"></label>
+      <label>Minimum reserve (USD) <input id="p-reserve" type="number" min="0" step="1000" value="10000"></label>
+      <label>Max alerts per patrol <input id="p-max" type="number" min="1" max="20" value="5"></label>
+      <label>Cooldown (hours) <input id="p-cooldown" type="number" min="0" max="48" value="6"></label>
+      <label class="check"><input id="p-fresh" type="checkbox" checked> Fresh eyes (ignore cooldowns for this live patrol)</label>
+      <label>Also watch this mint (optional) <input id="p-mint" type="text" placeholder="Solana token address" autocomplete="off"></label>
+      <details>
+        <summary>Use your own CoinGecko key</summary>
+        <p class="sub">Keyless, on-chain data is read via GeckoTerminal, CoinGecko's on-chain product, because CoinGecko gates those endpoints behind a key (HTTP 401). Add your own key and every live call switches to the CoinGecko API. It stays in this browser's localStorage.</p>
+        <label>API key <input id="k-key" type="password" autocomplete="off"></label>
+        <label>Tier <select id="k-tier"><option value="demo">Demo</option><option value="pro">Analyst / Pro</option></select></label>
+        <button id="k-save" class="ghost">Save key locally</button>
+      </details>
+    </aside>
+  </section>
+
+  <section>
+    <h2>The duty journal</h2>
+    <p class="sub">Every scheduled patrol appends itself here and commits its memory back to the repo. A quiet night is recorded as a quiet night.</p>
+    <div id="journal"></div>
+  </section>
+
+  <section class="method">
+    <h2>How the agent decides</h2>
+    <div class="steps">
+      <div><strong>1 · Perceive</strong><p>Trending and brand-new Solana pools from CoinGecko on-chain data, plus the SOL reference price. De-duplicated by mint, deepest pool kept.</p></div>
+      <div><strong>2 · Remember</strong><p>Price and reserve for every pool it has seen, and when it last alerted. Liquidity drains and moves since the last patrol only exist because it has memory.</p></div>
+      <div><strong>3 · Score</strong><p>Published points for price shocks, volume against reserve, one-way flow, crowds, new pools with real money, and drains. No black box; recompute any score by hand.</p></div>
+      <div><strong>4 · Decide</strong><p>Reserve floor, wake threshold, per-mint cooldown unless it gets much worse, and a hard alert cap. Escalate, suppress with a reason, or stay quiet.</p></div>
+      <div><strong>5 · Report</strong><p>A timestamped journal, a Markdown brief, and this dashboard — written by the scheduled run itself, not by a human afterwards.</p></div>
+    </div>
+    <p class="sub limits"><strong>Honest limits:</strong> it watches trending and new pools, not every Solana pool; scheduled runs depend on GitHub Actions timing; a high score means “material and credible”, never “buy”; pool data can lag or be gamed, which is exactly why thin pools are suppressed. No LLM is pretending to reason here — the autonomy is schedule, perception, memory, transparent rules and reporting.</p>
+  </section>
+</main>
+
+<footer>
+  <span>NightWatch · built for the CoinGecko × Superteam Long Tail hackathon, AI Agents track</span>
+  <span>Data by CoinGecko API · monitoring only, not financial advice</span>
+</footer>
+<script src="agent/engine.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
