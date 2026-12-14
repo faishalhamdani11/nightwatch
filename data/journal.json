@@ -1,5 +1,47 @@
 [
  {
+  "at": "2026-12-14T01:55:09.768Z",
+  "scanned": 59,
+  "quiet": 12,
+  "sol": {
+   "usd": 57.23,
+   "change24h": -0.2784244517667499
+  },
+  "escalated": [
+   {
+    "symbol": "AgenC",
+    "mint": "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump",
+    "score": 100,
+    "headline": "Sharp 1-hour jump"
+   },
+   {
+    "symbol": "BROK",
+    "mint": "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH",
+    "score": 100,
+    "headline": "Sharp 1-hour jump"
+   },
+   {
+    "symbol": "ZK256",
+    "mint": "GfU6MjnZagCCbfiaFbnAvVpC92D4rQntt6hHGTLypump",
+    "score": 96,
+    "headline": "Liquidity draining since last patrol"
+   },
+   {
+    "symbol": "CALYPSO",
+    "mint": "HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump",
+    "score": 88,
+    "headline": "Moved hard since last patrol"
+   },
+   {
+    "symbol": "CONCENTRIC",
+    "mint": "AejoXuZM4ATs1bv2wk8iKiBUKNoBnxnnS4bzUDPxpump",
+    "score": 85,
+    "headline": "Liquidity draining since last patrol"
+   }
+  ],
+  "suppressed": 42
+ },
+ {
   "at": "2026-12-13T09:59:48.686Z",
   "scanned": 60,
   "quiet": 15,
