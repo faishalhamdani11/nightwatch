@@ -1,5 +1,47 @@
 [
  {
+  "at": "2026-12-16T06:48:05.354Z",
+  "scanned": 58,
+  "quiet": 15,
+  "sol": {
+   "usd": 55.25,
+   "change24h": 0.7628756742451345
+  },
+  "escalated": [
+   {
+    "symbol": "HAMX",
+    "mint": "Qs37PWxDELar6hguZk5yo7Tp1rmaPUrxbZ9b2U6pump",
+    "score": 100,
+    "headline": "Liquidity draining since last patrol"
+   },
+   {
+    "symbol": "BROK",
+    "mint": "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH",
+    "score": 97,
+    "headline": "Moved hard since last patrol"
+   },
+   {
+    "symbol": "AgenC",
+    "mint": "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump",
+    "score": 76,
+    "headline": "Moved hard since last patrol"
+   },
+   {
+    "symbol": "DMR",
+    "mint": "63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump",
+    "score": 74,
+    "headline": "Pool turned over many times today"
+   },
+   {
+    "symbol": "TWO",
+    "mint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+    "score": 65,
+    "headline": "Pool turned over many times today"
+   }
+  ],
+  "suppressed": 38
+ },
+ {
   "at": "2026-12-15T13:30:02.934Z",
   "scanned": 58,
   "quiet": 10,
