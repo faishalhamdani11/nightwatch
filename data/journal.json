@@ -1,5 +1,47 @@
 [
  {
+  "at": "2026-12-17T13:01:43.138Z",
+  "scanned": 59,
+  "quiet": 15,
+  "sol": {
+   "usd": 56.87,
+   "change24h": 3.0299193894629117
+  },
+  "escalated": [
+   {
+    "symbol": "Matrioshka",
+    "mint": "9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump",
+    "score": 100,
+    "headline": "Sharp 1-hour jump"
+   },
+   {
+    "symbol": "Blanda",
+    "mint": "7TQR99HRSvHBV5eqW57AMFjmtEch28bxuzuKAcasQo5c",
+    "score": 89,
+    "headline": "Sharp 1-hour jump"
+   },
+   {
+    "symbol": "Achi",
+    "mint": "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump",
+    "score": 69,
+    "headline": "Moved hard since last patrol"
+   },
+   {
+    "symbol": "BEANIE",
+    "mint": "jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump",
+    "score": 64,
+    "headline": "Pool turned over many times today"
+   },
+   {
+    "symbol": "JIMMY",
+    "mint": "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump",
+    "score": 61,
+    "headline": "Moved hard since last patrol"
+   }
+  ],
+  "suppressed": 39
+ },
+ {
   "at": "2026-12-17T05:51:30.690Z",
   "scanned": 59,
   "quiet": 15,
