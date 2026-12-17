@@ -1,16 +1,16 @@
 {
  "pools": {
   "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": {
-   "price": 0.0009628428252375821,
-   "reserve": 217016.6542,
+   "price": 0.0010253323843452296,
+   "reserve": 224775.6272,
    "symbol": "Punch",
-   "seenAt": "2026-12-17T00:03:41.741Z"
+   "seenAt": "2026-12-17T05:51:30.690Z"
   },
   "8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump": {
-   "price": 0.000694900409817625,
-   "reserve": 142575.1307,
+   "price": 0.000729519572170625,
+   "reserve": 147802.1834,
    "symbol": "PENGUIN",
-   "seenAt": "2026-12-17T00:03:41.741Z"
+   "seenAt": "2026-12-17T05:51:30.690Z"
   },
   "HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump": {
    "price": 0.00022521250018820793,
@@ -25,10 +25,10 @@
    "seenAt": "2026-12-13T09:59:48.686Z"
   },
   "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": {
-   "price": 0.0030160565250970314,
-   "reserve": 154327.0168,
+   "price": 0.0026223449936715036,
+   "reserve": 146947.3534,
    "symbol": "TWO",
-   "seenAt": "2026-12-17T00:03:41.741Z"
+   "seenAt": "2026-12-17T05:51:30.690Z"
   },
   "7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump": {
    "price": 0.000041476440506253694,
@@ -49,10 +49,10 @@
    "seenAt": "2026-12-13T09:59:48.686Z"
   },
   "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": {
-   "price": 0.003074734782249441,
-   "reserve": 205605.1907,
+   "price": 0.0030760033551002364,
+   "reserve": 208753.8672,
    "symbol": "mihao",
-   "seenAt": "2026-12-17T00:03:41.741Z"
+   "seenAt": "2026-12-17T05:51:30.690Z"
   },
   "F5tfztTnE4sYsMhZT5KrFpWvHmYSfJZoRjCuxKPbpump": {
    "price": 0.00014273966546243577,
@@ -73,22 +73,22 @@
    "seenAt": "2026-12-14T01:55:09.768Z"
   },
   "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP": {
-   "price": 0.010413008585447955,
-   "reserve": 379644.0017,
+   "price": 0.01182291421644496,
+   "reserve": 408785.639,
    "symbol": "SI",
-   "seenAt": "2026-12-17T00:03:41.741Z"
+   "seenAt": "2026-12-17T05:51:30.690Z"
   },
   "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": {
-   "price": 0.009707568962209,
-   "reserve": 445521.2305,
+   "price": 0.01066534914973498,
+   "reserve": 471120.8123,
    "symbol": "CLAUDIA",
-   "seenAt": "2026-12-17T00:03:41.741Z"
+   "seenAt": "2026-12-17T05:51:30.690Z"
   },
   "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump": {
-   "price": 0.016735365252063705,
-   "reserve": 1121038.6144,
+   "price": 0.017279521431143693,
+   "reserve": 1152873.4024,
    "symbol": "CATE",
-   "seenAt": "2026-12-17T00:03:41.741Z"
+   "seenAt": "2026-12-17T05:51:30.690Z"
   },
   "3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump": {
    "price": 0.00025468921419960835,
@@ -115,16 +115,16 @@
    "seenAt": "2026-12-12T07:05:38.723Z"
   },
   "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": {
-   "price": 0.0025714771752216,
-   "reserve": 187196.2975,
+   "price": 0.002780826484665336,
+   "reserve": 198048.0883,
    "symbol": "JOB",
-   "seenAt": "2026-12-17T00:03:41.741Z"
+   "seenAt": "2026-12-17T05:51:30.690Z"
   },
   "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump": {
-   "price": 0.000022857124355253395,
-   "reserve": 10458.7587,
+   "price": 0.00002644091919939286,
+   "reserve": 11590.7085,
    "symbol": "Suzy",
-   "seenAt": "2026-12-17T00:03:41.741Z"
+   "seenAt": "2026-12-17T05:51:30.690Z"
   },
   "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2": {
    "price": 0.019761740351179616,
@@ -151,10 +151,10 @@
    "seenAt": "2026-12-13T09:59:48.686Z"
   },
   "GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump": {
-   "price": 0.0077230442155265065,
-   "reserve": 948011.5061,
+   "price": 0.007765043895979683,
+   "reserve": 963397.039,
    "symbol": "ACT",
-   "seenAt": "2026-12-17T00:03:41.741Z"
+   "seenAt": "2026-12-17T05:51:30.690Z"
   },
   "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump": {
    "price": 0.00008321041531001103,
@@ -169,10 +169,10 @@
    "seenAt": "2026-12-17T00:03:41.741Z"
   },
   "PreweJYECqtQwBtpxHL171nL2K6umo692gTm7Q3rpgF": {
-   "price": 1851.931598063316,
-   "reserve": 390742.1637,
+   "price": 1801.452832367031,
+   "reserve": 390381.0554,
    "symbol": "OPENAI",
-   "seenAt": "2026-12-17T00:03:41.741Z"
+   "seenAt": "2026-12-17T05:51:30.690Z"
   },
   "5kqi4kDq56H9UfHq14jXtmy189zpyxaYdXCQ4qHvDtHW": {
    "price": 0.003842684142341948,
@@ -199,10 +199,10 @@
    "seenAt": "2026-12-12T07:05:38.723Z"
   },
   "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx": {
-   "price": 0.05140758741211016,
-   "reserve": 817107.1659,
+   "price": 0.058831531112851894,
+   "reserve": 898010.0534,
    "symbol": "STONK",
-   "seenAt": "2026-12-17T00:03:41.741Z"
+   "seenAt": "2026-12-17T05:51:30.690Z"
   },
   "5YMkXAYccHSGnHn9nob9xEvv6Pvka9DZWH7nTbotTu9E": {
    "price": 0.9487271370754519,
@@ -487,16 +487,16 @@
    "seenAt": "2026-12-14T01:55:09.768Z"
   },
   "CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH": {
-   "price": 0.0006146238958498996,
-   "reserve": 75462.4664,
+   "price": 0.0007176953385610835,
+   "reserve": 82394.7318,
    "symbol": "LAURA",
-   "seenAt": "2026-12-17T00:03:41.741Z"
+   "seenAt": "2026-12-17T05:51:30.690Z"
   },
   "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": {
-   "price": 0.0035369012880862812,
-   "reserve": 227035.5691,
+   "price": 0.004182765007831331,
+   "reserve": 251460.9979,
    "symbol": "AgenC",
-   "seenAt": "2026-12-17T00:03:41.741Z"
+   "seenAt": "2026-12-17T05:51:30.690Z"
   },
   "97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH": {
    "price": 0.00023632220208079946,
@@ -517,16 +517,16 @@
    "seenAt": "2026-12-13T09:59:48.686Z"
   },
   "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk": {
-   "price": 0.08506051327204994,
-   "reserve": 2231786.3763,
+   "price": 0.08568526221179801,
+   "reserve": 2273137.5911,
    "symbol": "USELESS",
-   "seenAt": "2026-12-17T00:03:41.741Z"
+   "seenAt": "2026-12-17T05:51:30.690Z"
   },
   "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN": {
-   "price": 0.7931608615143877,
-   "reserve": 3298611.32,
+   "price": 0.8195870578036558,
+   "reserve": 3381663.5811,
    "symbol": "TRUMP",
-   "seenAt": "2026-12-17T00:03:41.741Z"
+   "seenAt": "2026-12-17T05:51:30.690Z"
   },
   "52DmDqSRnvB359sQWmiHL7dmszjB6ikBMNjAL8ypump": {
    "price": 0.00007409058605957288,
@@ -709,10 +709,10 @@
    "seenAt": "2026-12-14T01:55:09.768Z"
   },
   "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH": {
-   "price": 0.003960914263987336,
-   "reserve": 99257.2568,
+   "price": 0.004535864599707902,
+   "reserve": 105361.2307,
    "symbol": "ETCHY",
-   "seenAt": "2026-12-17T00:03:41.741Z"
+   "seenAt": "2026-12-17T05:51:30.690Z"
   },
   "6WbVkm2pWN8AtMikthuRaY3APf6Rin8N5am6jX8pump": {
    "price": 0.000007150433719311166,
@@ -871,16 +871,16 @@
    "seenAt": "2026-12-15T13:30:02.934Z"
   },
   "Bv1a7cEj5aRnJQhMw4kRQqAFesMSd5LwcDnUzq52BMmr": {
-   "price": 0.001185712826592903,
-   "reserve": 165932.8141,
+   "price": 0.0013133391773987872,
+   "reserve": 177362.017,
    "symbol": "FLOAT",
-   "seenAt": "2026-12-17T00:03:41.741Z"
+   "seenAt": "2026-12-17T05:51:30.690Z"
   },
   "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH": {
-   "price": 0.00020987573267862626,
-   "reserve": 48845.4213,
+   "price": 0.00013609171902865521,
+   "reserve": 40423.4455,
    "symbol": "BROK",
-   "seenAt": "2026-12-17T00:03:41.741Z"
+   "seenAt": "2026-12-17T05:51:30.690Z"
   },
   "5yRkPBvmENw8xZ8ckW2PhTsc4i9PDq1Qn9cwMJksETCH": {
    "price": 0.00011989878613147992,
@@ -1063,10 +1063,10 @@
    "seenAt": "2026-12-14T17:25:16.350Z"
   },
   "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC": {
-   "price": 0.0016024154746246439,
-   "reserve": 132716.9651,
+   "price": 0.0018720813804823334,
+   "reserve": 143547.5913,
    "symbol": "SKYNET",
-   "seenAt": "2026-12-17T00:03:41.741Z"
+   "seenAt": "2026-12-17T05:51:30.690Z"
   },
   "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg": {
    "price": 9.057417987354519e-7,
@@ -1261,10 +1261,10 @@
    "seenAt": "2026-12-15T13:30:02.934Z"
   },
   "5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump": {
-   "price": 0.00009394292447326655,
-   "reserve": 20283.0072,
+   "price": 0.000049794290233595584,
+   "reserve": 14731.917,
    "symbol": "LAST",
-   "seenAt": "2026-12-17T00:03:41.741Z"
+   "seenAt": "2026-12-17T05:51:30.690Z"
   },
   "Hh3oTaqDCKKfdBgsQEvxp9sUwyNf8x9qmKqEMLBWpump": {
    "price": 0.004076156349803115,
@@ -1405,10 +1405,10 @@
    "seenAt": "2026-12-15T13:30:02.934Z"
   },
   "63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump": {
-   "price": 0.0003795175558080419,
-   "reserve": 48721.511,
+   "price": 0.0002848494111045644,
+   "reserve": 43051.5334,
    "symbol": "DMR",
-   "seenAt": "2026-12-17T00:03:41.741Z"
+   "seenAt": "2026-12-17T05:51:30.690Z"
   },
   "BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump": {
    "price": 0.00006194455006988916,
@@ -1417,10 +1417,10 @@
    "seenAt": "2026-12-16T17:57:29.693Z"
   },
   "2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump": {
-   "price": 0.007979833276544779,
-   "reserve": 981297.3458,
+   "price": 0.007493080123450203,
+   "reserve": 964845.4823,
    "symbol": "Pnut",
-   "seenAt": "2026-12-17T00:03:41.741Z"
+   "seenAt": "2026-12-17T05:51:30.690Z"
   },
   "jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY": {
    "price": 0.00025047024681428096,
@@ -1435,10 +1435,10 @@
    "seenAt": "2026-12-16T06:48:05.354Z"
   },
   "F4gebe8e9JAwkMNS9PKkVg5htRfrTvC7JHDuCgh6FDp7": {
-   "price": 0.00019306552729623705,
-   "reserve": 30478.4949,
+   "price": 0.00013137498180955617,
+   "reserve": 25370.9416,
    "symbol": "ULTIMA",
-   "seenAt": "2026-12-17T00:03:41.741Z"
+   "seenAt": "2026-12-17T05:51:30.690Z"
   },
   "KesKdSJwLbjAymSy1u6gdGkSimbjktdjFjJ7B3bPBVw": {
    "price": 0.00007190607525029573,
@@ -1591,46 +1591,46 @@
    "seenAt": "2026-12-16T06:48:05.354Z"
   },
   "FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump": {
-   "price": 0.06759896894104675,
-   "reserve": 4047219.9727,
+   "price": 0.0681110548893512,
+   "reserve": 4118833.255,
    "symbol": "jellyjelly",
-   "seenAt": "2026-12-17T00:03:41.741Z"
+   "seenAt": "2026-12-17T05:51:30.690Z"
   },
   "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump": {
-   "price": 0.0001654640406038836,
-   "reserve": 29897.9885,
+   "price": 0.00017987059994262203,
+   "reserve": 32255.9711,
    "symbol": "Achi",
-   "seenAt": "2026-12-17T00:03:41.741Z"
+   "seenAt": "2026-12-17T05:51:30.690Z"
   },
   "AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump": {
-   "price": 0.0007747176853888393,
-   "reserve": 109470.5699,
+   "price": 0.0009279108018796238,
+   "reserve": 129853.5323,
    "symbol": "BROK",
-   "seenAt": "2026-12-17T00:03:41.741Z"
+   "seenAt": "2026-12-17T05:51:30.690Z"
   },
   "vaNUp8gQqoGCi6u17NDLaiQi9iRVwkqA9EmLGnRpump": {
-   "price": 0.31727227026509963,
-   "reserve": 1101738.7789,
+   "price": 0.3476295117095202,
+   "reserve": 1166700.4795,
    "symbol": "NBC",
-   "seenAt": "2026-12-17T00:03:41.741Z"
+   "seenAt": "2026-12-17T05:51:30.690Z"
   },
   "2mQGg1PANyFh9njExUknKQQmaQKpWc4vQtFtEhLVpump": {
-   "price": 0.0000029866311883820106,
-   "reserve": 2599.8489,
+   "price": 0.000005766473266873446,
+   "reserve": 4051.7661,
    "symbol": "Calla",
-   "seenAt": "2026-12-17T00:03:41.741Z"
+   "seenAt": "2026-12-17T05:51:30.690Z"
   },
   "9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump": {
-   "price": 0.00010965779095646669,
-   "reserve": 22069.6885,
+   "price": 0.00017110530978003402,
+   "reserve": 28178.8931,
    "symbol": "Matrioshka",
-   "seenAt": "2026-12-17T00:03:41.741Z"
+   "seenAt": "2026-12-17T05:51:30.690Z"
   },
   "8i51XNNpGaKaj4G4nDdmQh95v4FKAxw8mhtaRoKd9tE8": {
-   "price": 0.00021812389734915367,
-   "reserve": 119548.3388,
+   "price": 0.0002105819468223027,
+   "reserve": 118699.8085,
    "symbol": "TETSUO",
-   "seenAt": "2026-12-17T00:03:41.741Z"
+   "seenAt": "2026-12-17T05:51:30.690Z"
   },
   "BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR": {
    "price": 0.0007105886507411598,
@@ -1759,34 +1759,34 @@
    "seenAt": "2026-12-16T17:57:29.693Z"
   },
   "5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt": {
-   "price": 0.0014709613749099122,
-   "reserve": 117765.0097,
+   "price": 0.0021231439090790547,
+   "reserve": 140396.1038,
    "symbol": "NOAH",
-   "seenAt": "2026-12-17T00:03:41.741Z"
+   "seenAt": "2026-12-17T05:51:30.690Z"
   },
   "F9b1WdM5vBivjay9rJDeea3hWpiuZrncqVyPRiVDpump": {
-   "price": 0.000050818561779013743,
-   "reserve": 14880.1939,
+   "price": 0.00004883046094088676,
+   "reserve": 14637.7537,
    "symbol": "DRKT",
-   "seenAt": "2026-12-17T00:03:41.741Z"
+   "seenAt": "2026-12-17T05:51:30.690Z"
   },
   "HjMDUdqxUZV25HTKNRQJGwBCyDZwUPnWt35fvpFmpump": {
-   "price": 2.9892314446659745,
-   "reserve": 3392735.7528,
+   "price": 3.5810332519519963,
+   "reserve": 3749084.1495,
    "symbol": "MCU",
-   "seenAt": "2026-12-17T00:03:41.741Z"
+   "seenAt": "2026-12-17T05:51:30.690Z"
   },
   "GpXKFmoAkQpgLH8Srsin1syTQJUHsHyNkggcH5gYpump": {
-   "price": 0.00023243311279510978,
-   "reserve": 35425.6578,
+   "price": 0.0003165873462302687,
+   "reserve": 48175.9015,
    "symbol": "WAVE",
-   "seenAt": "2026-12-17T00:03:41.741Z"
+   "seenAt": "2026-12-17T05:51:30.690Z"
   },
   "CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp": {
-   "price": 0.14994831310198517,
-   "reserve": 2679392.3341,
+   "price": 0.14506040631476036,
+   "reserve": 2624158.5176,
    "symbol": "CARDS",
-   "seenAt": "2026-12-17T00:03:41.741Z"
+   "seenAt": "2026-12-17T05:51:30.690Z"
   },
   "GzeY3CWQnzgcQDBJzkFWTpRUNyvVfJQXDobAmoSupump": {
    "price": 0.0000016272301160555015,
@@ -1901,6 +1901,144 @@
    "reserve": 303.4197,
    "symbol": "Lone",
    "seenAt": "2026-12-17T00:03:41.741Z"
+  },
+  "6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump": {
+   "price": 0.003798405768268038,
+   "reserve": 146753.6808,
+   "symbol": "PINO",
+   "seenAt": "2026-12-17T05:51:30.690Z"
+  },
+  "7TQR99HRSvHBV5eqW57AMFjmtEch28bxuzuKAcasQo5c": {
+   "price": 0.00013225033192811178,
+   "reserve": 22706.9052,
+   "symbol": "Blanda",
+   "seenAt": "2026-12-17T05:51:30.690Z"
+  },
+  "Eyzgw7E9hbQk2ZE9wJnw6SsRS5XqWD4rCF7tMvhgpump": {
+   "price": 0.0000016168708770434795,
+   "reserve": 1719.1711,
+   "symbol": "XingXing",
+   "seenAt": "2026-12-17T05:51:30.690Z"
+  },
+  "Hg3u3ZcERJsxTuvBwrZXX7pi6DApyokAoHzEvKX8oeJd": {
+   "price": 0.000001149474261175022,
+   "reserve": 1581.9395096684,
+   "symbol": "STONKSWO",
+   "seenAt": "2026-12-17T05:51:30.690Z"
+  },
+  "H185ajpW2gNVhjGiehwMzRGxdfH9uyhL6fS4ZuZupump": {
+   "price": 8.194758828632012e-7,
+   "reserve": 1078.79179811328,
+   "symbol": "HDOG",
+   "seenAt": "2026-12-17T05:51:30.690Z"
+  },
+  "3ggvj41gXcqJ5qEkeZ9rLnwLzRoNEeLZ4HC7MdxewWQd": {
+   "price": 5.856085092220007e-8,
+   "reserve": 11.2824202628009,
+   "symbol": "WINNING",
+   "seenAt": "2026-12-17T05:51:30.690Z"
+  },
+  "8zX6aBqw4e74rVH55MqhAsEyGP97CH6afcipt7xppump": {
+   "price": 7.39758825943358e-7,
+   "reserve": 481.720164314589,
+   "symbol": "humantrol",
+   "seenAt": "2026-12-17T05:51:30.690Z"
+  },
+  "DwoDWPDRied61pWH83FY7XYZcwwd4ephq17Us32jpump": {
+   "price": 0.000003090054279739616,
+   "reserve": 2089.92717941191,
+   "symbol": "Felxtirx",
+   "seenAt": "2026-12-17T05:51:30.690Z"
+  },
+  "24oqbDjZLKW8PfCpDXtoZiPFEvRFwM3jD4SK2KU8pump": {
+   "price": 0.000001556017346281589,
+   "reserve": 1234.07735744722,
+   "symbol": "JSHRED",
+   "seenAt": "2026-12-17T05:51:30.690Z"
+  },
+  "DdqLpdPPziRSgdcxZj8o9d71pReuueEazg78FqAWpump": {
+   "price": 0.0000013690819761953783,
+   "reserve": 1226.79808504166,
+   "symbol": "INUX",
+   "seenAt": "2026-12-17T05:51:30.690Z"
+  },
+  "BBXtZzANr47L6yWkHvZwCSC4JFCZSi3PgynXqZ4j6N4M": {
+   "price": 0.000004712088065998177,
+   "reserve": 3692.2312094761,
+   "symbol": "MUFFIN",
+   "seenAt": "2026-12-17T05:51:30.690Z"
+  },
+  "Dd1NEsZXQU3AwAtHxYK82QBFwpYf4jfUsapG1tVepump": {
+   "price": 0.0000018407929422353206,
+   "reserve": 1488.87480068101,
+   "symbol": "epstoon",
+   "seenAt": "2026-12-17T05:51:30.690Z"
+  },
+  "APwhfZQJnmen9Ke5Xk9mQYvVCiFKtVQw3Zmz7EGPpump": {
+   "price": 0.0000015558213725407207,
+   "reserve": 1233.92193056205,
+   "symbol": "DOGE",
+   "seenAt": "2026-12-17T05:51:30.690Z"
+  },
+  "Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M": {
+   "price": 0.00024058478721054568,
+   "reserve": 3.13937268466997,
+   "symbol": "TOYS",
+   "seenAt": "2026-12-17T05:51:30.690Z"
+  },
+  "GCb9ynNuMwLHkCQbofh7HwW2ww2WLcRrqvM9T2Cspump": {
+   "price": 0.0000013238928393667434,
+   "reserve": 1145.2813,
+   "symbol": "Rehire",
+   "seenAt": "2026-12-17T05:51:30.690Z"
+  },
+  "CYkxyfFzSZenCXpW3hLyjMoDYbbpWRyxSnyLNnXxokpb": {
+   "price": 0.000004424875011550085,
+   "reserve": 2722.047,
+   "symbol": "Claude AI",
+   "seenAt": "2026-12-17T05:51:30.690Z"
+  },
+  "6T5tt3d6Fybpyuw4wqj1NVYQxz6VzSapTvqJo9r5pB98": {
+   "price": 0.0000011106725363332606,
+   "reserve": 648.1698,
+   "symbol": "$Devcha96",
+   "seenAt": "2026-12-17T05:51:30.690Z"
+  },
+  "4ypi2y5kgQNLjd1RmhrBsqh8RFe5Qx7TbBDW44fGpump": {
+   "price": 0.0000016383695638291947,
+   "reserve": 1298.2704,
+   "symbol": "DIC",
+   "seenAt": "2026-12-17T05:51:30.690Z"
+  },
+  "ECENRse6UjS2VgZbboJNh4g2q7YKUNxC4GiSLrBgQxmk": {
+   "price": 0.000009922329594030983,
+   "reserve": 18135.3152,
+   "symbol": "TOYS",
+   "seenAt": "2026-12-17T05:51:30.690Z"
+  },
+  "BHzavzF7qExUvepn8JpMqgkZz38CgsDJfqRdWSx9pump": {
+   "price": 0.0000034495352356685565,
+   "reserve": 1855.0162,
+   "symbol": "MCH",
+   "seenAt": "2026-12-17T05:51:30.690Z"
+  },
+  "ptjDh4fy1xedz3R4esgLeSVu4P1vf6fSU7xJMpmpump": {
+   "price": 0.000001837264039488659,
+   "reserve": 1456.3006,
+   "symbol": "$$$HHH",
+   "seenAt": "2026-12-17T05:51:30.690Z"
+  },
+  "FSs9nQ2XtV1WTQRbGo5QzfH6tYjm5sEVWcXhZ6dQCJbP": {
+   "price": 0.000009978881868791592,
+   "reserve": 19229.7007,
+   "symbol": "nori",
+   "seenAt": "2026-12-17T05:51:30.690Z"
+  },
+  "FuDT9TgDWBg6L2HYKfKLxB3FfFNQzZEagRVaSfZapump": {
+   "price": 0.0000025315162360442688,
+   "reserve": 1993.1648,
+   "symbol": "humantrol",
+   "seenAt": "2026-12-17T05:51:30.690Z"
   }
  },
  "alerts": {
@@ -1995,6 +2133,26 @@
   "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump": {
    "at": "2026-12-17T00:03:41.741Z",
    "score": 100
+  },
+  "6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump": {
+   "at": "2026-12-17T05:51:30.690Z",
+   "score": 87
+  },
+  "GpXKFmoAkQpgLH8Srsin1syTQJUHsHyNkggcH5gYpump": {
+   "at": "2026-12-17T05:51:30.690Z",
+   "score": 87
+  },
+  "F4gebe8e9JAwkMNS9PKkVg5htRfrTvC7JHDuCgh6FDp7": {
+   "at": "2026-12-17T05:51:30.690Z",
+   "score": 84
+  },
+  "9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump": {
+   "at": "2026-12-17T05:51:30.690Z",
+   "score": 75
+  },
+  "5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt": {
+   "at": "2026-12-17T05:51:30.690Z",
+   "score": 74
   }
  }
 }

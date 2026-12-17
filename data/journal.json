@@ -1,5 +1,47 @@
 [
  {
+  "at": "2026-12-17T05:51:30.690Z",
+  "scanned": 59,
+  "quiet": 15,
+  "sol": {
+   "usd": 55.53,
+   "change24h": -0.5297884318317938
+  },
+  "escalated": [
+   {
+    "symbol": "PINO",
+    "mint": "6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump",
+    "score": 87,
+    "headline": "Sharp 1-hour jump"
+   },
+   {
+    "symbol": "WAVE",
+    "mint": "GpXKFmoAkQpgLH8Srsin1syTQJUHsHyNkggcH5gYpump",
+    "score": 87,
+    "headline": "Moved hard since last patrol"
+   },
+   {
+    "symbol": "ULTIMA",
+    "mint": "F4gebe8e9JAwkMNS9PKkVg5htRfrTvC7JHDuCgh6FDp7",
+    "score": 84,
+    "headline": "Moved hard since last patrol"
+   },
+   {
+    "symbol": "Matrioshka",
+    "mint": "9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump",
+    "score": 75,
+    "headline": "Moved hard since last patrol"
+   },
+   {
+    "symbol": "NOAH",
+    "mint": "5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt",
+    "score": 74,
+    "headline": "Moved hard since last patrol"
+   }
+  ],
+  "suppressed": 39
+ },
+ {
   "at": "2026-12-17T00:03:41.741Z",
   "scanned": 58,
   "quiet": 17,
