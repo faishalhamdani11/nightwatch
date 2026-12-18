@@ -1,5 +1,29 @@
 [
  {
+  "at": "2026-12-18T01:47:56.008Z",
+  "scanned": 56,
+  "quiet": 16,
+  "sol": {
+   "usd": 56.31,
+   "change24h": 2.0923207526574927
+  },
+  "escalated": [
+   {
+    "symbol": "DRKT",
+    "mint": "F9b1WdM5vBivjay9rJDeea3hWpiuZrncqVyPRiVDpump",
+    "score": 95,
+    "headline": "Liquidity draining since last patrol"
+   },
+   {
+    "symbol": "TOYS",
+    "mint": "Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M",
+    "score": 80,
+    "headline": "Moved hard since last patrol"
+   }
+  ],
+  "suppressed": 38
+ },
+ {
   "at": "2026-12-17T22:30:22.891Z",
   "scanned": 57,
   "quiet": 11,
