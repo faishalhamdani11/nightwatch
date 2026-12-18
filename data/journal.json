@@ -1,5 +1,47 @@
 [
  {
+  "at": "2026-12-18T15:03:32.069Z",
+  "scanned": 55,
+  "quiet": 13,
+  "sol": {
+   "usd": 55.5,
+   "change24h": -4.120301672997698
+  },
+  "escalated": [
+   {
+    "symbol": "BITCAT",
+    "mint": "44oR3fN9iKuuYVoDoTSsPm9wWDFGZ1BfmsnT7bAhpump",
+    "score": 99,
+    "headline": "Liquidity draining since last patrol"
+   },
+   {
+    "symbol": "CatFi",
+    "mint": "5AKD6AqoaHxuePTZUfSkiHM6gpCT4tJ6UMrNwDZGpump",
+    "score": 96,
+    "headline": "Sharp 1-hour drop"
+   },
+   {
+    "symbol": "KATAKANA",
+    "mint": "76rQ9eDLHyB2rfTnER9AcmNzQPna9toVXNLLXFwMpump",
+    "score": 91,
+    "headline": "Sharp 1-hour drop"
+   },
+   {
+    "symbol": "CHADMAS",
+    "mint": "BXDaQiQRQrkE3rUihGyiKr6V9qw3GfWWC1bgu9pbpump",
+    "score": 89,
+    "headline": "6-hour run"
+   },
+   {
+    "symbol": "pixel",
+    "mint": "7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump",
+    "score": 88,
+    "headline": "Sharp 1-hour jump"
+   }
+  ],
+  "suppressed": 37
+ },
+ {
   "at": "2026-12-18T08:14:25.909Z",
   "scanned": 59,
   "quiet": 19,
