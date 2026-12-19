@@ -1,5 +1,47 @@
 [
  {
+  "at": "2026-12-19T02:09:06.023Z",
+  "scanned": 53,
+  "quiet": 18,
+  "sol": {
+   "usd": 59.67,
+   "change24h": 6.698986464144313
+  },
+  "escalated": [
+   {
+    "symbol": "EARTH",
+    "mint": "HvLwpXgHhy4xJLX7B8wi8KDHr2nrVpqqftzWzMhfpump",
+    "score": 100,
+    "headline": "An hour of volume rivals the pool"
+   },
+   {
+    "symbol": "BITCAT",
+    "mint": "44oR3fN9iKuuYVoDoTSsPm9wWDFGZ1BfmsnT7bAhpump",
+    "score": 100,
+    "headline": "Sharp 1-hour jump"
+   },
+   {
+    "symbol": "SI",
+    "mint": "6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump",
+    "score": 100,
+    "headline": "6-hour run"
+   },
+   {
+    "symbol": "Pnut",
+    "mint": "2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump",
+    "score": 92,
+    "headline": "Moved hard since last patrol"
+   },
+   {
+    "symbol": "Achi",
+    "mint": "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump",
+    "score": 63,
+    "headline": "Moved hard since last patrol"
+   }
+  ],
+  "suppressed": 30
+ },
+ {
   "at": "2026-12-18T23:08:37.064Z",
   "scanned": 60,
   "quiet": 14,
