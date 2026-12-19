@@ -1,5 +1,35 @@
 [
  {
+  "at": "2026-12-19T07:53:35.379Z",
+  "scanned": 59,
+  "quiet": 14,
+  "sol": {
+   "usd": 60.37,
+   "change24h": 8.509140508401632
+  },
+  "escalated": [
+   {
+    "symbol": "Grok",
+    "mint": "Eb326bcd8izuxBHdU9gSTR6vUKNJDKRjbdpnoFcufLTZ",
+    "score": 68,
+    "headline": "Sharp 1-hour jump"
+   },
+   {
+    "symbol": "Q48",
+    "mint": "AtC3JBjjvV1Lnmmb5Zm3uNaMB4zyrDsKM7reGQjmXGhF",
+    "score": 68,
+    "headline": "Sharp 1-hour jump"
+   },
+   {
+    "symbol": "CLANKER",
+    "mint": "jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY",
+    "score": 55,
+    "headline": "Liquidity draining since last patrol"
+   }
+  ],
+  "suppressed": 42
+ },
+ {
   "at": "2026-12-19T02:09:06.023Z",
   "scanned": 53,
   "quiet": 18,
