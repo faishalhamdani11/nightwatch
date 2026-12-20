@@ -1,5 +1,47 @@
 [
  {
+  "at": "2026-12-20T20:04:47.036Z",
+  "scanned": 57,
+  "quiet": 12,
+  "sol": {
+   "usd": 60.3,
+   "change24h": 0.895732629200583
+  },
+  "escalated": [
+   {
+    "symbol": "SAKURA",
+    "mint": "EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump",
+    "score": 100,
+    "headline": "An hour of volume rivals the pool"
+   },
+   {
+    "symbol": "INUTILITY",
+    "mint": "595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8",
+    "score": 100,
+    "headline": "Moved hard since last patrol"
+   },
+   {
+    "symbol": "SANTAMOUSE",
+    "mint": "F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr",
+    "score": 100,
+    "headline": "An hour of volume rivals the pool"
+   },
+   {
+    "symbol": "FLOAT",
+    "mint": "Bv1a7cEj5aRnJQhMw4kRQqAFesMSd5LwcDnUzq52BMmr",
+    "score": 87,
+    "headline": "Moved hard since last patrol"
+   },
+   {
+    "symbol": "OSTR",
+    "mint": "5kgQQTnQpfTKL1u4dEquQqTosUDMz7wqpKGrjmKWpump",
+    "score": 82,
+    "headline": "An hour of volume rivals the pool"
+   }
+  ],
+  "suppressed": 40
+ },
+ {
   "at": "2026-12-20T16:09:05.672Z",
   "scanned": 57,
   "quiet": 23,
