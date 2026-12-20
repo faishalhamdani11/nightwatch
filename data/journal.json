@@ -1,5 +1,47 @@
 [
  {
+  "at": "2026-12-20T10:49:39.585Z",
+  "scanned": 60,
+  "quiet": 23,
+  "sol": {
+   "usd": 59.8,
+   "change24h": -0.2145738643563599
+  },
+  "escalated": [
+   {
+    "symbol": "INUTILITY",
+    "mint": "595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8",
+    "score": 97,
+    "headline": "6-hour run"
+   },
+   {
+    "symbol": "SixM",
+    "mint": "HHZ7Mq8rGp8jSeFHqAB7KeC2RY3hzWfjsueGsJ6rpump",
+    "score": 78,
+    "headline": "6-hour run"
+   },
+   {
+    "symbol": "Bella",
+    "mint": "BxhRFAin3NykXQ8PmWsktSnLqBYo4TUKosg7byLspump",
+    "score": 72,
+    "headline": "Pool turned over many times today"
+   },
+   {
+    "symbol": "WHOSRIGHT",
+    "mint": "DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump",
+    "score": 62,
+    "headline": "Pool turned over many times today"
+   },
+   {
+    "symbol": "WAVE",
+    "mint": "5V9ATsr78UaZzGxyhvifduHAUuxTmfG3mMLB7ghwpump",
+    "score": 59,
+    "headline": "Extreme 24-hour move"
+   }
+  ],
+  "suppressed": 32
+ },
+ {
   "at": "2026-12-20T04:58:16.530Z",
   "scanned": 60,
   "quiet": 22,
