@@ -1,5 +1,29 @@
 [
  {
+  "at": "2026-12-21T02:41:46.193Z",
+  "scanned": 57,
+  "quiet": 20,
+  "sol": {
+   "usd": 58.91,
+   "change24h": -1.1760784858040412
+  },
+  "escalated": [
+   {
+    "symbol": "FROGBOY",
+    "mint": "6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump",
+    "score": 89,
+    "headline": "An hour of volume rivals the pool"
+   },
+   {
+    "symbol": "SANTAMOUSE",
+    "mint": "F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr",
+    "score": 75,
+    "headline": "An hour of volume rivals the pool"
+   }
+  ],
+  "suppressed": 35
+ },
+ {
   "at": "2026-12-20T23:33:58.747Z",
   "scanned": 54,
   "quiet": 15,
