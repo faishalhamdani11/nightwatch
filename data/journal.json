@@ -1,5 +1,47 @@
 [
  {
+  "at": "2026-12-22T08:52:50.726Z",
+  "scanned": 58,
+  "quiet": 14,
+  "sol": {
+   "usd": 57.34,
+   "change24h": -1.3840922583234276
+  },
+  "escalated": [
+   {
+    "symbol": "Pilly",
+    "mint": "5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump",
+    "score": 100,
+    "headline": "Moved hard since last patrol"
+   },
+   {
+    "symbol": "BANTHROPIC",
+    "mint": "A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump",
+    "score": 100,
+    "headline": "Sharp 1-hour drop"
+   },
+   {
+    "symbol": "ZOL",
+    "mint": "UQLWvkwiSsnViuVBy7oArMtzb5RAZyrdJ79amQFrzoL",
+    "score": 95,
+    "headline": "Liquidity draining since last patrol"
+   },
+   {
+    "symbol": "SOLC",
+    "mint": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
+    "score": 94,
+    "headline": "Moved hard since last patrol"
+   },
+   {
+    "symbol": "oli",
+    "mint": "2JF48jfuJB7aqkFUcH5dZpDjrrCdD29fVVVong7Lpump",
+    "score": 90,
+    "headline": "Sharp 1-hour drop"
+   }
+  ],
+  "suppressed": 39
+ },
+ {
   "at": "2026-12-22T01:52:45.006Z",
   "scanned": 58,
   "quiet": 13,
