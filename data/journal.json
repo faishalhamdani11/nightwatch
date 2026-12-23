@@ -1,5 +1,47 @@
 [
  {
+  "at": "2026-12-23T01:45:53.683Z",
+  "scanned": 56,
+  "quiet": 15,
+  "sol": {
+   "usd": 58.92,
+   "change24h": 2.6464296149941853
+  },
+  "escalated": [
+   {
+    "symbol": "Pilly",
+    "mint": "5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump",
+    "score": 100,
+    "headline": "An hour of volume rivals the pool"
+   },
+   {
+    "symbol": "Qavvi",
+    "mint": "F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump",
+    "score": 100,
+    "headline": "An hour of volume rivals the pool"
+   },
+   {
+    "symbol": "GRINCH",
+    "mint": "6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump",
+    "score": 93,
+    "headline": "Sharp 1-hour drop"
+   },
+   {
+    "symbol": "Light",
+    "mint": "C1qyL1Q6eDgiABxk2GVXHCzdHWbZqjXZZnQkqpCVpump",
+    "score": 81,
+    "headline": "Moved hard since last patrol"
+   },
+   {
+    "symbol": "OBLIT",
+    "mint": "6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR",
+    "score": 80,
+    "headline": "Pool turned over many times today"
+   }
+  ],
+  "suppressed": 36
+ },
+ {
   "at": "2026-12-22T21:42:27.468Z",
   "scanned": 59,
   "quiet": 13,
