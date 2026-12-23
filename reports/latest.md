@@ -1,113 +1,117 @@
-# NightWatch patrol — 2026-12-23T01:45:53.683Z
+# NightWatch patrol — 2026-12-23T07:54:15.055Z
 
-Scanned **56** Solana pools (60 records before de-duplication). **5** worth waking you for, **36** suppressed with reasons, **15** quiet. SOL $58.92 (+2.6% 24h).
+Scanned **59** Solana pools (60 records before de-duplication). **5** worth waking you for, **38** suppressed with reasons, **16** quiet. SOL $59.07 (+3.7% 24h).
 
 Data by CoinGecko API, read via GeckoTerminal (CoinGecko on-chain, keyless). Monitoring only — not financial advice, no trades, no wallet.
 
-## Pilly — An hour of volume rivals the pool (score 100/100)
+## Qavvi — An hour of volume rivals the pool (score 100/100)
 
-Pilly / PUMP on pumpswap · price $0.000282 · reserve $54,663 · mint `5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump`
+Qavvi / SOL on pumpswap · price $0.000163 · reserve $28,567 · mint `F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump`
 
-- **An hour of volume rivals the pool** (+20): $87,418 traded in 1h against $54,663 reserve (1.60x)
-- **Sharp 1-hour drop** (+19): price -31.9% in 1h, now $0.000282
-- **Liquidity draining since last patrol** (+18): reserve $66,972 -> $54,663 (-18.4%) in the agent's own memory
-- **Pool turned over many times today** (+16): $3.69M in 24h = 67.5x the $54,663 reserve
-- **Moved hard since last patrol** (+15): -24.1% since the agent last saw it ($0.000372 -> $0.000282)
-- **6-hour slide** (+13): price -47.4% in 6h
-- **Crowd arrived** (+6): 532 unique traders in 1h
+- **An hour of volume rivals the pool** (+20): $41,322 traded in 1h against $28,567 reserve (1.45x)
+- **Moved hard since last patrol** (+20): +51.4% since the agent last saw it ($0.000108 -> $0.000163)
+- **6-hour run** (+17): price +70.1% in 6h
+- **Pool turned over many times today** (+16): $1.08M in 24h = 37.7x the $28,567 reserve
+- **Extreme 24-hour move** (+12): price +636.4% in 24h
+- **Brand-new pool with real money in it** (+12): pool is 14.1 hours old with $28,567 reserve
+- **Crowd arrived** (+6): 388 unique traders in 1h
 
 Decision: score 100 cleared the wake threshold of 55.
 
-## Qavvi — An hour of volume rivals the pool (score 100/100)
+## GRINCH — Moved hard since last patrol (score 95/100)
 
-Qavvi / SOL on pumpswap · price $0.000108 · reserve $22,280 · mint `F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump`
+GRINCH / SOL on pumpswap · price $0.000141 · reserve $26,753 · mint `6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump`
 
-- **An hour of volume rivals the pool** (+20): $33,702 traded in 1h against $22,280 reserve (1.51x)
-- **Moved hard since last patrol** (+20): +89.8% since the agent last saw it ($0.0000567 -> $0.000108)
-- **6-hour run** (+18): price +186.4% in 6h
-- **Pool turned over many times today** (+16): $924,599 in 24h = 41.5x the $22,280 reserve
-- **Extreme 24-hour move** (+12): price +371.5% in 24h
-- **Liquidity surging since last patrol** (+10): reserve $15,945 -> $22,280 (+39.7%) in the agent's own memory
-- **Crowd arrived** (+6): 380 unique traders in 1h
+- **Moved hard since last patrol** (+20): +95.3% since the agent last saw it ($0.0000723 -> $0.000141)
+- **Pool turned over many times today** (+16): $1.50M in 24h = 56.0x the $26,753 reserve
+- **6-hour run** (+13): price +49.7% in 6h
+- **Extreme 24-hour move** (+12): price +563.8% in 24h
+- **An hour of volume rivals the pool** (+12): $9,791 traded in 1h against $26,753 reserve (0.37x)
+- **Brand-new pool with real money in it** (+12): pool is 19.4 hours old with $26,753 reserve
+- **Liquidity surging since last patrol** (+10): reserve $19,869 -> $26,753 (+34.6%) in the agent's own memory
 
-Decision: broke its cooldown: score jumped from 84 to 100.
+Decision: score 95 cleared the wake threshold of 55.
 
-## GRINCH — Sharp 1-hour drop (score 93/100)
+## Grinch — Pool turned over many times today (score 90/100)
 
-GRINCH / SOL on pumpswap · price $0.0000723 · reserve $19,869 · mint `6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump`
+Grinch / SOL on pumpswap · price $0.000442 · reserve $51,049 · mint `FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler`
 
-- **Sharp 1-hour drop** (+22): price -42.2% in 1h, now $0.0000723
-- **An hour of volume rivals the pool** (+20): $35,398 traded in 1h against $19,869 reserve (1.78x)
-- **Pool turned over many times today** (+16): $1.40M in 24h = 70.6x the $19,869 reserve
-- **6-hour slide** (+11): price -30.3% in 6h
-- **Buyers dominate the hour** (+10): 553 buys vs 307 sells in 1h (64% one way)
-- **Extreme 24-hour move** (+8): price +276.8% in 24h
-- **Crowd arrived** (+6): 410 unique traders in 1h
+- **Pool turned over many times today** (+16): $5.93M in 24h = 116.1x the $51,049 reserve
+- **Sharp 1-hour jump** (+15): price +19.8% in 1h, now $0.000442
+- **An hour of volume rivals the pool** (+15): $38,159 traded in 1h against $51,049 reserve (0.75x)
+- **Extreme 24-hour move** (+14): price +1791.6% in 24h
+- **Brand-new pool with real money in it** (+12): pool is 19.8 hours old with $51,049 reserve
+- **Moved hard since last patrol** (+12): +13.6% since the agent last saw it ($0.000389 -> $0.000442)
+- **Crowd arrived** (+6): 454 unique traders in 1h
 
-Decision: score 93 cleared the wake threshold of 55.
+Decision: score 90 cleared the wake threshold of 55.
 
-## Light — Moved hard since last patrol (score 81/100)
+## DOUGH — An hour of volume rivals the pool (score 87/100)
 
-Light / SOL on pumpswap · price $0.0000454 · reserve $14,290 · mint `C1qyL1Q6eDgiABxk2GVXHCzdHWbZqjXZZnQkqpCVpump`
+DOUGH / SOL on pumpswap · price $0.0000565 · reserve $15,293 · mint `H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ`
 
-- **Moved hard since last patrol** (+20): +40.5% since the agent last saw it ($0.0000323 -> $0.0000454)
-- **An hour of volume rivals the pool** (+19): $15,284 traded in 1h against $14,290 reserve (1.07x)
-- **Pool turned over many times today** (+16): $1.01M in 24h = 70.5x the $14,290 reserve
-- **Sharp 1-hour drop** (+13): price -14.7% in 1h, now $0.0000454
-- **6-hour run** (+13): price +43.9% in 6h
+- **An hour of volume rivals the pool** (+20): $105,481 traded in 1h against $15,293 reserve (6.90x)
+- **Sharp 1-hour jump** (+19): price +32.8% in 1h, now $0.0000565
+- **6-hour run** (+18): price +182.6% in 6h
+- **Pool turned over many times today** (+16): $556,337 in 24h = 36.4x the $15,293 reserve
+- **Extreme 24-hour move** (+8): price +182.6% in 24h
+- **Crowd arrived** (+6): 779 unique traders in 1h
 
-Decision: score 81 cleared the wake threshold of 55.
+Decision: score 87 cleared the wake threshold of 55.
 
-## OBLIT — Pool turned over many times today (score 80/100)
+## SYRUP — An hour of volume rivals the pool (score 85/100)
 
-OBLIT / SOL on pumpswap · price $0.000194 · reserve $33,025 · mint `6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR`
+SYRUP / SOL on pumpswap · price $0.000126 · reserve $25,206 · mint `R5cJa46bYHMYrX1uCapJoHths1Y5Pd1uDtxbYZSyrUp`
 
-- **Pool turned over many times today** (+16): $1.15M in 24h = 34.8x the $33,025 reserve
-- **Liquidity draining since last patrol** (+16): reserve $37,646 -> $33,025 (-12.3%) in the agent's own memory
-- **6-hour slide** (+14): price -50.1% in 6h
-- **An hour of volume rivals the pool** (+14): $19,738 traded in 1h against $33,025 reserve (0.60x)
-- **Moved hard since last patrol** (+14): -20.3% since the agent last saw it ($0.000243 -> $0.000194)
-- **Crowd arrived** (+6): 231 unique traders in 1h
+- **An hour of volume rivals the pool** (+16): $19,414 traded in 1h against $25,206 reserve (0.77x)
+- **Pool turned over many times today** (+16): $1.70M in 24h = 67.4x the $25,206 reserve
+- **6-hour slide** (+13): price -45.8% in 6h
+- **Extreme 24-hour move** (+12): price +405.0% in 24h
+- **Brand-new pool with real money in it** (+12): pool is 12.0 hours old with $25,206 reserve
+- **Buyers dominate the hour** (+10): 506 buys vs 253 sells in 1h (67% one way)
+- **Crowd arrived** (+6): 283 unique traders in 1h
 
-Decision: score 80 cleared the wake threshold of 55.
+Decision: score 85 cleared the wake threshold of 55.
 
 ## Suppressed, and why
 
 | Token | Score | Headline | Why it stayed quiet |
 |---|---:|---|---|
-| Grinch | 100 | An hour of volume rivals the pool | already alerted at 2026-12-22T21:42:27.468Z (score 98); 100 is not 15+ points worse, so the 6h cooldown holds |
-| L2E | 96 | Liquidity draining since last patrol | reserve $8,513 is under the $10,000 floor — too thin to trust |
-| oli | 61 | Liquidity draining since last patrol | reserve $4,820 is under the $10,000 floor — too thin to trust |
-| Achi | 60 | Liquidity draining since last patrol | real, but the 5-alert cap for one patrol was already full of worse incidents |
-| SOLC | 55 | An hour of volume rivals the pool | real, but the 5-alert cap for one patrol was already full of worse incidents |
-| BUNK | 53 | Pool turned over many times today | reserve $7,245 is under the $10,000 floor — too thin to trust |
-| RYOSHI | 50 | Pool turned over many times today | score 50 is under the wake threshold of 55 |
-| JSTR | 48 | Sharp 1-hour jump | reserve $2,856 is under the $10,000 floor — too thin to trust |
-| Dog Think | 48 | Sharp 1-hour jump | reserve $3,125 is under the $10,000 floor — too thin to trust |
-| MCLAWS | 48 | Sharp 1-hour jump | reserve $4,855 is under the $10,000 floor — too thin to trust |
-| Cheese | 47 | Pool turned over many times today | score 47 is under the wake threshold of 55 |
-| ZOL | 46 | Moved hard since last patrol | score 46 is under the wake threshold of 55 |
-| SI18 | 40 | Sharp 1-hour drop | reserve $924 is under the $10,000 floor — too thin to trust |
+| $CDNC | 76 | Sharp 1-hour drop | reserve $11.19 is under the $10,000 floor — too thin to trust |
+| SOLG | 72 | An hour of volume rivals the pool | real, but the 5-alert cap for one patrol was already full of worse incidents |
+| RYOSHI | 71 | Sharp 1-hour drop | real, but the 5-alert cap for one patrol was already full of worse incidents |
+| Kit | 70 | Sharp 1-hour jump | reserve $1,302 is under the $10,000 floor — too thin to trust |
+| Light | 63 | Liquidity draining since last patrol | real, but the 5-alert cap for one patrol was already full of worse incidents |
+| BANTHROPIC | 62 | Liquidity draining since last patrol | reserve $1,880 is under the $10,000 floor — too thin to trust |
+| 20267 | 61 | Moved hard since last patrol | real, but the 5-alert cap for one patrol was already full of worse incidents |
+| USERZERO | 51 | Sharp 1-hour jump | reserve $4,317 is under the $10,000 floor — too thin to trust |
+| FISH | 48 | Sharp 1-hour jump | reserve $3,247 is under the $10,000 floor — too thin to trust |
+| Pilly | 47 | Pool turned over many times today | score 47 is under the wake threshold of 55 |
+| L2E | 46 | Pool turned over many times today | reserve $9,975 is under the $10,000 floor — too thin to trust |
+| oli | 46 | Pool turned over many times today | reserve $4,193 is under the $10,000 floor — too thin to trust |
+| ZOL | 43 | Liquidity draining since last patrol | score 43 is under the wake threshold of 55 |
+| ZOREK | 40 | Sharp 1-hour drop | reserve $190 is under the $10,000 floor — too thin to trust |
+| TOAD | 40 | Sharp 1-hour drop | reserve $467 is under the $10,000 floor — too thin to trust |
+| SOLC | 39 | Pool turned over many times today | score 39 is under the wake threshold of 55 |
 | ZEC | 39 | Pool turned over many times today | score 39 is under the wake threshold of 55 |
-| CLINT | 36 | An hour of volume rivals the pool | score 36 is under the wake threshold of 55 |
-| ULTRA | 35 | Sharp 1-hour jump | reserve $1,882 is under the $10,000 floor — too thin to trust |
-| KESTREL | 34 | 6-hour slide | reserve $2,504 is under the $10,000 floor — too thin to trust |
-| 20267 | 33 | Pool turned over many times today | score 33 is under the wake threshold of 55 |
-| TOASTER | 33 | An hour of volume rivals the pool | reserve $1,342 is under the $10,000 floor — too thin to trust |
-| Pnut | 32 | Moved hard since last patrol | score 32 is under the wake threshold of 55 |
-| TOASTER | 32 | An hour of volume rivals the pool | reserve $1,995 is under the $10,000 floor — too thin to trust |
-| JOB | 31 | An hour of volume rivals the pool | score 31 is under the wake threshold of 55 |
-| TOASTER | 30 | An hour of volume rivals the pool | reserve $1,352 is under the $10,000 floor — too thin to trust |
-| MEOWI | 24 | Moved hard since last patrol | score 24 is under the wake threshold of 55 |
-| RATTLE | 23 | Moved hard since last patrol | score 23 is under the wake threshold of 55 |
-| CLANKER | 22 | Moved hard since last patrol | score 22 is under the wake threshold of 55 |
+| $CTBRC | 38 | Sharp 1-hour drop | reserve $630 is under the $10,000 floor — too thin to trust |
+| Clint | 37 | Sharp 1-hour jump | score 37 is under the wake threshold of 55 |
+| cap | 36 | Sharp 1-hour jump | reserve $1,982 is under the $10,000 floor — too thin to trust |
+| Qoomer | 36 | An hour of volume rivals the pool | reserve $1,620 is under the $10,000 floor — too thin to trust |
+| JOB | 30 | Pool turned over many times today | score 30 is under the wake threshold of 55 |
+| BUNK | 29 | Pool turned over many times today | reserve $6,502 is under the $10,000 floor — too thin to trust |
+| OBLIT | 29 | Pool turned over many times today | score 29 is under the wake threshold of 55 |
+| MEOWI | 27 | Moved hard since last patrol | score 27 is under the wake threshold of 55 |
+| GRIFFAIN | 22 | Moved hard since last patrol | score 22 is under the wake threshold of 55 |
+| USELESS | 20 | Sellers dominate the hour | score 20 is under the wake threshold of 55 |
+| WETH | 20 | Sellers dominate the hour | score 20 is under the wake threshold of 55 |
+| CARDS | 20 | Buyers dominate the hour | score 20 is under the wake threshold of 55 |
 | neet | 20 | Buyers dominate the hour | score 20 is under the wake threshold of 55 |
-| SPCX | 20 | Sellers dominate the hour | score 20 is under the wake threshold of 55 |
-| testicle | 17 | Moved hard since last patrol | score 17 is under the wake threshold of 55 |
-| $CAT | 17 | Sharp 1-hour jump | reserve $1,315 is under the $10,000 floor — too thin to trust |
-| AgenC | 16 | Buyers dominate the hour | score 16 is under the wake threshold of 55 |
-| CLAUDIA | 16 | Sellers dominate the hour | score 16 is under the wake threshold of 55 |
-| mihao | 16 | Buyers dominate the hour | score 16 is under the wake threshold of 55 |
-| mmrich | 16 | Sharp 1-hour jump | reserve $2,524 is under the $10,000 floor — too thin to trust |
-| HPD | 13 | An hour of volume rivals the pool | reserve $1,352 is under the $10,000 floor — too thin to trust |
-| HATM | 11 | An hour of volume rivals the pool | reserve $1,318 is under the $10,000 floor — too thin to trust |
+| GrenCAT | 18 | Sharp 1-hour drop | reserve $1,316 is under the $10,000 floor — too thin to trust |
+| BOB | 17 | Sharp 1-hour drop | score 17 is under the wake threshold of 55 |
+| orion | 17 | An hour of volume rivals the pool | reserve $1,462 is under the $10,000 floor — too thin to trust |
+| KESTREL | 16 | Pool turned over many times today | reserve $2,521 is under the $10,000 floor — too thin to trust |
+| Cheese | 16 | Pool turned over many times today | score 16 is under the wake threshold of 55 |
+| $GOAT | 13 | Sharp 1-hour drop | reserve $917 is under the $10,000 floor — too thin to trust |
+| Qavvi | 12 | An hour of volume rivals the pool | reserve $0.822 is under the $10,000 floor — too thin to trust |
+| Achi | 9 | Pool turned over many times today | score 9 is under the wake threshold of 55 |
