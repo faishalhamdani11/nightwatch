@@ -1,5 +1,47 @@
 [
  {
+  "at": "2026-12-24T08:51:14.087Z",
+  "scanned": 57,
+  "quiet": 13,
+  "sol": {
+   "usd": 60.15,
+   "change24h": 1.8779901383503594
+  },
+  "escalated": [
+   {
+    "symbol": "Ladder",
+    "mint": "4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump",
+    "score": 100,
+    "headline": "Sharp 1-hour jump"
+   },
+   {
+    "symbol": "PLAY",
+    "mint": "5UPrufCVfQRnBzpsUxzBmG9iCWLRmhM9VU1UHKJdhdqC",
+    "score": 93,
+    "headline": "An hour of volume rivals the pool"
+   },
+   {
+    "symbol": "Grinch",
+    "mint": "FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler",
+    "score": 89,
+    "headline": "Moved hard since last patrol"
+   },
+   {
+    "symbol": "MEOWI",
+    "mint": "Bwwc9n2mPn1k5rGv6UjAudiPPYmQpSzYevddjdmHpump",
+    "score": 86,
+    "headline": "Liquidity draining since last patrol"
+   },
+   {
+    "symbol": "GRINCH",
+    "mint": "6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump",
+    "score": 86,
+    "headline": "Moved hard since last patrol"
+   }
+  ],
+  "suppressed": 39
+ },
+ {
   "at": "2026-12-24T01:56:10.065Z",
   "scanned": 58,
   "quiet": 14,
