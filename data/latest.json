@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T16:35:07.005Z",
+ "at": "2026-12-25T21:37:48.735Z",
  "via": "GeckoTerminal (CoinGecko on-chain, keyless)",
  "endpoints": [
   "geckoterminal/v2/networks/solana/trending_pools?include=base_token,quote_token,dex&page=1",
@@ -8,12 +8,12 @@
   "coingecko/simple/price?ids=solana"
  ],
  "sol": {
-  "usd": 60.95,
-  "change24h": -0.9543442660220685
+  "usd": 61.13,
+  "change24h": 1.5417524763092798
  },
  "raw": 60,
- "scanned": 51,
- "quiet": 14,
+ "scanned": 57,
+ "quiet": 12,
  "policy": {
   "minReserveUsd": 10000,
   "wakeScore": 55,
@@ -21,39 +21,39 @@
   "cooldownHours": 6,
   "escalationJump": 15
  },
- "memoryBefore": 1124,
+ "memoryBefore": 1143,
  "escalated": [
   {
-   "mint": "FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump",
-   "symbol": "JELLYT",
-   "name": "JellyTerminal",
-   "pool": "AgxsVbL9y1CEs68JF8N5aGUTauv9QtUXqGysChfHTsmv",
-   "poolName": "JELLYT / SOL",
+   "mint": "2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump",
+   "symbol": "TAPP",
+   "name": "tapp",
+   "pool": "HQoce93WzqivuD65QCUzKJwTAoW1D1HeRWSSwqU4gBfN",
+   "poolName": "TAPP / SOL",
    "dex": "pumpswap",
-   "createdAt": "2026-12-25T03:09:26Z",
-   "price": 0.0011585435539343083,
-   "fdv": 1104794.00353077,
-   "reserve": 83038.1867,
+   "createdAt": "2026-12-25T16:39:27Z",
+   "price": 0.0006885629282061601,
+   "fdv": 687693.9607,
+   "reserve": 62957.8849,
    "change": {
-    "h1": 18.465,
-    "h6": 23.059,
-    "h24": 4372.122
+    "h1": -31,
+    "h6": 2525.194,
+    "h24": 2525.194
    },
    "volume": {
-    "h1": 129078.655082751,
-    "h6": 1281774.29345904,
-    "h24": 4238291.47379216
+    "h1": 435144.524756154,
+    "h6": 3749792.62103657,
+    "h24": 3749792.62103657
    },
    "tx": {
     "h1": {
-     "buys": 1429,
-     "sells": 1211,
-     "traders": 1069
+     "buys": 5075,
+     "sells": 3277,
+     "traders": 2808
     },
     "h24": {
-     "buys": 43988,
-     "sells": 35417,
-     "traders": 10381
+     "buys": 51656,
+     "sells": 36338,
+     "traders": 11416
     }
    },
    "sources": [
@@ -67,923 +67,54 @@
      "kind": "volume",
      "label": "An hour of volume rivals the pool",
      "points": 20,
-     "evidence": "$129,079 traded in 1h against $83,038 reserve (1.55x)"
-    },
-    {
-     "id": "since-last",
-     "kind": "price",
-     "label": "Moved hard since last patrol",
-     "points": 20,
-     "evidence": "+224.3% since the agent last saw it ($0.000357 -> $0.00116)"
-    },
-    {
-     "id": "turnover-24h",
-     "kind": "volume",
-     "label": "Pool turned over many times today",
-     "points": 16,
-     "evidence": "$4.24M in 24h = 51.0x the $83,038 reserve"
+     "evidence": "$435,145 traded in 1h against $62,958 reserve (6.91x)"
     },
     {
      "id": "shock-1h",
      "kind": "price",
-     "label": "Sharp 1-hour jump",
-     "points": 14,
-     "evidence": "price +18.5% in 1h, now $0.00116"
-    },
-    {
-     "id": "shock-24h",
-     "kind": "price",
-     "label": "Extreme 24-hour move",
-     "points": 14,
-     "evidence": "price +4372.1% in 24h"
-    },
-    {
-     "id": "new-pool",
-     "kind": "new",
-     "label": "Brand-new pool with real money in it",
-     "points": 12,
-     "evidence": "pool is 13.4 hours old with $83,038 reserve"
-    },
-    {
-     "id": "reserve-surge",
-     "kind": "liquidity",
-     "label": "Liquidity surging since last patrol",
-     "points": 10,
-     "evidence": "reserve $45,458 -> $83,038 (+82.7%) in the agent's own memory"
-    },
-    {
-     "id": "crowd",
-     "kind": "flow",
-     "label": "Crowd arrived",
-     "points": 6,
-     "evidence": "1,069 unique traders in 1h"
-    }
-   ],
-   "headline": "An hour of volume rivals the pool",
-   "decision": "escalated",
-   "reason": "score 100 cleared the wake threshold of 55"
-  },
-  {
-   "mint": "GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump",
-   "symbol": "2099",
-   "name": "Solana 2099",
-   "pool": "9MToeb1eyb6R36TtKTZt9kX6Lp4TsHdiKrnv62raKosK",
-   "poolName": "2099 / SOL",
-   "dex": "pumpswap",
-   "createdAt": "2026-12-25T03:28:22Z",
-   "price": 0.00011671732967454847,
-   "fdv": 100935.305744474,
-   "reserve": 23619.6117,
-   "change": {
-    "h1": 17.805,
-    "h6": -38.983,
-    "h24": 289.198
-   },
-   "volume": {
-    "h1": 37364.2282574553,
-    "h6": 271659.017699407,
-    "h24": 2595366.33523868
-   },
-   "tx": {
-    "h1": {
-     "buys": 635,
-     "sells": 470,
-     "traders": 552
-    },
-    "h24": {
-     "buys": 45816,
-     "sells": 32715,
-     "traders": 10289
-    }
-   },
-   "sources": [
-    "trending"
-   ],
-   "score": 100,
-   "credibility": 0,
-   "signals": [
-    {
-     "id": "volume-1h",
-     "kind": "volume",
-     "label": "An hour of volume rivals the pool",
-     "points": 20,
-     "evidence": "$37,364 traded in 1h against $23,620 reserve (1.58x)"
-    },
-    {
-     "id": "reserve-drain",
-     "kind": "liquidity",
-     "label": "Liquidity draining since last patrol",
+     "label": "Sharp 1-hour drop",
      "points": 19,
-     "evidence": "reserve $30,810 -> $23,620 (-23.3%) in the agent's own memory"
-    },
-    {
-     "id": "since-last",
-     "kind": "price",
-     "label": "Moved hard since last patrol",
-     "points": 18,
-     "evidence": "-34.8% since the agent last saw it ($0.000179 -> $0.000117)"
-    },
-    {
-     "id": "turnover-24h",
-     "kind": "volume",
-     "label": "Pool turned over many times today",
-     "points": 16,
-     "evidence": "$2.60M in 24h = 109.9x the $23,620 reserve"
-    },
-    {
-     "id": "shock-1h",
-     "kind": "price",
-     "label": "Sharp 1-hour jump",
-     "points": 14,
-     "evidence": "price +17.8% in 1h, now $0.000117"
-    },
-    {
-     "id": "shock-6h",
-     "kind": "price",
-     "label": "6-hour slide",
-     "points": 12,
-     "evidence": "price -39.0% in 6h"
-    },
-    {
-     "id": "shock-24h",
-     "kind": "price",
-     "label": "Extreme 24-hour move",
-     "points": 8,
-     "evidence": "price +289.2% in 24h"
-    },
-    {
-     "id": "crowd",
-     "kind": "flow",
-     "label": "Crowd arrived",
-     "points": 6,
-     "evidence": "552 unique traders in 1h"
-    }
-   ],
-   "headline": "An hour of volume rivals the pool",
-   "decision": "escalated",
-   "reason": "score 100 cleared the wake threshold of 55"
-  },
-  {
-   "mint": "4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump",
-   "symbol": "SANT",
-   "name": "Santa Ant",
-   "pool": "BLSEbsevyDYKJaoVsyby2nMDrisoDx2GZLAoB5pUqeE2",
-   "poolName": "SANT / SOL",
-   "dex": "pumpswap",
-   "createdAt": "2026-12-25T04:30:19Z",
-   "price": 0.0010793440026817627,
-   "fdv": 1061325.33368054,
-   "reserve": 72251.411,
-   "change": {
-    "h1": 63.546,
-    "h6": 107.533,
-    "h24": 453.899
-   },
-   "volume": {
-    "h1": 282000.413590333,
-    "h6": 788603.179984732,
-    "h24": 1687751.16460779
-   },
-   "tx": {
-    "h1": {
-     "buys": 10615,
-     "sells": 5468,
-     "traders": 3766
-    },
-    "h24": {
-     "buys": 127712,
-     "sells": 37782,
-     "traders": 13827
-    }
-   },
-   "sources": [
-    "trending"
-   ],
-   "score": 100,
-   "credibility": 0,
-   "signals": [
-    {
-     "id": "shock-1h",
-     "kind": "price",
-     "label": "Sharp 1-hour jump",
-     "points": 22,
-     "evidence": "price +63.5% in 1h, now $0.00108"
-    },
-    {
-     "id": "volume-1h",
-     "kind": "volume",
-     "label": "An hour of volume rivals the pool",
-     "points": 20,
-     "evidence": "$282,000 traded in 1h against $72,251 reserve (3.90x)"
+     "evidence": "price -31.0% in 1h, now $0.000689"
     },
     {
      "id": "shock-6h",
      "kind": "price",
      "label": "6-hour run",
      "points": 18,
-     "evidence": "price +107.5% in 6h"
+     "evidence": "price +2525.2% in 6h"
     },
     {
      "id": "turnover-24h",
      "kind": "volume",
      "label": "Pool turned over many times today",
      "points": 16,
-     "evidence": "$1.69M in 24h = 23.4x the $72,251 reserve"
-    },
-    {
-     "id": "shock-24h",
-     "kind": "price",
-     "label": "Extreme 24-hour move",
-     "points": 12,
-     "evidence": "price +453.9% in 24h"
+     "evidence": "$3.75M in 24h = 59.6x the $62,958 reserve"
     },
     {
      "id": "new-pool",
      "kind": "new",
      "label": "Brand-new pool with real money in it",
-     "points": 12,
-     "evidence": "pool is 12.1 hours old with $72,251 reserve"
+     "points": 16,
+     "evidence": "pool is 5.0 hours old with $62,958 reserve"
     },
     {
-     "id": "flow",
-     "kind": "flow",
-     "label": "Buyers dominate the hour",
-     "points": 10,
-     "evidence": "10615 buys vs 5468 sells in 1h (66% one way)"
+     "id": "shock-24h",
+     "kind": "price",
+     "label": "Extreme 24-hour move",
+     "points": 14,
+     "evidence": "price +2525.2% in 24h"
     },
     {
      "id": "crowd",
      "kind": "flow",
      "label": "Crowd arrived",
      "points": 6,
-     "evidence": "3,766 unique traders in 1h"
+     "evidence": "2,808 unique traders in 1h"
     }
    ],
-   "headline": "Sharp 1-hour jump",
+   "headline": "An hour of volume rivals the pool",
    "decision": "escalated",
    "reason": "score 100 cleared the wake threshold of 55"
-  },
-  {
-   "mint": "8zD4ckMYmxGU9oMBtV2YeJAdyJMS5kduN2C63bTepump",
-   "symbol": "JESUS",
-   "name": "Santa Jesus",
-   "pool": "7WgbnzYPb82Zsg7HcLRrFeoH5AC3GnnEktrYx2ErUcNP",
-   "poolName": "JESUS / SOL",
-   "dex": "pumpswap",
-   "createdAt": "2026-12-25T03:31:48Z",
-   "price": 0.0003735244168914322,
-   "fdv": 382088.531452961,
-   "reserve": 49713.0177,
-   "change": {
-    "h1": -17.378,
-    "h6": -62.705,
-    "h24": 56.433
-   },
-   "volume": {
-    "h1": 67505.1816862524,
-    "h6": 461615.600554673,
-    "h24": 2278428.43442524
-   },
-   "tx": {
-    "h1": {
-     "buys": 9135,
-     "sells": 1713,
-     "traders": 3145
-    },
-    "h24": {
-     "buys": 86125,
-     "sells": 40957,
-     "traders": 12911
-    }
-   },
-   "sources": [
-    "trending"
-   ],
-   "score": 93,
-   "credibility": 0,
-   "signals": [
-    {
-     "id": "volume-1h",
-     "kind": "volume",
-     "label": "An hour of volume rivals the pool",
-     "points": 20,
-     "evidence": "$67,505 traded in 1h against $49,713 reserve (1.36x)"
-    },
-    {
-     "id": "turnover-24h",
-     "kind": "volume",
-     "label": "Pool turned over many times today",
-     "points": 16,
-     "evidence": "$2.28M in 24h = 45.8x the $49,713 reserve"
-    },
-    {
-     "id": "shock-6h",
-     "kind": "price",
-     "label": "6-hour slide",
-     "points": 15,
-     "evidence": "price -62.7% in 6h"
-    },
-    {
-     "id": "shock-1h",
-     "kind": "price",
-     "label": "Sharp 1-hour drop",
-     "points": 14,
-     "evidence": "price -17.4% in 1h, now $0.000374"
-    },
-    {
-     "id": "new-pool",
-     "kind": "new",
-     "label": "Brand-new pool with real money in it",
-     "points": 12,
-     "evidence": "pool is 13.1 hours old with $49,713 reserve"
-    },
-    {
-     "id": "flow",
-     "kind": "flow",
-     "label": "Buyers dominate the hour",
-     "points": 10,
-     "evidence": "9135 buys vs 1713 sells in 1h (84% one way)"
-    },
-    {
-     "id": "crowd",
-     "kind": "flow",
-     "label": "Crowd arrived",
-     "points": 6,
-     "evidence": "3,145 unique traders in 1h"
-    }
-   ],
-   "headline": "An hour of volume rivals the pool",
-   "decision": "escalated",
-   "reason": "score 93 cleared the wake threshold of 55"
-  },
-  {
-   "mint": "3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump",
-   "symbol": "DSI",
-   "name": "Digital Super Inu",
-   "pool": "DYPJ3TEHdf5T5F85DfQoDuJJRBgEh3K39pNUmWT6MecR",
-   "poolName": "DSI / SOL",
-   "dex": "pumpswap",
-   "createdAt": "2026-12-25T07:42:07Z",
-   "price": 0.00026471704056317324,
-   "fdv": 260727.592711099,
-   "reserve": 57104.4726,
-   "change": {
-    "h1": 1.123,
-    "h6": -41.841,
-    "h24": 275.986
-   },
-   "volume": {
-    "h1": 86206.4763505255,
-    "h6": 588387.097072787,
-    "h24": 1025875.14826257
-   },
-   "tx": {
-    "h1": {
-     "buys": 7121,
-     "sells": 2561,
-     "traders": 3691
-    },
-    "h24": {
-     "buys": 70654,
-     "sells": 36865,
-     "traders": 26978
-    }
-   },
-   "sources": [
-    "trending"
-   ],
-   "score": 84,
-   "credibility": 0,
-   "signals": [
-    {
-     "id": "volume-1h",
-     "kind": "volume",
-     "label": "An hour of volume rivals the pool",
-     "points": 20,
-     "evidence": "$86,206 traded in 1h against $57,104 reserve (1.51x)"
-    },
-    {
-     "id": "turnover-24h",
-     "kind": "volume",
-     "label": "Pool turned over many times today",
-     "points": 16,
-     "evidence": "$1.03M in 24h = 18.0x the $57,104 reserve"
-    },
-    {
-     "id": "shock-6h",
-     "kind": "price",
-     "label": "6-hour slide",
-     "points": 12,
-     "evidence": "price -41.8% in 6h"
-    },
-    {
-     "id": "new-pool",
-     "kind": "new",
-     "label": "Brand-new pool with real money in it",
-     "points": 12,
-     "evidence": "pool is 8.9 hours old with $57,104 reserve"
-    },
-    {
-     "id": "flow",
-     "kind": "flow",
-     "label": "Buyers dominate the hour",
-     "points": 10,
-     "evidence": "7121 buys vs 2561 sells in 1h (74% one way)"
-    },
-    {
-     "id": "shock-24h",
-     "kind": "price",
-     "label": "Extreme 24-hour move",
-     "points": 8,
-     "evidence": "price +276.0% in 24h"
-    },
-    {
-     "id": "crowd",
-     "kind": "flow",
-     "label": "Crowd arrived",
-     "points": 6,
-     "evidence": "3,691 unique traders in 1h"
-    }
-   ],
-   "headline": "An hour of volume rivals the pool",
-   "decision": "escalated",
-   "reason": "score 84 cleared the wake threshold of 55"
-  }
- ],
- "suppressed": [
-  {
-   "mint": "DepxqkLrKQeia7whYCFQMd7Zuzur3JshmVvg5a4eXL2v",
-   "symbol": "STAMP",
-   "name": "Jelly Stamps",
-   "pool": "A9o3GM22HHXydbpJa1XKkXqMHnSH2qFScK1ut3LJTSTS",
-   "poolName": "STAMP / SOL",
-   "dex": "pumpswap",
-   "createdAt": "2026-12-25T09:52:16Z",
-   "price": 0.00001745429915710232,
-   "fdv": 17454.29916,
-   "reserve": 8317.6949,
-   "change": {
-    "h1": -46.734,
-    "h6": -86.018,
-    "h24": -32.438
-   },
-   "volume": {
-    "h1": 16407.5514452799,
-    "h6": 399668.040001359,
-    "h24": 807096.001941222
-   },
-   "tx": {
-    "h1": {
-     "buys": 354,
-     "sells": 312,
-     "traders": 380
-    },
-    "h24": {
-     "buys": 13052,
-     "sells": 9970,
-     "traders": 3787
-    }
-   },
-   "sources": [
-    "trending"
-   ],
-   "score": 82,
-   "credibility": 0,
-   "signals": [
-    {
-     "id": "shock-1h",
-     "kind": "price",
-     "label": "Sharp 1-hour drop",
-     "points": 22,
-     "evidence": "price -46.7% in 1h, now $0.0000175"
-    },
-    {
-     "id": "volume-1h",
-     "kind": "volume",
-     "label": "An hour of volume rivals the pool",
-     "points": 20,
-     "evidence": "$16,408 traded in 1h against $8,318 reserve (1.97x)"
-    },
-    {
-     "id": "shock-6h",
-     "kind": "price",
-     "label": "6-hour slide",
-     "points": 18,
-     "evidence": "price -86.0% in 6h"
-    },
-    {
-     "id": "turnover-24h",
-     "kind": "volume",
-     "label": "Pool turned over many times today",
-     "points": 16,
-     "evidence": "$807,096 in 24h = 97.0x the $8,318 reserve"
-    },
-    {
-     "id": "crowd",
-     "kind": "flow",
-     "label": "Crowd arrived",
-     "points": 6,
-     "evidence": "380 unique traders in 1h"
-    }
-   ],
-   "headline": "Sharp 1-hour drop",
-   "decision": "suppressed",
-   "reason": "reserve $8,318 is under the $10,000 floor — too thin to trust"
-  },
-  {
-   "mint": "699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump",
-   "symbol": "ZECT",
-   "name": "ZecTerminal",
-   "pool": "BD78xDvYTnxaGBCyttGisNMY6pmz5kdMTuZvDLQiB5mF",
-   "poolName": "ZECT / ZEC",
-   "dex": "pumpswap",
-   "createdAt": "2026-12-24T09:06:18Z",
-   "price": 0.0004068266657402608,
-   "fdv": 388458.009383315,
-   "reserve": 62866.6806,
-   "change": {
-    "h1": 14.751,
-    "h6": -4.415,
-    "h24": 149.373
-   },
-   "volume": {
-    "h1": 58512.6958455387,
-    "h6": 436001.468693798,
-    "h24": 1354862.03800453
-   },
-   "tx": {
-    "h1": {
-     "buys": 502,
-     "sells": 397,
-     "traders": 501
-    },
-    "h24": {
-     "buys": 13370,
-     "sells": 10601,
-     "traders": 5401
-    }
-   },
-   "sources": [
-    "trending"
-   ],
-   "score": 72,
-   "credibility": 0,
-   "signals": [
-    {
-     "id": "volume-1h",
-     "kind": "volume",
-     "label": "An hour of volume rivals the pool",
-     "points": 17,
-     "evidence": "$58,513 traded in 1h against $62,867 reserve (0.93x)"
-    },
-    {
-     "id": "turnover-24h",
-     "kind": "volume",
-     "label": "Pool turned over many times today",
-     "points": 16,
-     "evidence": "$1.35M in 24h = 21.6x the $62,867 reserve"
-    },
-    {
-     "id": "shock-1h",
-     "kind": "price",
-     "label": "Sharp 1-hour jump",
-     "points": 13,
-     "evidence": "price +14.8% in 1h, now $0.000407"
-    },
-    {
-     "id": "since-last",
-     "kind": "price",
-     "label": "Moved hard since last patrol",
-     "points": 12,
-     "evidence": "+11.8% since the agent last saw it ($0.000364 -> $0.000407)"
-    },
-    {
-     "id": "shock-24h",
-     "kind": "price",
-     "label": "Extreme 24-hour move",
-     "points": 8,
-     "evidence": "price +149.4% in 24h"
-    },
-    {
-     "id": "crowd",
-     "kind": "flow",
-     "label": "Crowd arrived",
-     "points": 6,
-     "evidence": "501 unique traders in 1h"
-    }
-   ],
-   "headline": "An hour of volume rivals the pool",
-   "decision": "suppressed",
-   "reason": "real, but the 5-alert cap for one patrol was already full of worse incidents"
-  },
-  {
-   "mint": "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC",
-   "symbol": "SKYNET",
-   "name": "Skynet",
-   "pool": "GUQ5pwtaeQS7AKp6t8dm4jqXUHU2tWi78irp9TZLiCgH",
-   "poolName": "SKYNET / SOL",
-   "dex": "meteora",
-   "createdAt": "2026-12-22T11:10:31Z",
-   "price": 0.004305118917772872,
-   "fdv": 4297035.55864032,
-   "reserve": 93905.6833,
-   "change": {
-    "h1": -1.822,
-    "h6": -11.966,
-    "h24": -34.879
-   },
-   "volume": {
-    "h1": 34093.089523072,
-    "h6": 224895.103713226,
-    "h24": 1016694.03242675
-   },
-   "tx": {
-    "h1": {
-     "buys": 297,
-     "sells": 194,
-     "traders": 306
-    },
-    "h24": {
-     "buys": 8487,
-     "sells": 6572,
-     "traders": 5366
-    }
-   },
-   "sources": [
-    "trending"
-   ],
-   "score": 71,
-   "credibility": 0,
-   "signals": [
-    {
-     "id": "reserve-drain",
-     "kind": "liquidity",
-     "label": "Liquidity draining since last patrol",
-     "points": 26,
-     "evidence": "reserve $193,075 -> $93,906 (-51.4%) in the agent's own memory"
-    },
-    {
-     "id": "turnover-24h",
-     "kind": "volume",
-     "label": "Pool turned over many times today",
-     "points": 15,
-     "evidence": "$1.02M in 24h = 10.8x the $93,906 reserve"
-    },
-    {
-     "id": "volume-1h",
-     "kind": "volume",
-     "label": "An hour of volume rivals the pool",
-     "points": 12,
-     "evidence": "$34,093 traded in 1h against $93,906 reserve (0.36x)"
-    },
-    {
-     "id": "since-last",
-     "kind": "price",
-     "label": "Moved hard since last patrol",
-     "points": 12,
-     "evidence": "-14.9% since the agent last saw it ($0.00506 -> $0.00431)"
-    },
-    {
-     "id": "crowd",
-     "kind": "flow",
-     "label": "Crowd arrived",
-     "points": 6,
-     "evidence": "306 unique traders in 1h"
-    }
-   ],
-   "headline": "Liquidity draining since last patrol",
-   "decision": "suppressed",
-   "reason": "real, but the 5-alert cap for one patrol was already full of worse incidents"
-  },
-  {
-   "mint": "5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump",
-   "symbol": "Pilly",
-   "name": "Pilly",
-   "pool": "vYVCAUs1VBxVNJvsrLgVz6uH2RS2iQJTtZTLQwkgZ9D",
-   "poolName": "Pilly / PUMP",
-   "dex": "pumpswap",
-   "createdAt": "2026-12-21T23:56:47Z",
-   "price": 0.0010676005717609952,
-   "fdv": 1028995.97423048,
-   "reserve": 128950.4084,
-   "change": {
-    "h1": -0.853,
-    "h6": -2.235,
-    "h24": 44.621
-   },
-   "volume": {
-    "h1": 45998.1056754186,
-    "h6": 283789.7844711,
-    "h24": 1203400.60736735
-   },
-   "tx": {
-    "h1": {
-     "buys": 399,
-     "sells": 319,
-     "traders": 421
-    },
-    "h24": {
-     "buys": 10340,
-     "sells": 8092,
-     "traders": 4670
-    }
-   },
-   "sources": [
-    "trending"
-   ],
-   "score": 70,
-   "credibility": 6,
-   "signals": [
-    {
-     "id": "reserve-drain",
-     "kind": "liquidity",
-     "label": "Liquidity draining since last patrol",
-     "points": 17,
-     "evidence": "reserve $153,769 -> $128,950 (-16.1%) in the agent's own memory"
-    },
-    {
-     "id": "since-last",
-     "kind": "price",
-     "label": "Moved hard since last patrol",
-     "points": 16,
-     "evidence": "-26.5% since the agent last saw it ($0.00145 -> $0.00107)"
-    },
-    {
-     "id": "turnover-24h",
-     "kind": "volume",
-     "label": "Pool turned over many times today",
-     "points": 13,
-     "evidence": "$1.20M in 24h = 9.3x the $128,950 reserve"
-    },
-    {
-     "id": "volume-1h",
-     "kind": "volume",
-     "label": "An hour of volume rivals the pool",
-     "points": 12,
-     "evidence": "$45,998 traded in 1h against $128,950 reserve (0.36x)"
-    },
-    {
-     "id": "crowd",
-     "kind": "flow",
-     "label": "Crowd arrived",
-     "points": 6,
-     "evidence": "421 unique traders in 1h"
-    }
-   ],
-   "headline": "Liquidity draining since last patrol",
-   "decision": "suppressed",
-   "reason": "real, but the 5-alert cap for one patrol was already full of worse incidents"
-  },
-  {
-   "mint": "2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG",
-   "symbol": "HELP",
-   "name": "HELP SOMEBODY",
-   "pool": "HtZPyCXWLnoMGpN4Fn18bBxivGeD99xSvwVHdqvHcQ44",
-   "poolName": "HELP / SOL",
-   "dex": "pumpswap",
-   "createdAt": "2026-12-25T07:55:21Z",
-   "price": 0.002557451076282922,
-   "fdv": 2580018.7919133,
-   "reserve": 115932.1746,
-   "change": {
-    "h1": 3.142,
-    "h6": -12.528,
-    "h24": 9617.535
-   },
-   "volume": {
-    "h1": 59813.1306196432,
-    "h6": 947440.553093557,
-    "h24": 5180668.7374797
-   },
-   "tx": {
-    "h1": {
-     "buys": 649,
-     "sells": 407,
-     "traders": 565
-    },
-    "h24": {
-     "buys": 55108,
-     "sells": 35954,
-     "traders": 10016
-    }
-   },
-   "sources": [
-    "trending"
-   ],
-   "score": 67,
-   "credibility": 6,
-   "signals": [
-    {
-     "id": "turnover-24h",
-     "kind": "volume",
-     "label": "Pool turned over many times today",
-     "points": 16,
-     "evidence": "$5.18M in 24h = 44.7x the $115,932 reserve"
-    },
-    {
-     "id": "shock-24h",
-     "kind": "price",
-     "label": "Extreme 24-hour move",
-     "points": 14,
-     "evidence": "price +9617.5% in 24h"
-    },
-    {
-     "id": "volume-1h",
-     "kind": "volume",
-     "label": "An hour of volume rivals the pool",
-     "points": 13,
-     "evidence": "$59,813 traded in 1h against $115,932 reserve (0.52x)"
-    },
-    {
-     "id": "new-pool",
-     "kind": "new",
-     "label": "Brand-new pool with real money in it",
-     "points": 12,
-     "evidence": "pool is 8.7 hours old with $115,932 reserve"
-    },
-    {
-     "id": "crowd",
-     "kind": "flow",
-     "label": "Crowd arrived",
-     "points": 6,
-     "evidence": "565 unique traders in 1h"
-    }
-   ],
-   "headline": "Pool turned over many times today",
-   "decision": "suppressed",
-   "reason": "real, but the 5-alert cap for one patrol was already full of worse incidents"
-  },
-  {
-   "mint": "5gXkGQd3oEagc7gkRi2m19gpn9zNnkJyxqu5k2w6pump",
-   "symbol": "JESUS",
-   "name": "JESUS 1225",
-   "pool": "6RNuG2Pzfr5qHA5JUzXBqLn5m2MdfKHdJLCdnrpGFKN",
-   "poolName": "JESUS / SOL",
-   "dex": "pumpswap",
-   "createdAt": "2026-12-24T16:43:21Z",
-   "price": 0.0000477138330657269,
-   "fdv": 45618.5679091764,
-   "reserve": 13926.7537,
-   "change": {
-    "h1": -9.801,
-    "h6": -29.371,
-    "h24": 85.328
-   },
-   "volume": {
-    "h1": 835.9303397084,
-    "h6": 21961.4523010357,
-    "h24": 359308.98934563
-   },
-   "tx": {
-    "h1": {
-     "buys": 74,
-     "sells": 15,
-     "traders": 77
-    },
-    "h24": {
-     "buys": 8275,
-     "sells": 4746,
-     "traders": 2151
-    }
-   },
-   "sources": [
-    "trending"
-   ],
-   "score": 66,
-   "credibility": 0,
-   "signals": [
-    {
-     "id": "reserve-drain",
-     "kind": "liquidity",
-     "label": "Liquidity draining since last patrol",
-     "points": 20,
-     "evidence": "reserve $18,922 -> $13,927 (-26.4%) in the agent's own memory"
-    },
-    {
-     "id": "since-last",
-     "kind": "price",
-     "label": "Moved hard since last patrol",
-     "points": 20,
-     "evidence": "-44.8% since the agent last saw it ($0.0000864 -> $0.0000477)"
-    },
-    {
-     "id": "turnover-24h",
-     "kind": "volume",
-     "label": "Pool turned over many times today",
-     "points": 16,
-     "evidence": "$359,309 in 24h = 25.8x the $13,927 reserve"
-    },
-    {
-     "id": "flow",
-     "kind": "flow",
-     "label": "Buyers dominate the hour",
-     "points": 10,
-     "evidence": "74 buys vs 15 sells in 1h (83% one way)"
-    }
-   ],
-   "headline": "Liquidity draining since last patrol",
-   "decision": "suppressed",
-   "reason": "real, but the 5-alert cap for one patrol was already full of worse incidents"
   },
   {
    "mint": "8RXajqePTQccu34s3pmD4BMnHh152xuEzZgoqrhKPDGt",
@@ -993,597 +124,760 @@
    "poolName": "RACCT / SOL",
    "dex": "pumpswap",
    "createdAt": "2026-12-25T04:02:32Z",
-   "price": 0.00012779383411365444,
-   "fdv": 117536.211682908,
-   "reserve": 25546.7453,
+   "price": 0.0000623949247837301,
+   "fdv": 55334.5996130805,
+   "reserve": 17313.422,
    "change": {
-    "h1": -11.008,
-    "h6": -11.196,
-    "h24": 476.331
+    "h1": 4.894,
+    "h6": -52.37,
+    "h24": 171.329
    },
    "volume": {
-    "h1": 26356.6032553003,
-    "h6": 295657.93052844,
-    "h24": 1313266.0878912
+    "h1": 8977.6339232957,
+    "h6": 151882.117557966,
+    "h24": 1444193.51430334
    },
    "tx": {
     "h1": {
-     "buys": 425,
-     "sells": 282,
-     "traders": 411
+     "buys": 114,
+     "sells": 142,
+     "traders": 179
     },
     "h24": {
-     "buys": 15994,
-     "sells": 12632,
-     "traders": 4514
+     "buys": 17679,
+     "sells": 14029,
+     "traders": 4815
     }
    },
    "sources": [
     "trending"
    ],
-   "score": 64,
+   "score": 93,
    "credibility": 0,
    "signals": [
     {
-     "id": "volume-1h",
-     "kind": "volume",
-     "label": "An hour of volume rivals the pool",
-     "points": 18,
-     "evidence": "$26,357 traded in 1h against $25,547 reserve (1.03x)"
+     "id": "reserve-drain",
+     "kind": "liquidity",
+     "label": "Liquidity draining since last patrol",
+     "points": 22,
+     "evidence": "reserve $25,547 -> $17,313 (-32.2%) in the agent's own memory"
+    },
+    {
+     "id": "since-last",
+     "kind": "price",
+     "label": "Moved hard since last patrol",
+     "points": 20,
+     "evidence": "-51.2% since the agent last saw it ($0.000128 -> $0.0000624)"
     },
     {
      "id": "turnover-24h",
      "kind": "volume",
      "label": "Pool turned over many times today",
      "points": 16,
-     "evidence": "$1.31M in 24h = 51.4x the $25,547 reserve"
+     "evidence": "$1.44M in 24h = 83.4x the $17,313 reserve"
+    },
+    {
+     "id": "shock-6h",
+     "kind": "price",
+     "label": "6-hour slide",
+     "points": 14,
+     "evidence": "price -52.4% in 6h"
+    },
+    {
+     "id": "volume-1h",
+     "kind": "volume",
+     "label": "An hour of volume rivals the pool",
+     "points": 13,
+     "evidence": "$8,978 traded in 1h against $17,313 reserve (0.52x)"
     },
     {
      "id": "shock-24h",
      "kind": "price",
      "label": "Extreme 24-hour move",
+     "points": 8,
+     "evidence": "price +171.3% in 24h"
+    }
+   ],
+   "headline": "Liquidity draining since last patrol",
+   "decision": "escalated",
+   "reason": "score 93 cleared the wake threshold of 55"
+  },
+  {
+   "mint": "tWptfEUbftiQCSF54P1XErzXadDVYFvwZ43iQDgpump",
+   "symbol": "GOAT",
+   "name": "Greatest Of All Tech",
+   "pool": "4vYMspirbk2BwbLPMQnJi5GaHQwX4gqBbWCLDfC9pZPP",
+   "poolName": "GOAT / SOL",
+   "dex": "pumpswap",
+   "createdAt": "2026-12-25T18:23:52Z",
+   "price": 0.000269524664163217,
+   "fdv": 255610.05509704,
+   "reserve": 37347.3607,
+   "change": {
+    "h1": -6.558,
+    "h6": 1136.032,
+    "h24": 1136.032
+   },
+   "volume": {
+    "h1": 298566.044244039,
+    "h6": 1482208.11919842,
+    "h24": 1482208.11919842
+   },
+   "tx": {
+    "h1": {
+     "buys": 3643,
+     "sells": 2909,
+     "traders": 1875
+    },
+    "h24": {
+     "buys": 22842,
+     "sells": 17457,
+     "traders": 6295
+    }
+   },
+   "sources": [
+    "trending"
+   ],
+   "score": 90,
+   "credibility": 0,
+   "signals": [
+    {
+     "id": "volume-1h",
+     "kind": "volume",
+     "label": "An hour of volume rivals the pool",
+     "points": 20,
+     "evidence": "$298,566 traded in 1h against $37,347 reserve (7.99x)"
+    },
+    {
+     "id": "shock-6h",
+     "kind": "price",
+     "label": "6-hour run",
+     "points": 18,
+     "evidence": "price +1136.0% in 6h"
+    },
+    {
+     "id": "turnover-24h",
+     "kind": "volume",
+     "label": "Pool turned over many times today",
+     "points": 16,
+     "evidence": "$1.48M in 24h = 39.7x the $37,347 reserve"
+    },
+    {
+     "id": "new-pool",
+     "kind": "new",
+     "label": "Brand-new pool with real money in it",
+     "points": 16,
+     "evidence": "pool is 3.2 hours old with $37,347 reserve"
+    },
+    {
+     "id": "shock-24h",
+     "kind": "price",
+     "label": "Extreme 24-hour move",
+     "points": 14,
+     "evidence": "price +1136.0% in 24h"
+    },
+    {
+     "id": "crowd",
+     "kind": "flow",
+     "label": "Crowd arrived",
+     "points": 6,
+     "evidence": "1,875 unique traders in 1h"
+    }
+   ],
+   "headline": "An hour of volume rivals the pool",
+   "decision": "escalated",
+   "reason": "score 90 cleared the wake threshold of 55"
+  },
+  {
+   "mint": "699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump",
+   "symbol": "ZECT",
+   "name": "ZecTerminal",
+   "pool": "BD78xDvYTnxaGBCyttGisNMY6pmz5kdMTuZvDLQiB5mF",
+   "poolName": "ZECT / ZEC",
+   "dex": "pumpswap",
+   "createdAt": "2026-12-24T09:06:18Z",
+   "price": 0.00024322025150443587,
+   "fdv": 232044.636018261,
+   "reserve": 48893.6452,
+   "change": {
+    "h1": 9.707,
+    "h6": -31.378,
+    "h24": 12.348
+   },
+   "volume": {
+    "h1": 14458.4489222778,
+    "h6": 217994.614804225,
+    "h24": 1047189.35933448
+   },
+   "tx": {
+    "h1": {
+     "buys": 172,
+     "sells": 180,
+     "traders": 234
+    },
+    "h24": {
+     "buys": 10630,
+     "sells": 8248,
+     "traders": 4701
+    }
+   },
+   "sources": [
+    "trending"
+   ],
+   "score": 83,
+   "credibility": 0,
+   "signals": [
+    {
+     "id": "since-last",
+     "kind": "price",
+     "label": "Moved hard since last patrol",
+     "points": 20,
+     "evidence": "-40.2% since the agent last saw it ($0.000407 -> $0.000243)"
+    },
+    {
+     "id": "reserve-drain",
+     "kind": "liquidity",
+     "label": "Liquidity draining since last patrol",
+     "points": 19,
+     "evidence": "reserve $62,867 -> $48,894 (-22.2%) in the agent's own memory"
+    },
+    {
+     "id": "turnover-24h",
+     "kind": "volume",
+     "label": "Pool turned over many times today",
+     "points": 16,
+     "evidence": "$1.05M in 24h = 21.4x the $48,894 reserve"
+    },
+    {
+     "id": "shock-6h",
+     "kind": "price",
+     "label": "6-hour slide",
+     "points": 11,
+     "evidence": "price -31.4% in 6h"
+    },
+    {
+     "id": "volume-1h",
+     "kind": "volume",
+     "label": "An hour of volume rivals the pool",
+     "points": 11,
+     "evidence": "$14,458 traded in 1h against $48,894 reserve (0.30x)"
+    },
+    {
+     "id": "crowd",
+     "kind": "flow",
+     "label": "Crowd arrived",
+     "points": 6,
+     "evidence": "234 unique traders in 1h"
+    }
+   ],
+   "headline": "Moved hard since last patrol",
+   "decision": "escalated",
+   "reason": "score 83 cleared the wake threshold of 55"
+  },
+  {
+   "mint": "5gXkGQd3oEagc7gkRi2m19gpn9zNnkJyxqu5k2w6pump",
+   "symbol": "JESUS",
+   "name": "JESUS 1225",
+   "pool": "6RNuG2Pzfr5qHA5JUzXBqLn5m2MdfKHdJLCdnrpGFKN",
+   "poolName": "JESUS / SOL",
+   "dex": "pumpswap",
+   "createdAt": "2026-12-24T16:43:21Z",
+   "price": 0.00003134087230671206,
+   "fdv": 29964.5955861278,
+   "reserve": 11157.1981,
+   "change": {
+    "h1": 4.42,
+    "h6": -39.295,
+    "h24": -48.564
+   },
+   "volume": {
+    "h1": 3211.7224608855,
+    "h6": 19346.7588396692,
+    "h24": 95255.6852901973
+   },
+   "tx": {
+    "h1": {
+     "buys": 638,
+     "sells": 96,
+     "traders": 109
+    },
+    "h24": {
+     "buys": 4796,
+     "sells": 1639,
+     "traders": 856
+    }
+   },
+   "sources": [
+    "trending"
+   ],
+   "score": 82,
+   "credibility": 0,
+   "signals": [
+    {
+     "id": "reserve-drain",
+     "kind": "liquidity",
+     "label": "Liquidity draining since last patrol",
+     "points": 18,
+     "evidence": "reserve $13,927 -> $11,157 (-19.9%) in the agent's own memory"
+    },
+    {
+     "id": "since-last",
+     "kind": "price",
+     "label": "Moved hard since last patrol",
+     "points": 18,
+     "evidence": "-34.3% since the agent last saw it ($0.0000477 -> $0.0000313)"
+    },
+    {
+     "id": "turnover-24h",
+     "kind": "volume",
+     "label": "Pool turned over many times today",
+     "points": 13,
+     "evidence": "$95,256 in 24h = 8.5x the $11,157 reserve"
+    },
+    {
+     "id": "shock-6h",
+     "kind": "price",
+     "label": "6-hour slide",
      "points": 12,
-     "evidence": "price +476.3% in 24h"
+     "evidence": "price -39.3% in 6h"
+    },
+    {
+     "id": "volume-1h",
+     "kind": "volume",
+     "label": "An hour of volume rivals the pool",
+     "points": 11,
+     "evidence": "$3,212 traded in 1h against $11,157 reserve (0.29x)"
+    },
+    {
+     "id": "flow",
+     "kind": "flow",
+     "label": "Buyers dominate the hour",
+     "points": 10,
+     "evidence": "638 buys vs 96 sells in 1h (87% one way)"
+    }
+   ],
+   "headline": "Liquidity draining since last patrol",
+   "decision": "escalated",
+   "reason": "score 82 cleared the wake threshold of 55"
+  }
+ ],
+ "suppressed": [
+  {
+   "mint": "4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump",
+   "symbol": "SANT",
+   "name": "Santa Ant",
+   "pool": "BLSEbsevyDYKJaoVsyby2nMDrisoDx2GZLAoB5pUqeE2",
+   "poolName": "SANT / SOL",
+   "dex": "pumpswap",
+   "createdAt": "2026-12-25T04:30:19Z",
+   "price": 0.0005118529360530046,
+   "fdv": 507904.374558397,
+   "reserve": 50833.4067,
+   "change": {
+    "h1": 14.185,
+    "h6": -26.477,
+    "h24": 165.072
+   },
+   "volume": {
+    "h1": 219199.115053401,
+    "h6": 1279484.04787845,
+    "h24": 2696534.56215812
+   },
+   "tx": {
+    "h1": {
+     "buys": 13366,
+     "sells": 8310,
+     "traders": 3853
+    },
+    "h24": {
+     "buys": 190415,
+     "sells": 89343,
+     "traders": 14001
+    }
+   },
+   "sources": [
+    "trending"
+   ],
+   "score": 100,
+   "credibility": 0,
+   "signals": [
+    {
+     "id": "reserve-drain",
+     "kind": "liquidity",
+     "label": "Liquidity draining since last patrol",
+     "points": 21,
+     "evidence": "reserve $72,251 -> $50,833 (-29.6%) in the agent's own memory"
+    },
+    {
+     "id": "volume-1h",
+     "kind": "volume",
+     "label": "An hour of volume rivals the pool",
+     "points": 20,
+     "evidence": "$219,199 traded in 1h against $50,833 reserve (4.31x)"
+    },
+    {
+     "id": "since-last",
+     "kind": "price",
+     "label": "Moved hard since last patrol",
+     "points": 20,
+     "evidence": "-52.6% since the agent last saw it ($0.00108 -> $0.000512)"
+    },
+    {
+     "id": "turnover-24h",
+     "kind": "volume",
+     "label": "Pool turned over many times today",
+     "points": 16,
+     "evidence": "$2.70M in 24h = 53.0x the $50,833 reserve"
+    },
+    {
+     "id": "shock-1h",
+     "kind": "price",
+     "label": "Sharp 1-hour jump",
+     "points": 13,
+     "evidence": "price +14.2% in 1h, now $0.000512"
     },
     {
      "id": "new-pool",
      "kind": "new",
      "label": "Brand-new pool with real money in it",
      "points": 12,
-     "evidence": "pool is 12.5 hours old with $25,547 reserve"
-    },
-    {
-     "id": "crowd",
-     "kind": "flow",
-     "label": "Crowd arrived",
-     "points": 6,
-     "evidence": "411 unique traders in 1h"
-    }
-   ],
-   "headline": "An hour of volume rivals the pool",
-   "decision": "suppressed",
-   "reason": "real, but the 5-alert cap for one patrol was already full of worse incidents"
-  },
-  {
-   "mint": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
-   "symbol": "SOLC",
-   "name": "Solana Classic",
-   "pool": "3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC",
-   "poolName": "SOLC / SOL",
-   "dex": "pumpswap",
-   "createdAt": "2026-12-21T00:28:28Z",
-   "price": 0.0019877713194597804,
-   "fdv": 1926626.09540612,
-   "reserve": 129486.6641,
-   "change": {
-    "h1": 14.461,
-    "h6": 25.174,
-    "h24": -29.972
-   },
-   "volume": {
-    "h1": 40781.519857307,
-    "h6": 196489.324213288,
-    "h24": 775102.368386506
-   },
-   "tx": {
-    "h1": {
-     "buys": 392,
-     "sells": 258,
-     "traders": 320
-    },
-    "h24": {
-     "buys": 10087,
-     "sells": 4708,
-     "traders": 3779
-    }
-   },
-   "sources": [
-    "trending"
-   ],
-   "score": 61,
-   "credibility": 6,
-   "signals": [
-    {
-     "id": "since-last",
-     "kind": "price",
-     "label": "Moved hard since last patrol",
-     "points": 14,
-     "evidence": "+19.0% since the agent last saw it ($0.00167 -> $0.00199)"
-    },
-    {
-     "id": "shock-1h",
-     "kind": "price",
-     "label": "Sharp 1-hour jump",
-     "points": 13,
-     "evidence": "price +14.5% in 1h, now $0.00199"
-    },
-    {
-     "id": "volume-1h",
-     "kind": "volume",
-     "label": "An hour of volume rivals the pool",
-     "points": 11,
-     "evidence": "$40,782 traded in 1h against $129,487 reserve (0.31x)"
-    },
-    {
-     "id": "turnover-24h",
-     "kind": "volume",
-     "label": "Pool turned over many times today",
-     "points": 11,
-     "evidence": "$775,102 in 24h = 6.0x the $129,487 reserve"
-    },
-    {
-     "id": "crowd",
-     "kind": "flow",
-     "label": "Crowd arrived",
-     "points": 6,
-     "evidence": "320 unique traders in 1h"
-    }
-   ],
-   "headline": "Moved hard since last patrol",
-   "decision": "suppressed",
-   "reason": "real, but the 5-alert cap for one patrol was already full of worse incidents"
-  },
-  {
-   "mint": "3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump",
-   "symbol": "BEAT",
-   "name": "Heartbeat",
-   "pool": "12y22NrWKkEM7evms59xr8VFcBoLu1aqspmtv77DQXv2",
-   "poolName": "BEAT / SOL",
-   "dex": "pumpswap",
-   "createdAt": "2026-12-12T05:15:17Z",
-   "price": 0.00028626529115622994,
-   "fdv": 244386.15029294,
-   "reserve": 59810.6988,
-   "change": {
-    "h1": -13,
-    "h6": 23.901,
-    "h24": 81.437
-   },
-   "volume": {
-    "h1": 28255.7755961151,
-    "h6": 170955.770334424,
-    "h24": 318557.515971816
-   },
-   "tx": {
-    "h1": {
-     "buys": 998,
-     "sells": 913,
-     "traders": 259
-    },
-    "h24": {
-     "buys": 12817,
-     "sells": 13044,
-     "traders": 1190
-    }
-   },
-   "sources": [
-    "trending"
-   ],
-   "score": 54,
-   "credibility": 0,
-   "signals": [
-    {
-     "id": "shock-1h",
-     "kind": "price",
-     "label": "Sharp 1-hour drop",
-     "points": 13,
-     "evidence": "price -13.0% in 1h, now $0.000286"
-    },
-    {
-     "id": "volume-1h",
-     "kind": "volume",
-     "label": "An hour of volume rivals the pool",
-     "points": 13,
-     "evidence": "$28,256 traded in 1h against $59,811 reserve (0.47x)"
-    },
-    {
-     "id": "since-last",
-     "kind": "price",
-     "label": "Moved hard since last patrol",
-     "points": 12,
-     "evidence": "+12.4% since the agent last saw it ($0.000255 -> $0.000286)"
-    },
-    {
-     "id": "turnover-24h",
-     "kind": "volume",
-     "label": "Pool turned over many times today",
-     "points": 10,
-     "evidence": "$318,558 in 24h = 5.3x the $59,811 reserve"
-    },
-    {
-     "id": "crowd",
-     "kind": "flow",
-     "label": "Crowd arrived",
-     "points": 6,
-     "evidence": "259 unique traders in 1h"
-    }
-   ],
-   "headline": "Sharp 1-hour drop",
-   "decision": "suppressed",
-   "reason": "score 54 is under the wake threshold of 55"
-  },
-  {
-   "mint": "EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump",
-   "symbol": "Imagine",
-   "name": "Imagine Game Studio",
-   "pool": "4uUZpgTTnksnD8cwAD3wxsxPcPpxcKvoYwyKHLDfmon1",
-   "poolName": "Imagine / SOL",
-   "dex": "pumpswap",
-   "createdAt": "2026-08-14T18:55:22Z",
-   "price": 0.0010165311965804366,
-   "fdv": 963097.45448451,
-   "reserve": 91409.9224,
-   "change": {
-    "h1": -4.847,
-    "h6": -16.462,
-    "h24": -21.266
-   },
-   "volume": {
-    "h1": 12177.0027826441,
-    "h6": 123614.132374396,
-    "h24": 683011.369815937
-   },
-   "tx": {
-    "h1": {
-     "buys": 77,
-     "sells": 115,
-     "traders": 136
-    },
-    "h24": {
-     "buys": 4495,
-     "sells": 4325,
-     "traders": 2852
-    }
-   },
-   "sources": [
-    "trending"
-   ],
-   "score": 48,
-   "credibility": 0,
-   "signals": [
-    {
-     "id": "reserve-drain",
-     "kind": "liquidity",
-     "label": "Liquidity draining since last patrol",
-     "points": 18,
-     "evidence": "reserve $112,233 -> $91,410 (-18.6%) in the agent's own memory"
-    },
-    {
-     "id": "since-last",
-     "kind": "price",
-     "label": "Moved hard since last patrol",
-     "points": 18,
-     "evidence": "-32.6% since the agent last saw it ($0.00151 -> $0.00102)"
-    },
-    {
-     "id": "turnover-24h",
-     "kind": "volume",
-     "label": "Pool turned over many times today",
-     "points": 12,
-     "evidence": "$683,011 in 24h = 7.5x the $91,410 reserve"
-    }
-   ],
-   "headline": "Liquidity draining since last patrol",
-   "decision": "suppressed",
-   "reason": "score 48 is under the wake threshold of 55"
-  },
-  {
-   "mint": "CCbvx2vDXEQABm1yFaSaVprvS2MwKsp7WhTy6aGzJbCF",
-   "symbol": "MIDAS",
-   "name": "Midas",
-   "pool": "CoAHcU51uSixWpPWXLoQ3xvRxpyT36p737vLG4VmMKMk",
-   "poolName": "MIDAS / SOL",
-   "dex": "pump-fun",
-   "createdAt": "2026-12-25T16:34:38Z",
-   "price": 0.000004584018646548587,
-   "fdv": null,
-   "reserve": 2109.4245,
-   "change": {
-    "h1": 168.102,
-    "h6": 168.102,
-    "h24": 168.102
-   },
-   "volume": {
-    "h1": 22.4122859286,
-    "h6": 22.4122859286,
-    "h24": 22.4122859286
-   },
-   "tx": {
-    "h1": {
-     "buys": 10,
-     "sells": 5,
-     "traders": 3
-    },
-    "h24": {
-     "buys": 10,
-     "sells": 5,
-     "traders": 3
-    }
-   },
-   "sources": [
-    "new"
-   ],
-   "score": 48,
-   "credibility": 0,
-   "signals": [
-    {
-     "id": "shock-1h",
-     "kind": "price",
-     "label": "Sharp 1-hour jump",
-     "points": 22,
-     "evidence": "price +168.1% in 1h, now $0.00000458"
-    },
-    {
-     "id": "shock-6h",
-     "kind": "price",
-     "label": "6-hour run",
-     "points": 18,
-     "evidence": "price +168.1% in 6h"
+     "evidence": "pool is 17.1 hours old with $50,833 reserve"
     },
     {
      "id": "shock-24h",
      "kind": "price",
      "label": "Extreme 24-hour move",
      "points": 8,
-     "evidence": "price +168.1% in 24h"
+     "evidence": "price +165.1% in 24h"
+    },
+    {
+     "id": "crowd",
+     "kind": "flow",
+     "label": "Crowd arrived",
+     "points": 6,
+     "evidence": "3,853 unique traders in 1h"
     }
    ],
-   "headline": "Sharp 1-hour jump",
+   "headline": "Liquidity draining since last patrol",
    "decision": "suppressed",
-   "reason": "reserve $2,109 is under the $10,000 floor — too thin to trust"
+   "reason": "already alerted at 2026-12-25T16:35:07.005Z (score 100); 100 is not 15+ points worse, so the 6h cooldown holds"
   },
   {
-   "mint": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
-   "symbol": "JOB",
-   "name": "DogWifJob",
-   "pool": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
-   "poolName": "JOB / SOL",
+   "mint": "FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump",
+   "symbol": "JELLYT",
+   "name": "JellyTerminal",
+   "pool": "AgxsVbL9y1CEs68JF8N5aGUTauv9QtUXqGysChfHTsmv",
+   "poolName": "JELLYT / SOL",
    "dex": "pumpswap",
-   "createdAt": "2026-10-27T19:13:28Z",
-   "price": 0.0006082191540000808,
-   "fdv": 592456.004091657,
-   "reserve": 111601.0232,
+   "createdAt": "2026-12-25T03:09:26Z",
+   "price": 0.000494334312279433,
+   "fdv": 474521.110799482,
+   "reserve": 57012.2668,
    "change": {
-    "h1": -5.208,
-    "h6": -24.141,
-    "h24": -34.237
+    "h1": 21.595,
+    "h6": -42.72,
+    "h24": 1820.977
    },
    "volume": {
-    "h1": 45849.8182225723,
-    "h6": 317071.250299486,
-    "h24": 1100393.27463526
+    "h1": 93349.7889397439,
+    "h6": 832896.937909001,
+    "h24": 4955818.02273864
    },
    "tx": {
     "h1": {
-     "buys": 533,
-     "sells": 552,
-     "traders": 187
+     "buys": 1117,
+     "sells": 934,
+     "traders": 804
     },
     "h24": {
-     "buys": 11456,
-     "sells": 12322,
-     "traders": 662
+     "buys": 51599,
+     "sells": 41368,
+     "traders": 12106
     }
    },
    "sources": [
     "trending"
    ],
-   "score": 46,
-   "credibility": 6,
-   "signals": [
-    {
-     "id": "turnover-24h",
-     "kind": "volume",
-     "label": "Pool turned over many times today",
-     "points": 14,
-     "evidence": "$1.10M in 24h = 9.9x the $111,601 reserve"
-    },
-    {
-     "id": "since-last",
-     "kind": "price",
-     "label": "Moved hard since last patrol",
-     "points": 14,
-     "evidence": "-21.6% since the agent last saw it ($0.000775 -> $0.000608)"
-    },
-    {
-     "id": "volume-1h",
-     "kind": "volume",
-     "label": "An hour of volume rivals the pool",
-     "points": 12,
-     "evidence": "$45,850 traded in 1h against $111,601 reserve (0.41x)"
-    }
-   ],
-   "headline": "Pool turned over many times today",
-   "decision": "suppressed",
-   "reason": "score 46 is under the wake threshold of 55"
-  },
-  {
-   "mint": "FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler",
-   "symbol": "Grinch",
-   "name": "The Last Polar Bear",
-   "pool": "4jLR48sHM5ZvyLKXWbrnskjbMko8y64UgKHna6zyJqXN",
-   "poolName": "Grinch / SOL",
-   "dex": "pumpswap",
-   "createdAt": "2026-12-22T12:06:05Z",
-   "price": 0.00012645406975428226,
-   "fdv": 122356.724222634,
-   "reserve": 30172.584,
-   "change": {
-    "h1": 6.592,
-    "h6": -24.21,
-    "h24": -51.106
-   },
-   "volume": {
-    "h1": 3494.9312281184,
-    "h6": 51751.4092205269,
-    "h24": 276484.679560264
-   },
-   "tx": {
-    "h1": {
-     "buys": 62,
-     "sells": 89,
-     "traders": 112
-    },
-    "h24": {
-     "buys": 3898,
-     "sells": 3009,
-     "traders": 1658
-    }
-   },
-   "sources": [
-    "trending"
-   ],
-   "score": 45,
+   "score": 100,
    "credibility": 0,
    "signals": [
     {
      "id": "reserve-drain",
      "kind": "liquidity",
      "label": "Liquidity draining since last patrol",
-     "points": 16,
-     "evidence": "reserve $35,081 -> $30,173 (-14.0%) in the agent's own memory"
+     "points": 21,
+     "evidence": "reserve $83,038 -> $57,012 (-31.3%) in the agent's own memory"
+    },
+    {
+     "id": "volume-1h",
+     "kind": "volume",
+     "label": "An hour of volume rivals the pool",
+     "points": 20,
+     "evidence": "$93,350 traded in 1h against $57,012 reserve (1.64x)"
     },
     {
      "id": "since-last",
      "kind": "price",
      "label": "Moved hard since last patrol",
+     "points": 20,
+     "evidence": "-57.3% since the agent last saw it ($0.00116 -> $0.000494)"
+    },
+    {
+     "id": "shock-1h",
+     "kind": "price",
+     "label": "Sharp 1-hour jump",
      "points": 16,
-     "evidence": "-25.6% since the agent last saw it ($0.000170 -> $0.000126)"
+     "evidence": "price +21.6% in 1h, now $0.000494"
     },
     {
      "id": "turnover-24h",
      "kind": "volume",
      "label": "Pool turned over many times today",
-     "points": 13,
-     "evidence": "$276,485 in 24h = 9.2x the $30,173 reserve"
+     "points": 16,
+     "evidence": "$4.96M in 24h = 86.9x the $57,012 reserve"
+    },
+    {
+     "id": "shock-24h",
+     "kind": "price",
+     "label": "Extreme 24-hour move",
+     "points": 14,
+     "evidence": "price +1821.0% in 24h"
+    },
+    {
+     "id": "shock-6h",
+     "kind": "price",
+     "label": "6-hour slide",
+     "points": 12,
+     "evidence": "price -42.7% in 6h"
+    },
+    {
+     "id": "new-pool",
+     "kind": "new",
+     "label": "Brand-new pool with real money in it",
+     "points": 12,
+     "evidence": "pool is 18.5 hours old with $57,012 reserve"
+    },
+    {
+     "id": "crowd",
+     "kind": "flow",
+     "label": "Crowd arrived",
+     "points": 6,
+     "evidence": "804 unique traders in 1h"
     }
    ],
    "headline": "Liquidity draining since last patrol",
    "decision": "suppressed",
-   "reason": "score 45 is under the wake threshold of 55"
+   "reason": "already alerted at 2026-12-25T16:35:07.005Z (score 100); 100 is not 15+ points worse, so the 6h cooldown holds"
   },
   {
-   "mint": "4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump",
-   "symbol": "Ladder",
-   "name": "Ladder",
-   "pool": "6Ye6WWwsPgoxm9v5cF99qY9651wFv2jW8JFUqY8RqZjF",
-   "poolName": "Ladder / SOL",
+   "mint": "2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG",
+   "symbol": "HELP",
+   "name": "HELP SOMEBODY",
+   "pool": "HtZPyCXWLnoMGpN4Fn18bBxivGeD99xSvwVHdqvHcQ44",
+   "poolName": "HELP / SOL",
    "dex": "pumpswap",
-   "createdAt": "2026-12-23T19:58:49Z",
-   "price": 0.00010176798311405558,
-   "fdv": 95033.76300372,
-   "reserve": 23106.1773,
+   "createdAt": "2026-12-25T07:55:21Z",
+   "price": 0.0020616480211252007,
+   "fdv": 2048110.00576925,
+   "reserve": 104620.5147,
    "change": {
-    "h1": 5.811,
-    "h6": -23.433,
-    "h24": -61.146
+    "h1": -4.333,
+    "h6": -16.293,
+    "h24": 7614.122
    },
    "volume": {
-    "h1": 8374.558308251,
-    "h6": 90831.7832692186,
-    "h24": 483981.611610309
+    "h1": 59254.923037639,
+    "h6": 469742.119824447,
+    "h24": 5597363.8233777
    },
    "tx": {
     "h1": {
-     "buys": 87,
-     "sells": 107,
-     "traders": 124
+     "buys": 746,
+     "sells": 449,
+     "traders": 475
     },
     "h24": {
-     "buys": 6574,
-     "sells": 5411,
-     "traders": 2118
+     "buys": 59124,
+     "sells": 38487,
+     "traders": 10655
     }
    },
    "sources": [
     "trending"
    ],
-   "score": 43,
-   "credibility": 0,
+   "score": 82,
+   "credibility": 6,
    "signals": [
     {
      "id": "turnover-24h",
      "kind": "volume",
      "label": "Pool turned over many times today",
      "points": 16,
-     "evidence": "$483,982 in 24h = 20.9x the $23,106 reserve"
+     "evidence": "$5.60M in 24h = 53.5x the $104,621 reserve"
     },
     {
-     "id": "since-last",
+     "id": "shock-24h",
      "kind": "price",
-     "label": "Moved hard since last patrol",
-     "points": 15,
-     "evidence": "-23.2% since the agent last saw it ($0.000132 -> $0.000102)"
+     "label": "Extreme 24-hour move",
+     "points": 14,
+     "evidence": "price +7614.1% in 24h"
     },
     {
      "id": "volume-1h",
      "kind": "volume",
      "label": "An hour of volume rivals the pool",
+     "points": 14,
+     "evidence": "$59,255 traded in 1h against $104,621 reserve (0.57x)"
+    },
+    {
+     "id": "since-last",
+     "kind": "price",
+     "label": "Moved hard since last patrol",
+     "points": 14,
+     "evidence": "-19.4% since the agent last saw it ($0.00256 -> $0.00206)"
+    },
+    {
+     "id": "new-pool",
+     "kind": "new",
+     "label": "Brand-new pool with real money in it",
      "points": 12,
-     "evidence": "$8,375 traded in 1h against $23,106 reserve (0.36x)"
+     "evidence": "pool is 13.7 hours old with $104,621 reserve"
+    },
+    {
+     "id": "crowd",
+     "kind": "flow",
+     "label": "Crowd arrived",
+     "points": 6,
+     "evidence": "475 unique traders in 1h"
     }
    ],
    "headline": "Pool turned over many times today",
    "decision": "suppressed",
-   "reason": "score 43 is under the wake threshold of 55"
+   "reason": "real, but the 5-alert cap for one patrol was already full of worse incidents"
   },
   {
-   "mint": "J2KL7wsEGY8aTAXucppHPt9w4xeTravijb6x3MAtpump",
-   "symbol": "$WIF",
-   "name": "Dog wife hat",
-   "pool": "99nx9smZXLSzKvMLDEGsB28A5zKCJRjXL3pUbDAYfNd",
-   "poolName": "$WIF / SOL",
-   "dex": "pump-fun",
-   "createdAt": "2026-12-25T16:34:43Z",
-   "price": 0.000003987382164664218,
-   "fdv": null,
-   "reserve": 859.3299,
+   "mint": "49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump",
+   "symbol": "wobbles",
+   "name": "Help Somebody",
+   "pool": "8AQGNc6kWFnBGTG4FSgrrwL5UitKeBoc4AHKBVvyZuyR",
+   "poolName": "wobbles / SOL",
+   "dex": "pumpswap",
+   "createdAt": "2026-12-25T18:10:19Z",
+   "price": 0.00024926266740938697,
+   "fdv": 248090.304136897,
+   "reserve": 33574.4432,
    "change": {
-    "h1": 87.726,
-    "h6": 87.726,
-    "h24": 87.726
+    "h1": -8.415,
+    "h6": 30.58,
+    "h24": 30.58
    },
    "volume": {
-    "h1": 61.4337200221,
-    "h6": 61.4337200221,
-    "h24": 61.4337200221
+    "h1": 79336.5896872882,
+    "h6": 913394.857751134,
+    "h24": 913394.857751134
    },
    "tx": {
     "h1": {
-     "buys": 12,
-     "sells": 11,
-     "traders": 4
+     "buys": 14692,
+     "sells": 5100,
+     "traders": 3253
     },
     "h24": {
-     "buys": 12,
-     "sells": 11,
-     "traders": 4
+     "buys": 60452,
+     "sells": 16524,
+     "traders": 10851
     }
    },
    "sources": [
-    "new"
+    "trending"
    ],
-   "score": 40,
+   "score": 79,
+   "credibility": 0,
+   "signals": [
+    {
+     "id": "volume-1h",
+     "kind": "volume",
+     "label": "An hour of volume rivals the pool",
+     "points": 20,
+     "evidence": "$79,337 traded in 1h against $33,574 reserve (2.36x)"
+    },
+    {
+     "id": "turnover-24h",
+     "kind": "volume",
+     "label": "Pool turned over many times today",
+     "points": 16,
+     "evidence": "$913,395 in 24h = 27.2x the $33,574 reserve"
+    },
+    {
+     "id": "new-pool",
+     "kind": "new",
+     "label": "Brand-new pool with real money in it",
+     "points": 16,
+     "evidence": "pool is 3.5 hours old with $33,574 reserve"
+    },
+    {
+     "id": "shock-6h",
+     "kind": "price",
+     "label": "6-hour run",
+     "points": 11,
+     "evidence": "price +30.6% in 6h"
+    },
+    {
+     "id": "flow",
+     "kind": "flow",
+     "label": "Buyers dominate the hour",
+     "points": 10,
+     "evidence": "14692 buys vs 5100 sells in 1h (74% one way)"
+    },
+    {
+     "id": "crowd",
+     "kind": "flow",
+     "label": "Crowd arrived",
+     "points": 6,
+     "evidence": "3,253 unique traders in 1h"
+    }
+   ],
+   "headline": "An hour of volume rivals the pool",
+   "decision": "suppressed",
+   "reason": "real, but the 5-alert cap for one patrol was already full of worse incidents"
+  },
+  {
+   "mint": "297JBNh3p2rDuNrHMKPpEDVTN9PaVTJrNe7hA9jVpump",
+   "symbol": "Fuku",
+   "name": "Fuku-chan",
+   "pool": "Bfmb69wPDMzkJ7syJk9mBoy1fvX1e53b4TuaJjxcnSfj",
+   "poolName": "Fuku / SOL",
+   "dex": "pumpswap",
+   "createdAt": "2026-12-25T14:50:36Z",
+   "price": 0.00004905960792607161,
+   "fdv": 49059.60793,
+   "reserve": 14658.451,
+   "change": {
+    "h1": 57.098,
+    "h6": -52.489,
+    "h24": 95.555
+   },
+   "volume": {
+    "h1": 17770.3282472575,
+    "h6": 294949.897429637,
+    "h24": 730054.040817287
+   },
+   "tx": {
+    "h1": {
+     "buys": 282,
+     "sells": 304,
+     "traders": 233
+    },
+    "h24": {
+     "buys": 10850,
+     "sells": 10704,
+     "traders": 3190
+    }
+   },
+   "sources": [
+    "trending"
+   ],
+   "score": 78,
    "credibility": 0,
    "signals": [
     {
@@ -1591,122 +885,236 @@
      "kind": "price",
      "label": "Sharp 1-hour jump",
      "points": 22,
-     "evidence": "price +87.7% in 1h, now $0.00000399"
+     "evidence": "price +57.1% in 1h, now $0.0000491"
+    },
+    {
+     "id": "volume-1h",
+     "kind": "volume",
+     "label": "An hour of volume rivals the pool",
+     "points": 20,
+     "evidence": "$17,770 traded in 1h against $14,658 reserve (1.21x)"
+    },
+    {
+     "id": "turnover-24h",
+     "kind": "volume",
+     "label": "Pool turned over many times today",
+     "points": 16,
+     "evidence": "$730,054 in 24h = 49.8x the $14,658 reserve"
+    },
+    {
+     "id": "shock-6h",
+     "kind": "price",
+     "label": "6-hour slide",
+     "points": 14,
+     "evidence": "price -52.5% in 6h"
+    },
+    {
+     "id": "crowd",
+     "kind": "flow",
+     "label": "Crowd arrived",
+     "points": 6,
+     "evidence": "233 unique traders in 1h"
+    }
+   ],
+   "headline": "Sharp 1-hour jump",
+   "decision": "suppressed",
+   "reason": "real, but the 5-alert cap for one patrol was already full of worse incidents"
+  },
+  {
+   "mint": "5nDKtyYzxoFmCVs3Bc9Zxi7YpPQQUoRhqdqSs8vjpump",
+   "symbol": "callmas",
+   "name": "callmas",
+   "pool": "E9nxGeKujYAz6NtccgAK3DffyshSVbHgGoe8dyFQnpw5",
+   "poolName": "callmas / SOL",
+   "dex": "pump-fun",
+   "createdAt": "2026-12-25T21:37:13Z",
+   "price": 0.000017196453412413276,
+   "fdv": null,
+   "reserve": 3349.925,
+   "change": {
+    "h1": 145.537,
+    "h6": 145.537,
+    "h24": 145.537
+   },
+   "volume": {
+    "h1": 4523.2379547346,
+    "h6": 4523.2379547346,
+    "h24": 4523.2379547346
+   },
+   "tx": {
+    "h1": {
+     "buys": 140,
+     "sells": 26,
+     "traders": 133
+    },
+    "h24": {
+     "buys": 140,
+     "sells": 26,
+     "traders": 133
+    }
+   },
+   "sources": [
+    "new"
+   ],
+   "score": 78,
+   "credibility": 0,
+   "signals": [
+    {
+     "id": "shock-1h",
+     "kind": "price",
+     "label": "Sharp 1-hour jump",
+     "points": 22,
+     "evidence": "price +145.5% in 1h, now $0.0000172"
+    },
+    {
+     "id": "volume-1h",
+     "kind": "volume",
+     "label": "An hour of volume rivals the pool",
+     "points": 20,
+     "evidence": "$4,523 traded in 1h against $3,350 reserve (1.35x)"
     },
     {
      "id": "shock-6h",
      "kind": "price",
      "label": "6-hour run",
      "points": 18,
-     "evidence": "price +87.7% in 6h"
+     "evidence": "price +145.5% in 6h"
+    },
+    {
+     "id": "flow",
+     "kind": "flow",
+     "label": "Buyers dominate the hour",
+     "points": 10,
+     "evidence": "140 buys vs 26 sells in 1h (84% one way)"
+    },
+    {
+     "id": "shock-24h",
+     "kind": "price",
+     "label": "Extreme 24-hour move",
+     "points": 8,
+     "evidence": "price +145.5% in 24h"
     }
    ],
    "headline": "Sharp 1-hour jump",
    "decision": "suppressed",
-   "reason": "reserve $859 is under the $10,000 floor — too thin to trust"
+   "reason": "reserve $3,350 is under the $10,000 floor — too thin to trust"
   },
   {
-   "mint": "H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ",
-   "symbol": "DOUGH",
-   "name": "Dough",
-   "pool": "6by2FHgAahy5YFaLuEDQWB6UimcFdVys2eZaAU8JuAc1",
-   "poolName": "DOUGH / SOL",
-   "dex": "pumpswap",
-   "createdAt": "2026-12-23T04:12:45Z",
-   "price": 0.0002119024954166689,
-   "fdv": 204406.645294998,
-   "reserve": 34344.31,
+   "mint": "EFVFJzM2WsjzXim2gQmXsmS6T7H8tu8uA3LdeRCSREPL",
+   "symbol": "REPL",
+   "name": "Replicators",
+   "pool": "Dc22Q39oAoWKeWcBLmm3NzaQUmJFzL1S24Nihzy98iaT",
+   "poolName": "REPL / SOL",
+   "dex": "raydium",
+   "createdAt": "2026-12-25T14:23:39Z",
+   "price": 0.000045881964044715405,
+   "fdv": 44505.5051176085,
+   "reserve": 13985.2545,
    "change": {
-    "h1": 4.642,
-    "h6": 23.89,
-    "h24": 72.115
+    "h1": -29.352,
+    "h6": -65.403,
+    "h24": 95.781
    },
    "volume": {
-    "h1": 14400.4888648123,
-    "h6": 57154.084842307,
-    "h24": 304899.504768609
+    "h1": 24100.2379618084,
+    "h6": 312517.060559761,
+    "h24": 670564.396416035
    },
    "tx": {
     "h1": {
-     "buys": 121,
-     "sells": 115,
-     "traders": 140
+     "buys": 360,
+     "sells": 278,
+     "traders": 357
     },
     "h24": {
-     "buys": 3115,
-     "sells": 2828,
-     "traders": 1185
+     "buys": 10955,
+     "sells": 8036,
+     "traders": 4313
     }
    },
    "sources": [
     "trending"
    ],
-   "score": 39,
+   "score": 76,
    "credibility": 0,
    "signals": [
     {
-     "id": "since-last",
+     "id": "volume-1h",
+     "kind": "volume",
+     "label": "An hour of volume rivals the pool",
+     "points": 20,
+     "evidence": "$24,100 traded in 1h against $13,985 reserve (1.72x)"
+    },
+    {
+     "id": "shock-1h",
      "kind": "price",
-     "label": "Moved hard since last patrol",
-     "points": 14,
-     "evidence": "+19.0% since the agent last saw it ($0.000178 -> $0.000212)"
+     "label": "Sharp 1-hour drop",
+     "points": 18,
+     "evidence": "price -29.4% in 1h, now $0.0000459"
+    },
+    {
+     "id": "shock-6h",
+     "kind": "price",
+     "label": "6-hour slide",
+     "points": 16,
+     "evidence": "price -65.4% in 6h"
     },
     {
      "id": "turnover-24h",
      "kind": "volume",
      "label": "Pool turned over many times today",
-     "points": 13,
-     "evidence": "$304,900 in 24h = 8.9x the $34,344 reserve"
+     "points": 16,
+     "evidence": "$670,564 in 24h = 47.9x the $13,985 reserve"
     },
     {
-     "id": "volume-1h",
-     "kind": "volume",
-     "label": "An hour of volume rivals the pool",
-     "points": 12,
-     "evidence": "$14,400 traded in 1h against $34,344 reserve (0.42x)"
+     "id": "crowd",
+     "kind": "flow",
+     "label": "Crowd arrived",
+     "points": 6,
+     "evidence": "357 unique traders in 1h"
     }
    ],
-   "headline": "Moved hard since last patrol",
+   "headline": "An hour of volume rivals the pool",
    "decision": "suppressed",
-   "reason": "score 39 is under the wake threshold of 55"
+   "reason": "real, but the 5-alert cap for one patrol was already full of worse incidents"
   },
   {
-   "mint": "DvCG2BaWEUq5uyvX9mN448SEJetSFekgkecqs68Spump",
-   "symbol": "SexyS",
-   "name": "SexySanta",
-   "pool": "991BJbosPuSW4z6EW8t83GvYRPrF8Qcxh49HSu3zU52Y",
-   "poolName": "SexyS / SOL",
+   "mint": "9J9ho3WBmeo4wUyf9iJhpUyrcC7GfZkkmHWvFQFET3cB",
+   "symbol": "nh",
+   "name": "nobvy hydra",
+   "pool": "4sZREKDfh9QPj1gRLpNUExXFFdiVS9PcW8mGj7FSjVbi",
+   "poolName": "nh / SOL",
    "dex": "pump-fun",
-   "createdAt": "2026-12-25T16:34:40Z",
-   "price": 7.111389000087326e-7,
+   "createdAt": "2026-12-25T21:37:02Z",
+   "price": 2.796025175269478e-9,
    "fdv": null,
-   "reserve": 745.9239,
+   "reserve": 4.5723,
    "change": {
-    "h1": -66.132,
-    "h6": -66.132,
-    "h24": -66.132
+    "h1": -99.776,
+    "h6": -99.776,
+    "h24": -99.776
    },
    "volume": {
-    "h1": 36.5927021413,
-    "h6": 36.5927021413,
-    "h24": 36.5927021413
+    "h1": 350.301231268,
+    "h6": 350.301231268,
+    "h24": 350.301231268
    },
    "tx": {
     "h1": {
-     "buys": 4,
-     "sells": 7,
-     "traders": 2
+     "buys": 55,
+     "sells": 52,
+     "traders": 17
     },
     "h24": {
-     "buys": 4,
-     "sells": 7,
-     "traders": 2
+     "buys": 55,
+     "sells": 52,
+     "traders": 17
     }
    },
    "sources": [
     "new"
    ],
-   "score": 38,
+   "score": 76,
    "credibility": 0,
    "signals": [
     {
@@ -1714,361 +1122,373 @@
      "kind": "price",
      "label": "Sharp 1-hour drop",
      "points": 22,
-     "evidence": "price -66.1% in 1h, now $7.11e-7"
+     "evidence": "price -99.8% in 1h, now $2.80e-9"
+    },
+    {
+     "id": "volume-1h",
+     "kind": "volume",
+     "label": "An hour of volume rivals the pool",
+     "points": 20,
+     "evidence": "$350 traded in 1h against $4.57 reserve (76.61x)"
     },
     {
      "id": "shock-6h",
      "kind": "price",
      "label": "6-hour slide",
-     "points": 16,
-     "evidence": "price -66.1% in 6h"
-    }
-   ],
-   "headline": "Sharp 1-hour drop",
-   "decision": "suppressed",
-   "reason": "reserve $746 is under the $10,000 floor — too thin to trust"
-  },
-  {
-   "mint": "6mNGmtdL8msMpj72RU1dRrHYjZuHV2QeWotgKNv8wg1B",
-   "symbol": "UNOBI",
-   "name": "Unobi",
-   "pool": "5Eqq5ci5FVfVcMo9x1VRcqbFP9NquDtRjPWZTF2yesf7",
-   "poolName": "UNOBI / SOL",
-   "dex": "pumpswap",
-   "createdAt": "2026-12-25T16:34:53Z",
-   "price": 0.000008029851071432669,
-   "fdv": null,
-   "reserve": 10378.7833148125,
-   "change": {
-    "h1": 54.544,
-    "h6": 54.544,
-    "h24": 54.544
-   },
-   "volume": {
-    "h1": 1830.3115977271,
-    "h6": 1830.3115977271,
-    "h24": 1830.3115977271
-   },
-   "tx": {
-    "h1": {
-     "buys": 2,
-     "sells": 0,
-     "traders": 2
-    },
-    "h24": {
-     "buys": 2,
-     "sells": 0,
-     "traders": 2
-    }
-   },
-   "sources": [
-    "new"
-   ],
-   "score": 36,
-   "credibility": 0,
-   "signals": [
-    {
-     "id": "shock-1h",
-     "kind": "price",
-     "label": "Sharp 1-hour jump",
-     "points": 22,
-     "evidence": "price +54.5% in 1h, now $0.00000803"
-    },
-    {
-     "id": "shock-6h",
-     "kind": "price",
-     "label": "6-hour run",
-     "points": 14,
-     "evidence": "price +54.5% in 6h"
-    }
-   ],
-   "headline": "Sharp 1-hour jump",
-   "decision": "suppressed",
-   "reason": "score 36 is under the wake threshold of 55"
-  },
-  {
-   "mint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
-   "symbol": "ZEC",
-   "name": "Zcash",
-   "pool": "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C",
-   "poolName": "ZEC / SOL",
-   "dex": "orca",
-   "createdAt": "2026-05-09T02:35:31Z",
-   "price": 793.6501985702758,
-   "fdv": 78382078.7044995,
-   "reserve": 5244528.9336,
-   "change": {
-    "h1": 0.146,
-    "h6": -2.797,
-    "h24": 2.919
-   },
-   "volume": {
-    "h1": 308959.872550403,
-    "h6": 2417411.39373794,
-    "h24": 17430929.248342
-   },
-   "tx": {
-    "h1": {
-     "buys": 484,
-     "sells": 247,
-     "traders": 232
-    },
-    "h24": {
-     "buys": 19939,
-     "sells": 20525,
-     "traders": 4709
-    }
-   },
-   "sources": [
-    "trending"
-   ],
-   "score": 35,
-   "credibility": 10,
-   "signals": [
-    {
-     "id": "flow",
-     "kind": "flow",
-     "label": "Buyers dominate the hour",
-     "points": 10,
-     "evidence": "484 buys vs 247 sells in 1h (66% one way)"
+     "points": 18,
+     "evidence": "price -99.8% in 6h"
     },
     {
      "id": "turnover-24h",
      "kind": "volume",
      "label": "Pool turned over many times today",
-     "points": 9,
-     "evidence": "$17.43M in 24h = 3.3x the $5.24M reserve"
-    },
-    {
-     "id": "crowd",
-     "kind": "flow",
-     "label": "Crowd arrived",
-     "points": 6,
-     "evidence": "232 unique traders in 1h"
+     "points": 16,
+     "evidence": "$350 in 24h = 76.6x the $4.57 reserve"
     }
    ],
-   "headline": "Buyers dominate the hour",
+   "headline": "Sharp 1-hour drop",
    "decision": "suppressed",
-   "reason": "score 35 is under the wake threshold of 55"
+   "reason": "reserve $4.57 is under the $10,000 floor — too thin to trust"
   },
   {
-   "mint": "HvygoZJSpMVvSdUB8DXhsYsEmKWHv7fjnD8MH8K9PHHd",
-   "symbol": "$CEDO",
-   "name": "CEDOUS",
-   "pool": "9gkunVYEDuAcCeyoDpmnkP3ohHb8wUR8VxLyr7pNrLms",
-   "poolName": "$CEDO / SOL",
-   "dex": "pump-fun",
-   "createdAt": "2026-12-25T16:34:41Z",
-   "price": 0.000006707175087219671,
-   "fdv": null,
-   "reserve": 1268.4953,
-   "change": {
-    "h1": 40.548,
-    "h6": 40.548,
-    "h24": 40.548
-   },
-   "volume": {
-    "h1": 78.8003083937,
-    "h6": 78.8003083937,
-    "h24": 78.8003083937
-   },
-   "tx": {
-    "h1": {
-     "buys": 10,
-     "sells": 6,
-     "traders": 3
-    },
-    "h24": {
-     "buys": 10,
-     "sells": 6,
-     "traders": 3
-    }
-   },
-   "sources": [
-    "new"
-   ],
-   "score": 34,
-   "credibility": 0,
-   "signals": [
-    {
-     "id": "shock-1h",
-     "kind": "price",
-     "label": "Sharp 1-hour jump",
-     "points": 22,
-     "evidence": "price +40.5% in 1h, now $0.00000671"
-    },
-    {
-     "id": "shock-6h",
-     "kind": "price",
-     "label": "6-hour run",
-     "points": 12,
-     "evidence": "price +40.5% in 6h"
-    }
-   ],
-   "headline": "Sharp 1-hour jump",
-   "decision": "suppressed",
-   "reason": "reserve $1,268 is under the $10,000 floor — too thin to trust"
-  },
-  {
-   "mint": "F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump",
-   "symbol": "Qavvi",
-   "name": "Qavvi",
-   "pool": "9wvufh1ZEwi4ejtKUTuoFkBuWCnJd75Qv1XZenv8sHmj",
-   "poolName": "Qavvi / SOL",
+   "mint": "8zD4ckMYmxGU9oMBtV2YeJAdyJMS5kduN2C63bTepump",
+   "symbol": "JESUS",
+   "name": "Santa Jesus",
+   "pool": "7WgbnzYPb82Zsg7HcLRrFeoH5AC3GnnEktrYx2ErUcNP",
+   "poolName": "JESUS / SOL",
    "dex": "pumpswap",
-   "createdAt": "2026-12-22T17:50:01Z",
-   "price": 0.0003631273377282536,
-   "fdv": 353718.297170753,
-   "reserve": 47152.6104,
+   "createdAt": "2026-12-25T03:31:48Z",
+   "price": 0.00034101900852107926,
+   "fdv": 339887.917424396,
+   "reserve": 47622.5481,
    "change": {
-    "h1": -0.898,
-    "h6": -1.408,
-    "h24": 6.579
+    "h1": 16.613,
+    "h6": -27.28,
+    "h24": 39.155
    },
    "volume": {
-    "h1": 19296.9702047954,
-    "h6": 71565.1366281874,
-    "h24": 274940.470171851
+    "h1": 52086.0590338223,
+    "h6": 592398.338853193,
+    "h24": 2810639.10517291
    },
    "tx": {
     "h1": {
-     "buys": 229,
-     "sells": 149,
-     "traders": 223
+     "buys": 7777,
+     "sells": 8509,
+     "traders": 3206
     },
     "h24": {
-     "buys": 2892,
-     "sells": 2468,
-     "traders": 1601
+     "buys": 134130,
+     "sells": 73163,
+     "traders": 13190
     }
    },
    "sources": [
     "trending"
    ],
-   "score": 29,
+   "score": 67,
    "credibility": 0,
    "signals": [
     {
      "id": "volume-1h",
      "kind": "volume",
      "label": "An hour of volume rivals the pool",
-     "points": 12,
-     "evidence": "$19,297 traded in 1h against $47,153 reserve (0.41x)"
+     "points": 19,
+     "evidence": "$52,086 traded in 1h against $47,623 reserve (1.09x)"
     },
     {
      "id": "turnover-24h",
      "kind": "volume",
      "label": "Pool turned over many times today",
-     "points": 11,
-     "evidence": "$274,940 in 24h = 5.8x the $47,153 reserve"
+     "points": 16,
+     "evidence": "$2.81M in 24h = 59.0x the $47,623 reserve"
+    },
+    {
+     "id": "shock-1h",
+     "kind": "price",
+     "label": "Sharp 1-hour jump",
+     "points": 14,
+     "evidence": "price +16.6% in 1h, now $0.000341"
+    },
+    {
+     "id": "new-pool",
+     "kind": "new",
+     "label": "Brand-new pool with real money in it",
+     "points": 12,
+     "evidence": "pool is 18.1 hours old with $47,623 reserve"
     },
     {
      "id": "crowd",
      "kind": "flow",
      "label": "Crowd arrived",
      "points": 6,
-     "evidence": "223 unique traders in 1h"
+     "evidence": "3,206 unique traders in 1h"
     }
    ],
    "headline": "An hour of volume rivals the pool",
    "decision": "suppressed",
-   "reason": "score 29 is under the wake threshold of 55"
+   "reason": "already alerted at 2026-12-25T16:35:07.005Z (score 93); 67 is not 15+ points worse, so the 6h cooldown holds"
   },
   {
-   "mint": "4zNvaRvz75H8GvNEzKJ1vBoAgBJd7zvC4gqpNdxjpump",
-   "symbol": "JUNE",
-   "name": "JUNE",
-   "pool": "CFB6ZYXr2NxAagqnGz9Q25WnMMEsJxrjirMZgPijSrcx",
-   "poolName": "JUNE / SOL",
+   "mint": "FTd7eGndbcfKzSdqMZNjmv7waeoLQHr7evQm7LXMpump",
+   "symbol": "JELLYPAY",
+   "name": "JellyPay",
+   "pool": "9fbeiq4mJhcBQxZ4bqqBjfMVnciae8NvCi2CBppkB8Ki",
+   "poolName": "JELLYPAY / SOL",
    "dex": "pumpswap",
-   "createdAt": "2026-12-24T03:03:49Z",
-   "price": 0.000002271219404828093,
-   "fdv": 2254.8358312179,
-   "reserve": 2466.1983,
+   "createdAt": "2026-12-25T14:11:06Z",
+   "price": 0.000017319546536251533,
+   "fdv": 16373.1009281231,
+   "reserve": 7940.8627,
    "change": {
-    "h1": 0,
-    "h6": -3.568,
-    "h24": -99.747
+    "h1": -20.351,
+    "h6": -60.518,
+    "h24": -25.039
    },
    "volume": {
-    "h1": 0,
-    "h6": 70.0780877804,
-    "h24": 361231.668533323
+    "h1": 9475.0584089019,
+    "h6": 135998.869864462,
+    "h24": 521207.178920583
    },
    "tx": {
     "h1": {
-     "buys": 0,
-     "sells": 0,
-     "traders": 0
+     "buys": 199,
+     "sells": 161,
+     "traders": 184
     },
     "h24": {
-     "buys": 59888,
-     "sells": 16370,
-     "traders": 16717
+     "buys": 11300,
+     "sells": 8958,
+     "traders": 3394
     }
    },
    "sources": [
     "trending"
    ],
-   "score": 28,
+   "score": 66,
    "credibility": 0,
    "signals": [
+    {
+     "id": "volume-1h",
+     "kind": "volume",
+     "label": "An hour of volume rivals the pool",
+     "points": 20,
+     "evidence": "$9,475 traded in 1h against $7,941 reserve (1.19x)"
+    },
     {
      "id": "turnover-24h",
      "kind": "volume",
      "label": "Pool turned over many times today",
      "points": 16,
-     "evidence": "$361,232 in 24h = 146.5x the $2,466 reserve"
+     "evidence": "$521,207 in 24h = 65.6x the $7,941 reserve"
+    },
+    {
+     "id": "shock-1h",
+     "kind": "price",
+     "label": "Sharp 1-hour drop",
+     "points": 15,
+     "evidence": "price -20.4% in 1h, now $0.0000173"
+    },
+    {
+     "id": "shock-6h",
+     "kind": "price",
+     "label": "6-hour slide",
+     "points": 15,
+     "evidence": "price -60.5% in 6h"
+    }
+   ],
+   "headline": "An hour of volume rivals the pool",
+   "decision": "suppressed",
+   "reason": "reserve $7,941 is under the $10,000 floor — too thin to trust"
+  },
+  {
+   "mint": "5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump",
+   "symbol": "Pilly",
+   "name": "Pilly",
+   "pool": "vYVCAUs1VBxVNJvsrLgVz6uH2RS2iQJTtZTLQwkgZ9D",
+   "poolName": "Pilly / PUMP",
+   "dex": "pumpswap",
+   "createdAt": "2026-12-21T23:56:47Z",
+   "price": 0.0007868073475873314,
+   "fdv": 758356.275192554,
+   "reserve": 110978.0424,
+   "change": {
+    "h1": 3.315,
+    "h6": -32.146,
+    "h24": -0.695
+   },
+   "volume": {
+    "h1": 11320.2300370629,
+    "h6": 185971.718492738,
+    "h24": 1061224.46547085
+   },
+   "tx": {
+    "h1": {
+     "buys": 128,
+     "sells": 138,
+     "traders": 198
+    },
+    "h24": {
+     "buys": 8664,
+     "sells": 7041,
+     "traders": 4191
+    }
+   },
+   "sources": [
+    "trending"
+   ],
+   "score": 63,
+   "credibility": 6,
+   "signals": [
+    {
+     "id": "reserve-drain",
+     "kind": "liquidity",
+     "label": "Liquidity draining since last patrol",
+     "points": 16,
+     "evidence": "reserve $128,950 -> $110,978 (-13.9%) in the agent's own memory"
     },
     {
      "id": "since-last",
      "kind": "price",
      "label": "Moved hard since last patrol",
-     "points": 12,
-     "evidence": "-11.8% since the agent last saw it ($0.00000258 -> $0.00000227)"
+     "points": 16,
+     "evidence": "-26.3% since the agent last saw it ($0.00107 -> $0.000787)"
+    },
+    {
+     "id": "turnover-24h",
+     "kind": "volume",
+     "label": "Pool turned over many times today",
+     "points": 14,
+     "evidence": "$1.06M in 24h = 9.6x the $110,978 reserve"
+    },
+    {
+     "id": "shock-6h",
+     "kind": "price",
+     "label": "6-hour slide",
+     "points": 11,
+     "evidence": "price -32.1% in 6h"
     }
    ],
-   "headline": "Pool turned over many times today",
+   "headline": "Liquidity draining since last patrol",
    "decision": "suppressed",
-   "reason": "reserve $2,466 is under the $10,000 floor — too thin to trust"
+   "reason": "real, but the 5-alert cap for one patrol was already full of worse incidents"
   },
   {
-   "mint": "Hg8bKz4mvs8KNj9zew1cEF9tDw1x2GViB4RFZjVEmfrD",
-   "symbol": "TDCCP",
-   "name": "TDCCP",
-   "pool": "697oAPKpfeDCRSJLGwr1zfMtfBukfmjX1UENCANWPwVv",
-   "poolName": "TDCCP / USDC",
-   "dex": "raydium-clmm",
-   "createdAt": "2026-09-15T18:33:33Z",
-   "price": 0.022576919353804625,
-   "fdv": 14389307.0909942,
-   "reserve": 42201.9446,
+   "mint": "GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump",
+   "symbol": "2099",
+   "name": "Solana 2099",
+   "pool": "9MToeb1eyb6R36TtKTZt9kX6Lp4TsHdiKrnv62raKosK",
+   "poolName": "2099 / SOL",
+   "dex": "pumpswap",
+   "createdAt": "2026-12-25T03:28:22Z",
+   "price": 0.00010311507807716396,
+   "fdv": 102243.598294125,
+   "reserve": 24288.8654,
    "change": {
-    "h1": -1.162,
-    "h6": -6.158,
-    "h24": -16.291
+    "h1": -11.405,
+    "h6": 19.824,
+    "h24": 287.427
    },
    "volume": {
-    "h1": 1708.282541937,
-    "h6": 8895.0784129043,
-    "h24": 506879.452388505
+    "h1": 23532.7988276292,
+    "h6": 231097.204524004,
+    "h24": 2790527.61325927
    },
    "tx": {
     "h1": {
-     "buys": 73,
-     "sells": 28,
-     "traders": 45
+     "buys": 336,
+     "sells": 264,
+     "traders": 280
     },
     "h24": {
-     "buys": 7826,
-     "sells": 6996,
-     "traders": 548
+     "buys": 48564,
+     "sells": 34926,
+     "traders": 10720
     }
    },
    "sources": [
     "trending"
    ],
-   "score": 26,
+   "score": 59,
+   "credibility": 0,
+   "signals": [
+    {
+     "id": "volume-1h",
+     "kind": "volume",
+     "label": "An hour of volume rivals the pool",
+     "points": 18,
+     "evidence": "$23,533 traded in 1h against $24,289 reserve (0.97x)"
+    },
+    {
+     "id": "turnover-24h",
+     "kind": "volume",
+     "label": "Pool turned over many times today",
+     "points": 16,
+     "evidence": "$2.79M in 24h = 114.9x the $24,289 reserve"
+    },
+    {
+     "id": "since-last",
+     "kind": "price",
+     "label": "Moved hard since last patrol",
+     "points": 11,
+     "evidence": "-11.7% since the agent last saw it ($0.000117 -> $0.000103)"
+    },
+    {
+     "id": "shock-24h",
+     "kind": "price",
+     "label": "Extreme 24-hour move",
+     "points": 8,
+     "evidence": "price +287.4% in 24h"
+    },
+    {
+     "id": "crowd",
+     "kind": "flow",
+     "label": "Crowd arrived",
+     "points": 6,
+     "evidence": "280 unique traders in 1h"
+    }
+   ],
+   "headline": "An hour of volume rivals the pool",
+   "decision": "suppressed",
+   "reason": "already alerted at 2026-12-25T16:35:07.005Z (score 100); 59 is not 15+ points worse, so the 6h cooldown holds"
+  },
+  {
+   "mint": "DepxqkLrKQeia7whYCFQMd7Zuzur3JshmVvg5a4eXL2v",
+   "symbol": "STAMP",
+   "name": "Jelly Stamps",
+   "pool": "A9o3GM22HHXydbpJa1XKkXqMHnSH2qFScK1ut3LJTSTS",
+   "poolName": "STAMP / SOL",
+   "dex": "pumpswap",
+   "createdAt": "2026-12-25T09:52:16Z",
+   "price": 0.000013764546960592763,
+   "fdv": 13764.54696,
+   "reserve": 7393.0815,
+   "change": {
+    "h1": 0.661,
+    "h6": -57.37,
+    "h24": -46.721
+   },
+   "volume": {
+    "h1": 2122.7419153073,
+    "h6": 34819.2421880059,
+    "h24": 825829.16926371
+   },
+   "tx": {
+    "h1": {
+     "buys": 62,
+     "sells": 46,
+     "traders": 75
+    },
+    "h24": {
+     "buys": 13535,
+     "sells": 10449,
+     "traders": 3919
+    }
+   },
+   "sources": [
+    "trending"
+   ],
+   "score": 56,
    "credibility": 0,
    "signals": [
     {
@@ -2076,223 +1496,163 @@
      "kind": "volume",
      "label": "Pool turned over many times today",
      "points": 16,
-     "evidence": "$506,879 in 24h = 12.0x the $42,202 reserve"
+     "evidence": "$825,829 in 24h = 111.7x the $7,393 reserve"
     },
     {
-     "id": "flow",
-     "kind": "flow",
-     "label": "Buyers dominate the hour",
-     "points": 10,
-     "evidence": "73 buys vs 28 sells in 1h (72% one way)"
+     "id": "shock-6h",
+     "kind": "price",
+     "label": "6-hour slide",
+     "points": 15,
+     "evidence": "price -57.4% in 6h"
+    },
+    {
+     "id": "since-last",
+     "kind": "price",
+     "label": "Moved hard since last patrol",
+     "points": 14,
+     "evidence": "-21.1% since the agent last saw it ($0.0000175 -> $0.0000138)"
+    },
+    {
+     "id": "volume-1h",
+     "kind": "volume",
+     "label": "An hour of volume rivals the pool",
+     "points": 11,
+     "evidence": "$2,123 traded in 1h against $7,393 reserve (0.29x)"
     }
    ],
    "headline": "Pool turned over many times today",
    "decision": "suppressed",
-   "reason": "score 26 is under the wake threshold of 55"
+   "reason": "reserve $7,393 is under the $10,000 floor — too thin to trust"
   },
   {
-   "mint": "FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump",
-   "symbol": "jellyjelly",
-   "name": "jelly-my-jelly",
-   "pool": "3bC2e2RxcfvF9oP22LvbaNsVwoS2T98q6ErCRoayQYdq",
-   "poolName": "jellyjelly / SOL",
-   "dex": "raydium",
-   "createdAt": "2026-05-01T00:01:50Z",
-   "price": 0.02364344808232875,
-   "fdv": 23642321.0914036,
-   "reserve": 2591805.8223,
+   "mint": "BRXuzhGzn3t9g2t2pMBGNF8CPgnB6eTHexHD5GRVjs54",
+   "symbol": "ATOMEX",
+   "name": "ATOMEX",
+   "pool": "aPUyszvYsc5KJzXp1Df2x5xJMdxWH6Gh8dpEDV4rvSJ",
+   "poolName": "ATOMEX / SOL",
+   "dex": "pump-fun",
+   "createdAt": "2026-12-25T21:37:11Z",
+   "price": 0.000024760602955257822,
+   "fdv": null,
+   "reserve": 2685.9778,
    "change": {
-    "h1": 1.192,
-    "h6": -1.057,
-    "h24": 1.36
+    "h1": 491.249,
+    "h6": 491.249,
+    "h24": 491.249
    },
    "volume": {
-    "h1": 21999.6035358696,
-    "h6": 86758.8334653916,
-    "h24": 307437.389287288
+    "h1": 191.3055762043,
+    "h6": 191.3055762043,
+    "h24": 191.3055762043
    },
    "tx": {
     "h1": {
-     "buys": 17,
-     "sells": 87,
-     "traders": 29
+     "buys": 14,
+     "sells": 7,
+     "traders": 3
     },
     "h24": {
-     "buys": 3324,
-     "sells": 3659,
-     "traders": 1801
+     "buys": 14,
+     "sells": 7,
+     "traders": 3
     }
    },
    "sources": [
-    "trending"
+    "new"
    ],
-   "score": 20,
-   "credibility": 10,
+   "score": 52,
+   "credibility": 0,
    "signals": [
     {
-     "id": "flow",
-     "kind": "flow",
-     "label": "Sellers dominate the hour",
-     "points": 10,
-     "evidence": "17 buys vs 87 sells in 1h (84% one way)"
-    }
-   ],
-   "headline": "Sellers dominate the hour",
-   "decision": "suppressed",
-   "reason": "score 20 is under the wake threshold of 55"
-  },
-  {
-   "mint": "7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs",
-   "symbol": "WETH",
-   "name": "Wrapped Ether (Wormhole)",
-   "pool": "HktfL7iwGKT5QHjywQkcDnZXScoh811k7akrMZJkCcEF",
-   "poolName": "WETH / SOL",
-   "dex": "orca",
-   "createdAt": "2026-05-01T00:00:04Z",
-   "price": 1577.5434705735818,
-   "fdv": 76566311.5880606,
-   "reserve": 3365098.1206,
-   "change": {
-    "h1": 0.58,
-    "h6": -2.34,
-    "h24": -0.376
-   },
-   "volume": {
-    "h1": 126046.693738429,
-    "h6": 1960295.52096953,
-    "h24": 5965038.50134779
-   },
-   "tx": {
-    "h1": {
-     "buys": 286,
-     "sells": 63,
-     "traders": 73
+     "id": "shock-1h",
+     "kind": "price",
+     "label": "Sharp 1-hour jump",
+     "points": 22,
+     "evidence": "price +491.2% in 1h, now $0.0000248"
     },
-    "h24": {
-     "buys": 8444,
-     "sells": 6903,
-     "traders": 2521
-    }
-   },
-   "sources": [
-    "trending"
-   ],
-   "score": 20,
-   "credibility": 10,
-   "signals": [
     {
-     "id": "flow",
-     "kind": "flow",
-     "label": "Buyers dominate the hour",
-     "points": 10,
-     "evidence": "286 buys vs 63 sells in 1h (82% one way)"
-    }
-   ],
-   "headline": "Buyers dominate the hour",
-   "decision": "suppressed",
-   "reason": "score 20 is under the wake threshold of 55"
-  },
-  {
-   "mint": "FThrNpdic79XRV6i9aCWQ2UTp7oRQuCXAgUWtZR2cs42",
-   "symbol": "KM",
-   "name": "Kekius Maximus",
-   "pool": "C3KrnLguJ59pEwpTC3BHhqLu7RNvSLhy8CpnpQAeP61X",
-   "poolName": "KM / SOL",
-   "dex": "raydium",
-   "createdAt": "2024-12-14T03:01:35Z",
-   "price": 0.000512578365530685,
-   "fdv": 509773.929896009,
-   "reserve": 111640.1418,
-   "change": {
-    "h1": 9.695,
-    "h6": 7.92,
-    "h24": 52.601
-   },
-   "volume": {
-    "h1": 6434.5835332028,
-    "h6": 62638.9847615672,
-    "h24": 841705.508082337
-   },
-   "tx": {
-    "h1": {
-     "buys": 55,
-     "sells": 56,
-     "traders": 81
+     "id": "shock-6h",
+     "kind": "price",
+     "label": "6-hour run",
+     "points": 18,
+     "evidence": "price +491.2% in 6h"
     },
-    "h24": {
-     "buys": 9076,
-     "sells": 6588,
-     "traders": 3432
-    }
-   },
-   "sources": [
-    "trending"
-   ],
-   "score": 18,
-   "credibility": 6,
-   "signals": [
     {
-     "id": "turnover-24h",
-     "kind": "volume",
-     "label": "Pool turned over many times today",
+     "id": "shock-24h",
+     "kind": "price",
+     "label": "Extreme 24-hour move",
      "points": 12,
-     "evidence": "$841,706 in 24h = 7.5x the $111,640 reserve"
+     "evidence": "price +491.2% in 24h"
     }
    ],
-   "headline": "Pool turned over many times today",
+   "headline": "Sharp 1-hour jump",
    "decision": "suppressed",
-   "reason": "score 18 is under the wake threshold of 55"
+   "reason": "reserve $2,686 is under the $10,000 floor — too thin to trust"
   },
   {
-   "mint": "G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG",
-   "symbol": "BIRB",
-   "name": "Moonbirds",
-   "pool": "GUWFT7bbLphGrcpAPnnEnBbe1uErv9e6LLC2qPx2wZy1",
-   "poolName": "BIRB / USDC",
-   "dex": "raydium-clmm",
-   "createdAt": "2026-05-01T00:00:04Z",
-   "price": 0.10657875245528886,
-   "fdv": 106578634.562173,
-   "reserve": 1757457.1001,
+   "mint": "FVCeJaTWGZEJZUU6E4TtUbm7pxCDWyQqHr9YbBP5pump",
+   "symbol": "SGC",
+   "name": "Singapore Goat Coin",
+   "pool": "8ngyreGNNm5EczsQ7UBo9JzRAY5aCEzzHVCuaZpP2hBK",
+   "poolName": "SGC / SOL",
+   "dex": "pump-fun",
+   "createdAt": "2026-12-25T21:37:21Z",
+   "price": 0.0000017247496604197911,
+   "fdv": null,
+   "reserve": 1367.8755,
    "change": {
-    "h1": -3.071,
-    "h6": -1.109,
-    "h24": 0.394
+    "h1": -56.493,
+    "h6": -56.493,
+    "h24": -56.493
    },
    "volume": {
-    "h1": 432191.679763009,
-    "h6": 2659171.5272712,
-    "h24": 5462657.96299061
+    "h1": 1006.4392937648,
+    "h6": 1006.4392937648,
+    "h24": 1006.4392937648
    },
    "tx": {
     "h1": {
-     "buys": 4741,
-     "sells": 4562,
-     "traders": 73
+     "buys": 9,
+     "sells": 9,
+     "traders": 12
     },
     "h24": {
-     "buys": 68914,
-     "sells": 68009,
-     "traders": 344
+     "buys": 9,
+     "sells": 9,
+     "traders": 12
     }
    },
    "sources": [
-    "trending"
+    "new"
    ],
-   "score": 18,
-   "credibility": 10,
+   "score": 51,
+   "credibility": 0,
    "signals": [
     {
-     "id": "turnover-24h",
+     "id": "shock-1h",
+     "kind": "price",
+     "label": "Sharp 1-hour drop",
+     "points": 22,
+     "evidence": "price -56.5% in 1h, now $0.00000172"
+    },
+    {
+     "id": "volume-1h",
      "kind": "volume",
-     "label": "Pool turned over many times today",
-     "points": 8,
-     "evidence": "$5.46M in 24h = 3.1x the $1.76M reserve"
+     "label": "An hour of volume rivals the pool",
+     "points": 15,
+     "evidence": "$1,006 traded in 1h against $1,368 reserve (0.74x)"
+    },
+    {
+     "id": "shock-6h",
+     "kind": "price",
+     "label": "6-hour slide",
+     "points": 14,
+     "evidence": "price -56.5% in 6h"
     }
    ],
-   "headline": "Pool turned over many times today",
+   "headline": "Sharp 1-hour drop",
    "decision": "suppressed",
-   "reason": "score 18 is under the wake threshold of 55"
+   "reason": "reserve $1,368 is under the $10,000 floor — too thin to trust"
   },
   {
    "mint": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
@@ -2302,48 +1662,1060 @@
    "poolName": "three / SOL",
    "dex": "pumpswap",
    "createdAt": "2026-05-01T00:00:02Z",
-   "price": 0.0006193879029377104,
-   "fdv": 617286.006969946,
-   "reserve": 138458.6068,
+   "price": 0.00072405649760582,
+   "fdv": 724859.778804745,
+   "reserve": 148706.8083,
    "change": {
-    "h1": -1.58,
-    "h6": -15.467,
-    "h24": -14.794
+    "h1": 15.014,
+    "h6": 14.326,
+    "h24": 10.343
    },
    "volume": {
-    "h1": 2110.8163644819,
-    "h6": 30619.372913585,
-    "h24": 124315.236516452
+    "h1": 7054.6760873315,
+    "h6": 22061.374890915,
+    "h24": 127134.548992191
    },
    "tx": {
     "h1": {
-     "buys": 27,
-     "sells": 29,
-     "traders": 40
+     "buys": 952,
+     "sells": 51,
+     "traders": 786
     },
     "h24": {
-     "buys": 12984,
-     "sells": 1071,
-     "traders": 2692
+     "buys": 16909,
+     "sells": 1119,
+     "traders": 2717
     }
    },
    "sources": [
     "trending"
    ],
-   "score": 18,
+   "score": 48,
+   "credibility": 6,
+   "signals": [
+    {
+     "id": "shock-1h",
+     "kind": "price",
+     "label": "Sharp 1-hour jump",
+     "points": 13,
+     "evidence": "price +15.0% in 1h, now $0.000724"
+    },
+    {
+     "id": "since-last",
+     "kind": "price",
+     "label": "Moved hard since last patrol",
+     "points": 13,
+     "evidence": "+16.9% since the agent last saw it ($0.000619 -> $0.000724)"
+    },
+    {
+     "id": "flow",
+     "kind": "flow",
+     "label": "Buyers dominate the hour",
+     "points": 10,
+     "evidence": "952 buys vs 51 sells in 1h (95% one way)"
+    },
+    {
+     "id": "crowd",
+     "kind": "flow",
+     "label": "Crowd arrived",
+     "points": 6,
+     "evidence": "786 unique traders in 1h"
+    }
+   ],
+   "headline": "Sharp 1-hour jump",
+   "decision": "suppressed",
+   "reason": "score 48 is under the wake threshold of 55"
+  },
+  {
+   "mint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+   "symbol": "TWO",
+   "name": "TwoStrangers",
+   "pool": "HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo",
+   "poolName": "TWO / SOL",
+   "dex": "pumpswap",
+   "createdAt": "2026-12-09T12:10:13Z",
+   "price": 0.001335270712550879,
+   "fdv": 1278283.05336534,
+   "reserve": 115692.7406,
+   "change": {
+    "h1": -1.638,
+    "h6": -9.69,
+    "h24": -30.671
+   },
+   "volume": {
+    "h1": 5706.1260606742,
+    "h6": 89882.0312515403,
+    "h24": 221934.374749542
+   },
+   "tx": {
+    "h1": {
+     "buys": 79,
+     "sells": 35,
+     "traders": 72
+    },
+    "h24": {
+     "buys": 1920,
+     "sells": 1064,
+     "traders": 1116
+    }
+   },
+   "sources": [
+    "trending"
+   ],
+   "score": 47,
+   "credibility": 6,
+   "signals": [
+    {
+     "id": "reserve-drain",
+     "kind": "liquidity",
+     "label": "Liquidity draining since last patrol",
+     "points": 16,
+     "evidence": "reserve $133,049 -> $115,693 (-13.0%) in the agent's own memory"
+    },
+    {
+     "id": "since-last",
+     "kind": "price",
+     "label": "Moved hard since last patrol",
+     "points": 15,
+     "evidence": "-22.4% since the agent last saw it ($0.00172 -> $0.00134)"
+    },
+    {
+     "id": "flow",
+     "kind": "flow",
+     "label": "Buyers dominate the hour",
+     "points": 10,
+     "evidence": "79 buys vs 35 sells in 1h (69% one way)"
+    }
+   ],
+   "headline": "Liquidity draining since last patrol",
+   "decision": "suppressed",
+   "reason": "score 47 is under the wake threshold of 55"
+  },
+  {
+   "mint": "4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump",
+   "symbol": "Ladder",
+   "name": "Ladder",
+   "pool": "6Ye6WWwsPgoxm9v5cF99qY9651wFv2jW8JFUqY8RqZjF",
+   "poolName": "Ladder / SOL",
+   "dex": "pumpswap",
+   "createdAt": "2026-12-23T19:58:49Z",
+   "price": 0.00007930407020834803,
+   "fdv": 75169.5418633552,
+   "reserve": 20661.0028,
+   "change": {
+    "h1": -18.642,
+    "h6": -16.306,
+    "h24": -54.564
+   },
+   "volume": {
+    "h1": 5130.6098607483,
+    "h6": 49948.7771379686,
+    "h24": 360842.472325534
+   },
+   "tx": {
+    "h1": {
+     "buys": 106,
+     "sells": 74,
+     "traders": 113
+    },
+    "h24": {
+     "buys": 5290,
+     "sells": 4407,
+     "traders": 1747
+    }
+   },
+   "sources": [
+    "trending"
+   ],
+   "score": 46,
+   "credibility": 0,
+   "signals": [
+    {
+     "id": "turnover-24h",
+     "kind": "volume",
+     "label": "Pool turned over many times today",
+     "points": 16,
+     "evidence": "$360,842 in 24h = 17.5x the $20,661 reserve"
+    },
+    {
+     "id": "shock-1h",
+     "kind": "price",
+     "label": "Sharp 1-hour drop",
+     "points": 15,
+     "evidence": "price -18.6% in 1h, now $0.0000793"
+    },
+    {
+     "id": "since-last",
+     "kind": "price",
+     "label": "Moved hard since last patrol",
+     "points": 15,
+     "evidence": "-22.1% since the agent last saw it ($0.000102 -> $0.0000793)"
+    }
+   ],
+   "headline": "Pool turned over many times today",
+   "decision": "suppressed",
+   "reason": "score 46 is under the wake threshold of 55"
+  },
+  {
+   "mint": "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC",
+   "symbol": "SKYNET",
+   "name": "Skynet",
+   "pool": "GUQ5pwtaeQS7AKp6t8dm4jqXUHU2tWi78irp9TZLiCgH",
+   "poolName": "SKYNET / SOL",
+   "dex": "meteora",
+   "createdAt": "2026-12-22T11:10:31Z",
+   "price": 0.004898913829315696,
+   "fdv": 4877049.01161018,
+   "reserve": 83044.2006,
+   "change": {
+    "h1": -5.544,
+    "h6": 12.638,
+    "h24": -15.073
+   },
+   "volume": {
+    "h1": 42836.3928190838,
+    "h6": 232853.292820965,
+    "h24": 831132.775547339
+   },
+   "tx": {
+    "h1": {
+     "buys": 390,
+     "sells": 304,
+     "traders": 399
+    },
+    "h24": {
+     "buys": 6482,
+     "sells": 5459,
+     "traders": 4430
+    }
+   },
+   "sources": [
+    "trending"
+   ],
+   "score": 45,
+   "credibility": 0,
+   "signals": [
+    {
+     "id": "turnover-24h",
+     "kind": "volume",
+     "label": "Pool turned over many times today",
+     "points": 14,
+     "evidence": "$831,133 in 24h = 10.0x the $83,044 reserve"
+    },
+    {
+     "id": "volume-1h",
+     "kind": "volume",
+     "label": "An hour of volume rivals the pool",
+     "points": 13,
+     "evidence": "$42,836 traded in 1h against $83,044 reserve (0.52x)"
+    },
+    {
+     "id": "since-last",
+     "kind": "price",
+     "label": "Moved hard since last patrol",
+     "points": 12,
+     "evidence": "+13.8% since the agent last saw it ($0.00431 -> $0.00490)"
+    },
+    {
+     "id": "crowd",
+     "kind": "flow",
+     "label": "Crowd arrived",
+     "points": 6,
+     "evidence": "399 unique traders in 1h"
+    }
+   ],
+   "headline": "Pool turned over many times today",
+   "decision": "suppressed",
+   "reason": "score 45 is under the wake threshold of 55"
+  },
+  {
+   "mint": "8i7ZkzZmBEHFUaDvZraRKmAcBkWEztpA2kUUu8SEpump",
+   "symbol": "NIGMAS",
+   "name": "HOE HOE HOE",
+   "pool": "NmhCAXUuT6dbcBBa77DZTc6GMJWEQXjfrtBL5z8gorY",
+   "poolName": "NIGMAS / SOL",
+   "dex": "pump-fun",
+   "createdAt": "2026-12-25T21:37:14Z",
+   "price": 3.47478047613103e-7,
+   "fdv": null,
+   "reserve": 1152.7943,
+   "change": {
+    "h1": 32.053,
+    "h6": 32.053,
+    "h24": 32.053
+   },
+   "volume": {
+    "h1": 375.2384790868,
+    "h6": 375.2384790868,
+    "h24": 375.2384790868
+   },
+   "tx": {
+    "h1": {
+     "buys": 25,
+     "sells": 21,
+     "traders": 4
+    },
+    "h24": {
+     "buys": 25,
+     "sells": 21,
+     "traders": 4
+    }
+   },
+   "sources": [
+    "new"
+   ],
+   "score": 41,
+   "credibility": 0,
+   "signals": [
+    {
+     "id": "shock-1h",
+     "kind": "price",
+     "label": "Sharp 1-hour jump",
+     "points": 19,
+     "evidence": "price +32.1% in 1h, now $3.47e-7"
+    },
+    {
+     "id": "shock-6h",
+     "kind": "price",
+     "label": "6-hour run",
+     "points": 11,
+     "evidence": "price +32.1% in 6h"
+    },
+    {
+     "id": "volume-1h",
+     "kind": "volume",
+     "label": "An hour of volume rivals the pool",
+     "points": 11,
+     "evidence": "$375 traded in 1h against $1,153 reserve (0.33x)"
+    }
+   ],
+   "headline": "Sharp 1-hour jump",
+   "decision": "suppressed",
+   "reason": "reserve $1,153 is under the $10,000 floor — too thin to trust"
+  },
+  {
+   "mint": "F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump",
+   "symbol": "Qavvi",
+   "name": "Qavvi",
+   "pool": "9wvufh1ZEwi4ejtKUTuoFkBuWCnJd75Qv1XZenv8sHmj",
+   "poolName": "Qavvi / SOL",
+   "dex": "pumpswap",
+   "createdAt": "2026-12-22T17:50:01Z",
+   "price": 0.00029442486721728556,
+   "fdv": 286795.98543359,
+   "reserve": 42294.7762,
+   "change": {
+    "h1": 14.558,
+    "h6": -18.076,
+    "h24": -29.44
+   },
+   "volume": {
+    "h1": 8341.4757957781,
+    "h6": 86208.2043392339,
+    "h24": 279562.664658008
+   },
+   "tx": {
+    "h1": {
+     "buys": 66,
+     "sells": 108,
+     "traders": 128
+    },
+    "h24": {
+     "buys": 3152,
+     "sells": 2527,
+     "traders": 1649
+    }
+   },
+   "sources": [
+    "trending"
+   ],
+   "score": 38,
+   "credibility": 0,
+   "signals": [
+    {
+     "id": "since-last",
+     "kind": "price",
+     "label": "Moved hard since last patrol",
+     "points": 14,
+     "evidence": "-18.9% since the agent last saw it ($0.000363 -> $0.000294)"
+    },
+    {
+     "id": "shock-1h",
+     "kind": "price",
+     "label": "Sharp 1-hour jump",
+     "points": 13,
+     "evidence": "price +14.6% in 1h, now $0.000294"
+    },
+    {
+     "id": "turnover-24h",
+     "kind": "volume",
+     "label": "Pool turned over many times today",
+     "points": 11,
+     "evidence": "$279,563 in 24h = 6.6x the $42,295 reserve"
+    }
+   ],
+   "headline": "Moved hard since last patrol",
+   "decision": "suppressed",
+   "reason": "score 38 is under the wake threshold of 55"
+  },
+  {
+   "mint": "FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler",
+   "symbol": "Grinch",
+   "name": "The Last Polar Bear",
+   "pool": "4jLR48sHM5ZvyLKXWbrnskjbMko8y64UgKHna6zyJqXN",
+   "poolName": "Grinch / SOL",
+   "dex": "pumpswap",
+   "createdAt": "2026-12-22T12:06:05Z",
+   "price": 0.00014462940412971926,
+   "fdv": 139943.144099168,
+   "reserve": 32660.8054,
+   "change": {
+    "h1": 14.453,
+    "h6": 21.912,
+    "h24": -18.686
+   },
+   "volume": {
+    "h1": 6571.2220705901,
+    "h6": 23754.6884273634,
+    "h24": 188654.433909964
+   },
+   "tx": {
+    "h1": {
+     "buys": 85,
+     "sells": 99,
+     "traders": 108
+    },
+    "h24": {
+     "buys": 2926,
+     "sells": 2338,
+     "traders": 1403
+    }
+   },
+   "sources": [
+    "trending"
+   ],
+   "score": 36,
+   "credibility": 0,
+   "signals": [
+    {
+     "id": "shock-1h",
+     "kind": "price",
+     "label": "Sharp 1-hour jump",
+     "points": 13,
+     "evidence": "price +14.5% in 1h, now $0.000145"
+    },
+    {
+     "id": "since-last",
+     "kind": "price",
+     "label": "Moved hard since last patrol",
+     "points": 12,
+     "evidence": "+14.4% since the agent last saw it ($0.000126 -> $0.000145)"
+    },
+    {
+     "id": "turnover-24h",
+     "kind": "volume",
+     "label": "Pool turned over many times today",
+     "points": 11,
+     "evidence": "$188,654 in 24h = 5.8x the $32,661 reserve"
+    }
+   ],
+   "headline": "Sharp 1-hour jump",
+   "decision": "suppressed",
+   "reason": "score 36 is under the wake threshold of 55"
+  },
+  {
+   "mint": "EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump",
+   "symbol": "Imagine",
+   "name": "Imagine Game Studio",
+   "pool": "4uUZpgTTnksnD8cwAD3wxsxPcPpxcKvoYwyKHLDfmon1",
+   "poolName": "Imagine / SOL",
+   "dex": "pumpswap",
+   "createdAt": "2026-08-14T18:55:22Z",
+   "price": 0.0008527964468239769,
+   "fdv": 808291.663064376,
+   "reserve": 83546.0542,
+   "change": {
+    "h1": -0.153,
+    "h6": -18.351,
+    "h24": -49.202
+   },
+   "volume": {
+    "h1": 7222.4461716472,
+    "h6": 89779.8531376231,
+    "h24": 590183.355991903
+   },
+   "tx": {
+    "h1": {
+     "buys": 46,
+     "sells": 90,
+     "traders": 116
+    },
+    "h24": {
+     "buys": 4107,
+     "sells": 3914,
+     "traders": 2593
+    }
+   },
+   "sources": [
+    "trending"
+   ],
+   "score": 35,
+   "credibility": 0,
+   "signals": [
+    {
+     "id": "since-last",
+     "kind": "price",
+     "label": "Moved hard since last patrol",
+     "points": 13,
+     "evidence": "-16.1% since the agent last saw it ($0.00102 -> $0.000853)"
+    },
+    {
+     "id": "turnover-24h",
+     "kind": "volume",
+     "label": "Pool turned over many times today",
+     "points": 12,
+     "evidence": "$590,183 in 24h = 7.1x the $83,546 reserve"
+    },
+    {
+     "id": "flow",
+     "kind": "flow",
+     "label": "Sellers dominate the hour",
+     "points": 10,
+     "evidence": "46 buys vs 90 sells in 1h (66% one way)"
+    }
+   ],
+   "headline": "Moved hard since last patrol",
+   "decision": "suppressed",
+   "reason": "score 35 is under the wake threshold of 55"
+  },
+  {
+   "mint": "DeZoj9ux78w9WRuPW6rvS5CHfoVz4LWVmTt9Q1yhpump",
+   "symbol": "ELF",
+   "name": "Enormous Lovable Fuckers",
+   "pool": "Bg6eXxvs3zwU5GVkFJKn8eoYDbhgmXjtuMfGkRY3tT1x",
+   "poolName": "ELF / SOL",
+   "dex": "pump-fun",
+   "createdAt": "2026-12-25T21:37:02Z",
+   "price": 4.138187432910602e-7,
+   "fdv": null,
+   "reserve": 2060.7134,
+   "change": {
+    "h1": -46.818,
+    "h6": -46.818,
+    "h24": -46.818
+   },
+   "volume": {
+    "h1": 446.2511677401,
+    "h6": 446.2511677401,
+    "h24": 446.2511677401
+   },
+   "tx": {
+    "h1": {
+     "buys": 31,
+     "sells": 21,
+     "traders": 5
+    },
+    "h24": {
+     "buys": 31,
+     "sells": 21,
+     "traders": 5
+    }
+   },
+   "sources": [
+    "new"
+   ],
+   "score": 35,
+   "credibility": 0,
+   "signals": [
+    {
+     "id": "shock-1h",
+     "kind": "price",
+     "label": "Sharp 1-hour drop",
+     "points": 22,
+     "evidence": "price -46.8% in 1h, now $4.14e-7"
+    },
+    {
+     "id": "shock-6h",
+     "kind": "price",
+     "label": "6-hour slide",
+     "points": 13,
+     "evidence": "price -46.8% in 6h"
+    }
+   ],
+   "headline": "Sharp 1-hour drop",
+   "decision": "suppressed",
+   "reason": "reserve $2,061 is under the $10,000 floor — too thin to trust"
+  },
+  {
+   "mint": "H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ",
+   "symbol": "DOUGH",
+   "name": "Dough",
+   "pool": "6by2FHgAahy5YFaLuEDQWB6UimcFdVys2eZaAU8JuAc1",
+   "poolName": "DOUGH / SOL",
+   "dex": "pumpswap",
+   "createdAt": "2026-12-23T04:12:45Z",
+   "price": 0.00021262773410551263,
+   "fdv": 205106.22936278,
+   "reserve": 34609.6065,
+   "change": {
+    "h1": -8.585,
+    "h6": 12.107,
+    "h24": -11.094
+   },
+   "volume": {
+    "h1": 12584.2189994099,
+    "h6": 67984.8340230628,
+    "h24": 242821.738844149
+   },
+   "tx": {
+    "h1": {
+     "buys": 134,
+     "sells": 75,
+     "traders": 134
+    },
+    "h24": {
+     "buys": 2701,
+     "sells": 2365,
+     "traders": 1003
+    }
+   },
+   "sources": [
+    "trending"
+   ],
+   "score": 34,
+   "credibility": 0,
+   "signals": [
+    {
+     "id": "volume-1h",
+     "kind": "volume",
+     "label": "An hour of volume rivals the pool",
+     "points": 12,
+     "evidence": "$12,584 traded in 1h against $34,610 reserve (0.36x)"
+    },
+    {
+     "id": "turnover-24h",
+     "kind": "volume",
+     "label": "Pool turned over many times today",
+     "points": 12,
+     "evidence": "$242,822 in 24h = 7.0x the $34,610 reserve"
+    },
+    {
+     "id": "flow",
+     "kind": "flow",
+     "label": "Buyers dominate the hour",
+     "points": 10,
+     "evidence": "134 buys vs 75 sells in 1h (64% one way)"
+    }
+   ],
+   "headline": "An hour of volume rivals the pool",
+   "decision": "suppressed",
+   "reason": "score 34 is under the wake threshold of 55"
+  },
+  {
+   "mint": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
+   "symbol": "JOB",
+   "name": "DogWifJob",
+   "pool": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
+   "poolName": "JOB / SOL",
+   "dex": "pumpswap",
+   "createdAt": "2026-10-27T19:13:28Z",
+   "price": 0.0005672645904666848,
+   "fdv": 549817.962530384,
+   "reserve": 106403.5049,
+   "change": {
+    "h1": 2.799,
+    "h6": -13.454,
+    "h24": -43.358
+   },
+   "volume": {
+    "h1": 39275.6874237389,
+    "h6": 292207.383416262,
+    "h24": 1162915.29038942
+   },
+   "tx": {
+    "h1": {
+     "buys": 392,
+     "sells": 477,
+     "traders": 147
+    },
+    "h24": {
+     "buys": 11292,
+     "sells": 12419,
+     "traders": 737
+    }
+   },
+   "sources": [
+    "trending"
+   ],
+   "score": 33,
+   "credibility": 6,
+   "signals": [
+    {
+     "id": "turnover-24h",
+     "kind": "volume",
+     "label": "Pool turned over many times today",
+     "points": 15,
+     "evidence": "$1.16M in 24h = 10.9x the $106,404 reserve"
+    },
+    {
+     "id": "volume-1h",
+     "kind": "volume",
+     "label": "An hour of volume rivals the pool",
+     "points": 12,
+     "evidence": "$39,276 traded in 1h against $106,404 reserve (0.37x)"
+    }
+   ],
+   "headline": "Pool turned over many times today",
+   "decision": "suppressed",
+   "reason": "score 33 is under the wake threshold of 55"
+  },
+  {
+   "mint": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
+   "symbol": "SOLC",
+   "name": "Solana Classic",
+   "pool": "3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC",
+   "poolName": "SOLC / SOL",
+   "dex": "pumpswap",
+   "createdAt": "2026-12-21T00:28:28Z",
+   "price": 0.0019169684793768338,
+   "fdv": 1850308.12662533,
+   "reserve": 127487.7903,
+   "change": {
+    "h1": 11.631,
+    "h6": 10.39,
+    "h24": -21.08
+   },
+   "volume": {
+    "h1": 21898.7125728539,
+    "h6": 166100.16942788,
+    "h24": 711721.708767758
+   },
+   "tx": {
+    "h1": {
+     "buys": 275,
+     "sells": 115,
+     "traders": 204
+    },
+    "h24": {
+     "buys": 9018,
+     "sells": 4383,
+     "traders": 3374
+    }
+   },
+   "sources": [
+    "trending"
+   ],
+   "score": 32,
+   "credibility": 6,
+   "signals": [
+    {
+     "id": "turnover-24h",
+     "kind": "volume",
+     "label": "Pool turned over many times today",
+     "points": 10,
+     "evidence": "$711,722 in 24h = 5.6x the $127,488 reserve"
+    },
+    {
+     "id": "flow",
+     "kind": "flow",
+     "label": "Buyers dominate the hour",
+     "points": 10,
+     "evidence": "275 buys vs 115 sells in 1h (71% one way)"
+    },
+    {
+     "id": "crowd",
+     "kind": "flow",
+     "label": "Crowd arrived",
+     "points": 6,
+     "evidence": "204 unique traders in 1h"
+    }
+   ],
+   "headline": "Pool turned over many times today",
+   "decision": "suppressed",
+   "reason": "score 32 is under the wake threshold of 55"
+  },
+  {
+   "mint": "FThrNpdic79XRV6i9aCWQ2UTp7oRQuCXAgUWtZR2cs42",
+   "symbol": "KM",
+   "name": "Kekius Maximus",
+   "pool": "C3KrnLguJ59pEwpTC3BHhqLu7RNvSLhy8CpnpQAeP61X",
+   "poolName": "KM / SOL",
+   "dex": "raydium",
+   "createdAt": "2024-12-14T03:01:35Z",
+   "price": 0.00043533865867112064,
+   "fdv": 450771.42248953,
+   "reserve": 105540.2073,
+   "change": {
+    "h1": 10.94,
+    "h6": -1.888,
+    "h24": 57.934
+   },
+   "volume": {
+    "h1": 10680.9075150618,
+    "h6": 70511.6673631452,
+    "h24": 803187.340806206
+   },
+   "tx": {
+    "h1": {
+     "buys": 85,
+     "sells": 85,
+     "traders": 100
+    },
+    "h24": {
+     "buys": 8468,
+     "sells": 6194,
+     "traders": 3228
+    }
+   },
+   "sources": [
+    "trending"
+   ],
+   "score": 31,
    "credibility": 6,
    "signals": [
     {
      "id": "since-last",
      "kind": "price",
      "label": "Moved hard since last patrol",
+     "points": 13,
+     "evidence": "-15.1% since the agent last saw it ($0.000513 -> $0.000435)"
+    },
+    {
+     "id": "turnover-24h",
+     "kind": "volume",
+     "label": "Pool turned over many times today",
      "points": 12,
-     "evidence": "-13.4% since the agent last saw it ($0.000715 -> $0.000619)"
+     "evidence": "$803,187 in 24h = 7.6x the $105,540 reserve"
     }
    ],
    "headline": "Moved hard since last patrol",
    "decision": "suppressed",
-   "reason": "score 18 is under the wake threshold of 55"
+   "reason": "score 31 is under the wake threshold of 55"
+  },
+  {
+   "mint": "Di9zm1dQqP4ggTQ2fkwapicy5KtuUxYg9LerY3KX6Tqm",
+   "symbol": "GLANTERN",
+   "name": "Gaza Lantern",
+   "pool": "FaFxfTCB5TzprQraaikwKo5B7FociR7C99gw9nQTuGEH",
+   "poolName": "GLANTERN / SOL",
+   "dex": "pump-fun",
+   "createdAt": "2026-12-25T21:37:12Z",
+   "price": 0.000001193846286000727,
+   "fdv": null,
+   "reserve": 1266.1243,
+   "change": {
+    "h1": -30.332,
+    "h6": -30.332,
+    "h24": -30.332
+   },
+   "volume": {
+    "h1": 8.1163935793,
+    "h6": 8.1163935793,
+    "h24": 8.1163935793
+   },
+   "tx": {
+    "h1": {
+     "buys": 3,
+     "sells": 5,
+     "traders": 2
+    },
+    "h24": {
+     "buys": 3,
+     "sells": 5,
+     "traders": 2
+    }
+   },
+   "sources": [
+    "new"
+   ],
+   "score": 30,
+   "credibility": 0,
+   "signals": [
+    {
+     "id": "shock-1h",
+     "kind": "price",
+     "label": "Sharp 1-hour drop",
+     "points": 19,
+     "evidence": "price -30.3% in 1h, now $0.00000119"
+    },
+    {
+     "id": "shock-6h",
+     "kind": "price",
+     "label": "6-hour slide",
+     "points": 11,
+     "evidence": "price -30.3% in 6h"
+    }
+   ],
+   "headline": "Sharp 1-hour drop",
+   "decision": "suppressed",
+   "reason": "reserve $1,266 is under the $10,000 floor — too thin to trust"
+  },
+  {
+   "mint": "26cxTkHnS251LGEGHwMQiFdwioDnsq8zwjJw6DRXpump",
+   "symbol": "FDB",
+   "name": "F*CK DATA BROKERS",
+   "pool": "3ryzpBS2d8SciXbMZqafzXVqqptiFHjzMbCZ8N77eqZi",
+   "poolName": "FDB / SOL",
+   "dex": "pump-fun",
+   "createdAt": "2026-12-25T21:37:17Z",
+   "price": 0.0000018778991397418475,
+   "fdv": null,
+   "reserve": 1644.9356,
+   "change": {
+    "h1": -17.64,
+    "h6": -17.64,
+    "h24": -17.64
+   },
+   "volume": {
+    "h1": 1210.9939508334,
+    "h6": 1210.9939508334,
+    "h24": 1210.9939508334
+   },
+   "tx": {
+    "h1": {
+     "buys": 18,
+     "sells": 21,
+     "traders": 18
+    },
+    "h24": {
+     "buys": 18,
+     "sells": 21,
+     "traders": 18
+    }
+   },
+   "sources": [
+    "new"
+   ],
+   "score": 29,
+   "credibility": 0,
+   "signals": [
+    {
+     "id": "volume-1h",
+     "kind": "volume",
+     "label": "An hour of volume rivals the pool",
+     "points": 15,
+     "evidence": "$1,211 traded in 1h against $1,645 reserve (0.74x)"
+    },
+    {
+     "id": "shock-1h",
+     "kind": "price",
+     "label": "Sharp 1-hour drop",
+     "points": 14,
+     "evidence": "price -17.6% in 1h, now $0.00000188"
+    }
+   ],
+   "headline": "An hour of volume rivals the pool",
+   "decision": "suppressed",
+   "reason": "reserve $1,645 is under the $10,000 floor — too thin to trust"
+  },
+  {
+   "mint": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+   "symbol": "RAY",
+   "name": "Raydium",
+   "pool": "2AXXcN6oN9bBT5owwmTH53C7QHUXvhLeu718Kqt8rvY2",
+   "poolName": "RAY / SOL 0.05%",
+   "dex": "raydium-clmm",
+   "createdAt": "2026-05-01T00:00:00Z",
+   "price": 1.3619198500984646,
+   "fdv": 755861746.073184,
+   "reserve": 1256884.6122,
+   "change": {
+    "h1": 0.677,
+    "h6": 1.381,
+    "h24": 7.073
+   },
+   "volume": {
+    "h1": 85602.1374340368,
+    "h6": 286030.166085774,
+    "h24": 2265160.33003071
+   },
+   "tx": {
+    "h1": {
+     "buys": 324,
+     "sells": 1012,
+     "traders": 216
+    },
+    "h24": {
+     "buys": 17462,
+     "sells": 18769,
+     "traders": 2692
+    }
+   },
+   "sources": [
+    "trending"
+   ],
+   "score": 26,
+   "credibility": 10,
+   "signals": [
+    {
+     "id": "flow",
+     "kind": "flow",
+     "label": "Sellers dominate the hour",
+     "points": 10,
+     "evidence": "324 buys vs 1012 sells in 1h (76% one way)"
+    },
+    {
+     "id": "crowd",
+     "kind": "flow",
+     "label": "Crowd arrived",
+     "points": 6,
+     "evidence": "216 unique traders in 1h"
+    }
+   ],
+   "headline": "Sellers dominate the hour",
+   "decision": "suppressed",
+   "reason": "score 26 is under the wake threshold of 55"
+  },
+  {
+   "mint": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+   "symbol": "USELESS",
+   "name": "USELESS COIN",
+   "pool": "Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp",
+   "poolName": "USELESS / SOL",
+   "dex": "raydium",
+   "createdAt": "2026-05-01T00:03:14Z",
+   "price": 0.1293440897493089,
+   "fdv": 129224653.075111,
+   "reserve": 2950367.1333,
+   "change": {
+    "h1": 4.836,
+    "h6": 13.375,
+    "h24": 14.255
+   },
+   "volume": {
+    "h1": 97914.8490675892,
+    "h6": 372262.711115077,
+    "h24": 667197.349435543
+   },
+   "tx": {
+    "h1": {
+     "buys": 228,
+     "sells": 269,
+     "traders": 140
+    },
+    "h24": {
+     "buys": 1927,
+     "sells": 1750,
+     "traders": 615
+    }
+   },
+   "sources": [
+    "trending"
+   ],
+   "score": 22,
+   "credibility": 10,
+   "signals": [
+    {
+     "id": "since-last",
+     "kind": "price",
+     "label": "Moved hard since last patrol",
+     "points": 12,
+     "evidence": "+12.6% since the agent last saw it ($0.115 -> $0.129)"
+    }
+   ],
+   "headline": "Moved hard since last patrol",
+   "decision": "suppressed",
+   "reason": "score 22 is under the wake threshold of 55"
   },
   {
    "mint": "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump",
@@ -2353,29 +2725,29 @@
    "poolName": "AgenC / SOL",
    "dex": "pumpswap",
    "createdAt": "2026-05-01T00:05:27Z",
-   "price": 0.002242449043950505,
-   "fdv": 2259675.51456723,
-   "reserve": 199476.4943,
+   "price": 0.002280112319110353,
+   "fdv": 2277989.01612623,
+   "reserve": 200620.0052,
    "change": {
-    "h1": -2.768,
-    "h6": -1.977,
-    "h24": -13.897
+    "h1": 1.31,
+    "h6": -0.308,
+    "h24": 5.689
    },
    "volume": {
-    "h1": 4602.0779871541,
-    "h6": 61345.6381191318,
-    "h24": 360909.003896418
+    "h1": 4541.9204236454,
+    "h6": 65248.9074244921,
+    "h24": 270013.248027329
    },
    "tx": {
     "h1": {
-     "buys": 214,
-     "sells": 37,
-     "traders": 115
+     "buys": 133,
+     "sells": 28,
+     "traders": 104
     },
     "h24": {
-     "buys": 8431,
-     "sells": 2966,
-     "traders": 2613
+     "buys": 6651,
+     "sells": 1763,
+     "traders": 2046
     }
    },
    "sources": [
@@ -2389,10 +2761,61 @@
      "kind": "flow",
      "label": "Buyers dominate the hour",
      "points": 10,
-     "evidence": "214 buys vs 37 sells in 1h (85% one way)"
+     "evidence": "133 buys vs 28 sells in 1h (83% one way)"
     }
    ],
    "headline": "Buyers dominate the hour",
+   "decision": "suppressed",
+   "reason": "score 16 is under the wake threshold of 55"
+  },
+  {
+   "mint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+   "symbol": "ZEC",
+   "name": "Zcash",
+   "pool": "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C",
+   "poolName": "ZEC / SOL",
+   "dex": "orca",
+   "createdAt": "2026-05-09T02:35:31Z",
+   "price": 812.2888606292822,
+   "fdv": 79956631.6738406,
+   "reserve": 5304358.6634,
+   "change": {
+    "h1": 0.85,
+    "h6": 1.863,
+    "h24": 7.132
+   },
+   "volume": {
+    "h1": 299853.895899398,
+    "h6": 1430209.72231998,
+    "h24": 14411454.3860636
+   },
+   "tx": {
+    "h1": {
+     "buys": 405,
+     "sells": 499,
+     "traders": 278
+    },
+    "h24": {
+     "buys": 16815,
+     "sells": 17802,
+     "traders": 4507
+    }
+   },
+   "sources": [
+    "trending"
+   ],
+   "score": 16,
+   "credibility": 10,
+   "signals": [
+    {
+     "id": "crowd",
+     "kind": "flow",
+     "label": "Crowd arrived",
+     "points": 6,
+     "evidence": "278 unique traders in 1h"
+    }
+   ],
+   "headline": "Crowd arrived",
    "decision": "suppressed",
    "reason": "score 16 is under the wake threshold of 55"
   },
@@ -2404,29 +2827,29 @@
    "poolName": "ZOGE / ZEC",
    "dex": "raydium",
    "createdAt": "2026-12-07T22:31:03Z",
-   "price": 0.0016607743640808202,
-   "fdv": 1654656.55287583,
-   "reserve": 88355.9381,
+   "price": 0.0015340181964976817,
+   "fdv": 1533334.06183219,
+   "reserve": 86085.8183,
    "change": {
-    "h1": -0.923,
-    "h6": 5.107,
-    "h24": 16.955
+    "h1": -0.767,
+    "h6": -7.828,
+    "h24": 11.68
    },
    "volume": {
-    "h1": 2487.5890751614,
-    "h6": 15720.0887020995,
-    "h24": 169669.471649892
+    "h1": 3420.8446051723,
+    "h6": 19764.5463358549,
+    "h24": 154224.32927788
    },
    "tx": {
     "h1": {
-     "buys": 26,
-     "sells": 362,
-     "traders": 354
+     "buys": 25,
+     "sells": 331,
+     "traders": 315
     },
     "h24": {
-     "buys": 906,
-     "sells": 8920,
-     "traders": 2564
+     "buys": 826,
+     "sells": 8844,
+     "traders": 2533
     }
    },
    "sources": [
@@ -2440,14 +2863,14 @@
      "kind": "flow",
      "label": "Sellers dominate the hour",
      "points": 10,
-     "evidence": "26 buys vs 362 sells in 1h (93% one way)"
+     "evidence": "25 buys vs 331 sells in 1h (93% one way)"
     },
     {
      "id": "crowd",
      "kind": "flow",
      "label": "Crowd arrived",
      "points": 6,
-     "evidence": "354 unique traders in 1h"
+     "evidence": "315 unique traders in 1h"
     }
    ],
    "headline": "Sellers dominate the hour",
@@ -2462,29 +2885,29 @@
    "poolName": "mihao / SOL",
    "dex": "pumpswap",
    "createdAt": "2026-10-25T16:43:15Z",
-   "price": 0.0035445850713492753,
-   "fdv": 3334675.48300489,
-   "reserve": 237838.7461,
+   "price": 0.003502735820300253,
+   "fdv": 3314390.45461359,
+   "reserve": 237675.8401,
    "change": {
-    "h1": -0.607,
-    "h6": -2.293,
-    "h24": -5.494
+    "h1": 0.921,
+    "h6": -1.096,
+    "h24": -11.065
    },
    "volume": {
-    "h1": 5429.6266596053,
-    "h6": 38076.0964333813,
-    "h24": 174687.859655288
+    "h1": 2977.2151877765,
+    "h6": 24603.0809568376,
+    "h24": 142135.551719702
    },
    "tx": {
     "h1": {
-     "buys": 104,
-     "sells": 30,
-     "traders": 93
+     "buys": 73,
+     "sells": 13,
+     "traders": 70
     },
     "h24": {
-     "buys": 2110,
-     "sells": 792,
-     "traders": 1154
+     "buys": 2113,
+     "sells": 737,
+     "traders": 1133
     }
    },
    "sources": [
@@ -2498,7 +2921,7 @@
      "kind": "flow",
      "label": "Buyers dominate the hour",
      "points": 10,
-     "evidence": "104 buys vs 30 sells in 1h (78% one way)"
+     "evidence": "73 buys vs 13 sells in 1h (85% one way)"
     }
    ],
    "headline": "Buyers dominate the hour",
@@ -2506,55 +2929,208 @@
    "reason": "score 16 is under the wake threshold of 55"
   },
   {
-   "mint": "35yex1Wuor2MundWi3nbzXTUwVZ2YhpoFiSgEsSxM7NK",
-   "symbol": "acc",
-   "name": "accordion",
-   "pool": "CAYQtBebmyBA7nGhYWxs2ANpwUNjFsnGj3x98KtvRQJU",
-   "poolName": "acc / SOL",
+   "mint": "BDLL7dCcjWoQEmyeT2nXfY826MSzZGdpKuNKvF5Lpump",
+   "symbol": "DOGE PAID",
+   "name": "DOGE PAID",
+   "pool": "BkiXW8G3rFbgfqx4WLbPBPrVPo5qbcRV7VLLugzrxWeo",
+   "poolName": "DOGE PAID / SOL",
    "dex": "pump-fun",
-   "createdAt": "2026-12-25T16:34:31Z",
-   "price": 0.0000025128209857095088,
+   "createdAt": "2026-12-25T21:37:11Z",
+   "price": 0.0000023305762989014345,
    "fdv": null,
-   "reserve": 2338.268,
+   "reserve": 1366.1167,
    "change": {
-    "h1": -12.438,
-    "h6": -12.438,
-    "h24": -12.438
+    "h1": 12.864,
+    "h6": 12.864,
+    "h24": 12.864
    },
    "volume": {
-    "h1": 224.2442951756,
-    "h6": 224.2442951756,
-    "h24": 224.2442951756
+    "h1": 5.4113330065,
+    "h6": 5.4113330065,
+    "h24": 5.4113330065
    },
    "tx": {
     "h1": {
-     "buys": 27,
-     "sells": 19,
-     "traders": 9
+     "buys": 3,
+     "sells": 1,
+     "traders": 2
     },
     "h24": {
-     "buys": 27,
-     "sells": 19,
-     "traders": 9
+     "buys": 3,
+     "sells": 1,
+     "traders": 2
     }
    },
    "sources": [
     "new"
    ],
-   "score": 12,
+   "score": 13,
    "credibility": 0,
    "signals": [
     {
      "id": "shock-1h",
      "kind": "price",
-     "label": "Sharp 1-hour drop",
-     "points": 12,
-     "evidence": "price -12.4% in 1h, now $0.00000251"
+     "label": "Sharp 1-hour jump",
+     "points": 13,
+     "evidence": "price +12.9% in 1h, now $0.00000233"
     }
    ],
-   "headline": "Sharp 1-hour drop",
+   "headline": "Sharp 1-hour jump",
    "decision": "suppressed",
-   "reason": "reserve $2,338 is under the $10,000 floor — too thin to trust"
+   "reason": "reserve $1,366 is under the $10,000 floor — too thin to trust"
+  },
+  {
+   "mint": "63UmT19egCv5betQhbPyA2gUgwsR1rivmHtPMcCzpump",
+   "symbol": "PANIC",
+   "name": "PANIC BUTTON",
+   "pool": "JB3CQGeK1ZFCXswsoB1usfxoLBqUiGFXRoGYWRoeS1H4",
+   "poolName": "PANIC / SOL",
+   "dex": "pump-fun",
+   "createdAt": "2026-12-25T21:37:04Z",
+   "price": 0.000001968184930919663,
+   "fdv": null,
+   "reserve": 1295.7981,
+   "change": {
+    "h1": 12.957,
+    "h6": 12.957,
+    "h24": 12.957
+   },
+   "volume": {
+    "h1": 118.1681319144,
+    "h6": 118.1681319144,
+    "h24": 118.1681319144
+   },
+   "tx": {
+    "h1": {
+     "buys": 9,
+     "sells": 7,
+     "traders": 2
+    },
+    "h24": {
+     "buys": 9,
+     "sells": 7,
+     "traders": 2
+    }
+   },
+   "sources": [
+    "new"
+   ],
+   "score": 13,
+   "credibility": 0,
+   "signals": [
+    {
+     "id": "shock-1h",
+     "kind": "price",
+     "label": "Sharp 1-hour jump",
+     "points": 13,
+     "evidence": "price +13.0% in 1h, now $0.00000197"
+    }
+   ],
+   "headline": "Sharp 1-hour jump",
+   "decision": "suppressed",
+   "reason": "reserve $1,296 is under the $10,000 floor — too thin to trust"
+  },
+  {
+   "mint": "3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump",
+   "symbol": "BEAT",
+   "name": "Heartbeat",
+   "pool": "12y22NrWKkEM7evms59xr8VFcBoLu1aqspmtv77DQXv2",
+   "poolName": "BEAT / SOL",
+   "dex": "pumpswap",
+   "createdAt": "2026-12-12T05:15:17Z",
+   "price": 0.0002760294578084836,
+   "fdv": 238311.217389521,
+   "reserve": 58787.8303,
+   "change": {
+    "h1": 8.011,
+    "h6": -15.163,
+    "h24": 89.715
+   },
+   "volume": {
+    "h1": 2540.3199767868,
+    "h6": 60012.8101415301,
+    "h24": 329065.875013705
+   },
+   "tx": {
+    "h1": {
+     "buys": 108,
+     "sells": 109,
+     "traders": 47
+    },
+    "h24": {
+     "buys": 13094,
+     "sells": 13353,
+     "traders": 1210
+    }
+   },
+   "sources": [
+    "trending"
+   ],
+   "score": 10,
+   "credibility": 0,
+   "signals": [
+    {
+     "id": "turnover-24h",
+     "kind": "volume",
+     "label": "Pool turned over many times today",
+     "points": 10,
+     "evidence": "$329,066 in 24h = 5.6x the $58,788 reserve"
+    }
+   ],
+   "headline": "Pool turned over many times today",
+   "decision": "suppressed",
+   "reason": "score 10 is under the wake threshold of 55"
+  },
+  {
+   "mint": "6Fnnin6KrCA2AtnFibRnkwFq2rVZxeFN7iUyVszVqbpy",
+   "symbol": "CatCursor",
+   "name": "Cat Cursor",
+   "pool": "24EzV38MU8yPxzPWWYAhL6uG7LGj1K9AfE2EtaQJ7s3E",
+   "poolName": "CatCursor / SOL",
+   "dex": "pumpswap",
+   "createdAt": "2026-12-25T21:37:20Z",
+   "price": 0.00007403505393287109,
+   "fdv": null,
+   "reserve": 17189.102,
+   "change": {
+    "h1": 1.837,
+    "h6": 1.837,
+    "h24": 1.837
+   },
+   "volume": {
+    "h1": 1100.2736816809,
+    "h6": 1100.2736816809,
+    "h24": 1100.2736816809
+   },
+   "tx": {
+    "h1": {
+     "buys": 66,
+     "sells": 21,
+     "traders": 65
+    },
+    "h24": {
+     "buys": 66,
+     "sells": 21,
+     "traders": 65
+    }
+   },
+   "sources": [
+    "new"
+   ],
+   "score": 10,
+   "credibility": 0,
+   "signals": [
+    {
+     "id": "flow",
+     "kind": "flow",
+     "label": "Buyers dominate the hour",
+     "points": 10,
+     "evidence": "66 buys vs 21 sells in 1h (76% one way)"
+    }
+   ],
+   "headline": "Buyers dominate the hour",
+   "decision": "suppressed",
+   "reason": "score 10 is under the wake threshold of 55"
   }
  ]
 }
