@@ -1,5 +1,41 @@
 [
  {
+  "at": "2026-12-26T23:01:43.820Z",
+  "scanned": 60,
+  "quiet": 19,
+  "sol": {
+   "usd": 59.92,
+   "change24h": -2.412978172035128
+  },
+  "escalated": [
+   {
+    "symbol": "ZANT",
+    "mint": "dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump",
+    "score": 100,
+    "headline": "Sharp 1-hour jump"
+   },
+   {
+    "symbol": "Freenet",
+    "mint": "4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump",
+    "score": 95,
+    "headline": "Liquidity draining since last patrol"
+   },
+   {
+    "symbol": "ZECT",
+    "mint": "699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump",
+    "score": 79,
+    "headline": "Liquidity draining since last patrol"
+   },
+   {
+    "symbol": "Scanny",
+    "mint": "FLweqpDc9sFvPTksDo5kcotVfSvBovADH4bGQGFHpump",
+    "score": 70,
+    "headline": "Pool turned over many times today"
+   }
+  ],
+  "suppressed": 37
+ },
+ {
   "at": "2026-12-26T19:25:41.966Z",
   "scanned": 60,
   "quiet": 11,
