@@ -1,5 +1,47 @@
 [
  {
+  "at": "2026-12-26T01:47:11.020Z",
+  "scanned": 59,
+  "quiet": 14,
+  "sol": {
+   "usd": 61.42,
+   "change24h": 0.02073962571537702
+  },
+  "escalated": [
+   {
+    "symbol": "HELP",
+    "mint": "2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG",
+    "score": 100,
+    "headline": "An hour of volume rivals the pool"
+   },
+   {
+    "symbol": "JELLYT",
+    "mint": "FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump",
+    "score": 100,
+    "headline": "An hour of volume rivals the pool"
+   },
+   {
+    "symbol": "wobbles",
+    "mint": "49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump",
+    "score": 100,
+    "headline": "Liquidity draining since last patrol"
+   },
+   {
+    "symbol": "ZECARD",
+    "mint": "BsdMaUepAxXymFEuKEmtkQo8VvFu3r35jGrpxPeEpump",
+    "score": 100,
+    "headline": "Sharp 1-hour drop"
+   },
+   {
+    "symbol": "SANT",
+    "mint": "4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump",
+    "score": 97,
+    "headline": "An hour of volume rivals the pool"
+   }
+  ],
+  "suppressed": 40
+ },
+ {
   "at": "2026-12-25T21:37:48.735Z",
   "scanned": 57,
   "quiet": 12,
