@@ -1,5 +1,47 @@
 [
  {
+  "at": "2026-12-26T14:54:17.805Z",
+  "scanned": 58,
+  "quiet": 15,
+  "sol": {
+   "usd": 60.14,
+   "change24h": -1.6661285162701334
+  },
+  "escalated": [
+   {
+    "symbol": "Freenet",
+    "mint": "4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump",
+    "score": 99,
+    "headline": "An hour of volume rivals the pool"
+   },
+   {
+    "symbol": "ARRAKEEN",
+    "mint": "3oUZobaFH3gdcfTYG6vswQVBYtqpNBDj1faf3Mofpump",
+    "score": 89,
+    "headline": "An hour of volume rivals the pool"
+   },
+   {
+    "symbol": "Scanny",
+    "mint": "FLweqpDc9sFvPTksDo5kcotVfSvBovADH4bGQGFHpump",
+    "score": 88,
+    "headline": "Sharp 1-hour jump"
+   },
+   {
+    "symbol": "unpaid",
+    "mint": "JBfA7XS64uQ2dxY2MqMCCFSgsyoAnwBtPkFnSZ8Bpump",
+    "score": 81,
+    "headline": "An hour of volume rivals the pool"
+   },
+   {
+    "symbol": "FlyTrader",
+    "mint": "8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump",
+    "score": 77,
+    "headline": "An hour of volume rivals the pool"
+   }
+  ],
+  "suppressed": 38
+ },
+ {
   "at": "2026-12-26T07:50:42.382Z",
   "scanned": 57,
   "quiet": 11,
