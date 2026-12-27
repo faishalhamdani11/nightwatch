@@ -1,5 +1,47 @@
 [
  {
+  "at": "2026-12-27T02:34:22.392Z",
+  "scanned": 48,
+  "quiet": 14,
+  "sol": {
+   "usd": 59.54,
+   "change24h": -2.740614967783851
+  },
+  "escalated": [
+   {
+    "symbol": "DEX",
+    "mint": "EbbzMssyRya4DK25vS7pGuSTg9VFVFhXVCNvErkoCgrP",
+    "score": 100,
+    "headline": "Liquidity draining since last patrol"
+   },
+   {
+    "symbol": "$1PILLY",
+    "mint": "2qTro7ZyghAV1mGFVfboxtjBjSDwd32U6Pf69ThEpump",
+    "score": 100,
+    "headline": "Sharp 1-hour jump"
+   },
+   {
+    "symbol": "FlyTrader",
+    "mint": "8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump",
+    "score": 97,
+    "headline": "Sharp 1-hour jump"
+   },
+   {
+    "symbol": "GOAT",
+    "mint": "tWptfEUbftiQCSF54P1XErzXadDVYFvwZ43iQDgpump",
+    "score": 97,
+    "headline": "Moved hard since last patrol"
+   },
+   {
+    "symbol": "1SOL",
+    "mint": "77jmiNVuizhaZeCeUpgqBicmg1U7sWxg5jDpUDqipump",
+    "score": 95,
+    "headline": "6-hour run"
+   }
+  ],
+  "suppressed": 29
+ },
+ {
   "at": "2026-12-26T23:01:43.820Z",
   "scanned": 60,
   "quiet": 19,
