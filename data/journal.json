@@ -1,5 +1,47 @@
 [
  {
+  "at": "2026-12-28T01:04:58.512Z",
+  "scanned": 55,
+  "quiet": 14,
+  "sol": {
+   "usd": 59.87,
+   "change24h": 0.33090892468617156
+  },
+  "escalated": [
+   {
+    "symbol": "SOLC",
+    "mint": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
+    "score": 100,
+    "headline": "Moved hard since last patrol"
+   },
+   {
+    "symbol": "PERC",
+    "mint": "2egvfkeDNvEShcRkRCyWitcm7eR5pRxJaarHyyXRperc",
+    "score": 100,
+    "headline": "An hour of volume rivals the pool"
+   },
+   {
+    "symbol": "JOB",
+    "mint": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
+    "score": 97,
+    "headline": "Moved hard since last patrol"
+   },
+   {
+    "symbol": "Snape",
+    "mint": "4xiJeoxuZxuHURTLWfWtvbNdbhz1kEAPjPh7s7Zcpump",
+    "score": 87,
+    "headline": "Sharp 1-hour jump"
+   },
+   {
+    "symbol": "Hedwig",
+    "mint": "Hu7o93UsaRNPFR6VYwBTZKbthdd9Yw3GgcWwZbCtpump",
+    "score": 81,
+    "headline": "An hour of volume rivals the pool"
+   }
+  ],
+  "suppressed": 36
+ },
+ {
   "at": "2026-12-27T21:01:55.833Z",
   "scanned": 57,
   "quiet": 16,
