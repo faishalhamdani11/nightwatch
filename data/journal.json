@@ -1,5 +1,47 @@
 [
  {
+  "at": "2026-12-29T02:24:14.289Z",
+  "scanned": 57,
+  "quiet": 14,
+  "sol": {
+   "usd": 59.82,
+   "change24h": 0.6978465191969443
+  },
+  "escalated": [
+   {
+    "symbol": "2027",
+    "mint": "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
+    "score": 100,
+    "headline": "Sharp 1-hour jump"
+   },
+   {
+    "symbol": "warcoin",
+    "mint": "65CeyjZxWkvCAoES5yLThqsLfuhpyFaUdTnLdEqHpump",
+    "score": 100,
+    "headline": "An hour of volume rivals the pool"
+   },
+   {
+    "symbol": "NIFE",
+    "mint": "HpLedmdnNi46RUGN4EfSDYfVZzDTfcEPSAsujuFvpump",
+    "score": 90,
+    "headline": "Sharp 1-hour drop"
+   },
+   {
+    "symbol": "Hedwig",
+    "mint": "Hu7o93UsaRNPFR6VYwBTZKbthdd9Yw3GgcWwZbCtpump",
+    "score": 84,
+    "headline": "Liquidity draining since last patrol"
+   },
+   {
+    "symbol": "GPRO",
+    "mint": "CUHZfDRXQBF6udTRg7TxtFrS7CFaSbEsSWtVSDVNpump",
+    "score": 65,
+    "headline": "Moved hard since last patrol"
+   }
+  ],
+  "suppressed": 38
+ },
+ {
   "at": "2026-12-28T19:00:15.319Z",
   "scanned": 56,
   "quiet": 15,
