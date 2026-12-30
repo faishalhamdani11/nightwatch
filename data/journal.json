@@ -1,5 +1,47 @@
 [
  {
+  "at": "2026-12-30T03:45:06.788Z",
+  "scanned": 55,
+  "quiet": 13,
+  "sol": {
+   "usd": 59.28,
+   "change24h": -1.7890558816228892
+  },
+  "escalated": [
+   {
+    "symbol": "FIDEL",
+    "mint": "4DQuaTikwvKPQVm6rnsAz6WuccXS6tLgdhsyNguupump",
+    "score": 100,
+    "headline": "Liquidity draining since last patrol"
+   },
+   {
+    "symbol": "Max",
+    "mint": "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh",
+    "score": 100,
+    "headline": "Sharp 1-hour jump"
+   },
+   {
+    "symbol": "Max",
+    "mint": "DBnPnstQcwkPc4GHu3attE75SpTPq1wR87dvJhcTpump",
+    "score": 100,
+    "headline": "6-hour run"
+   },
+   {
+    "symbol": "QUANT",
+    "mint": "BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump",
+    "score": 94,
+    "headline": "An hour of volume rivals the pool"
+   },
+   {
+    "symbol": "GEN",
+    "mint": "C1uHiNRPffQrMd9ejdYtg1fgWRSb9SoAS9PXV5gSpump",
+    "score": 91,
+    "headline": "Liquidity draining since last patrol"
+   }
+  ],
+  "suppressed": 37
+ },
+ {
   "at": "2026-12-29T23:36:56.548Z",
   "scanned": 53,
   "quiet": 13,
