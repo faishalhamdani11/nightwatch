@@ -1,5 +1,47 @@
 [
  {
+  "at": "2027-01-01T17:46:11.882Z",
+  "scanned": 58,
+  "quiet": 13,
+  "sol": {
+   "usd": 61.1,
+   "change24h": 2.954472575809753
+  },
+  "escalated": [
+   {
+    "symbol": "MARGARET",
+    "mint": "2QdssqtHorHBGmAwa65TjJ6k8K5ub6omZAYNnfdWpump",
+    "score": 100,
+    "headline": "An hour of volume rivals the pool"
+   },
+   {
+    "symbol": "free",
+    "mint": "no8XwMvnRRmRs9HSDPNPXWvqghp9cn49QpKyLT7pump",
+    "score": 100,
+    "headline": "Liquidity draining since last patrol"
+   },
+   {
+    "symbol": "FART",
+    "mint": "EHUK2zbKeDSX3L5nJdHrRUx6Lm6Ruf2kH2mmd1azCMQe",
+    "score": 100,
+    "headline": "An hour of volume rivals the pool"
+   },
+   {
+    "symbol": "AGENT4",
+    "mint": "GsAMBQpDWuZZuRyC6yGTDWUWKscoCyFjfpazoTtqpump",
+    "score": 100,
+    "headline": "Liquidity draining since last patrol"
+   },
+   {
+    "symbol": "Opium",
+    "mint": "AfAVzwz1m1wieeXu3w74AzqQvgisWN5WBPEkNTCtpump",
+    "score": 100,
+    "headline": "Sharp 1-hour jump"
+   }
+  ],
+  "suppressed": 40
+ },
+ {
   "at": "2027-01-01T09:46:07.032Z",
   "scanned": 55,
   "quiet": 12,
